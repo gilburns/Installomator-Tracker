@@ -930,6 +930,11 @@
       "lastSeen": "2026-11-28T10:54:06Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "textexpander": {
+      "firstSeen": "2026-11-28T12:57:28Z",
+      "lastSeen": "2026-11-28T12:57:28Z",
+      "reason": "missing appNewVersion"
+    },
     "thunderbird_intl": {
       "firstSeen": "2026-11-26T22:45:55Z",
       "lastSeen": "2026-11-28T10:55:33Z",
@@ -1008,6 +1013,11 @@
     "vernierspectralanalysis": {
       "firstSeen": "2026-11-26T22:47:57Z",
       "lastSeen": "2026-11-28T10:57:48Z",
+      "reason": "missing appNewVersion"
+    },
+    "vivi": {
+      "firstSeen": "2026-11-28T13:00:18Z",
+      "lastSeen": "2026-11-28T13:00:18Z",
       "reason": "missing appNewVersion"
     },
     "vpntracker365": {
