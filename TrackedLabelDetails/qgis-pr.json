@@ -9,5 +9,16 @@
     "name": "QGIS",
     "timeStamp": "2026-11-14T16:38:33Z",
     "type": "dmg"
+  },
+  {
+    "appName": "QGIS-final-4_4_0.app",
+    "appNewVersion": "4.4.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://dl3.qgis.org/downloads/macos/pr/qgis_pr_final-4_4_0.dmg",
+    "expectedTeamID": "4F7N4UDA22",
+    "label": "qgis-pr",
+    "name": "QGIS",
+    "timeStamp": "2026-11-29T20:43:22Z",
+    "type": "dmg"
   }
 ]

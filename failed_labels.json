@@ -930,6 +930,11 @@
       "lastSeen": "2026-11-29T16:48:11Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "textexpander": {
+      "firstSeen": "2026-11-29T20:48:12Z",
+      "lastSeen": "2026-11-29T20:48:12Z",
+      "reason": "missing appNewVersion"
+    },
     "thunderbird_intl": {
       "firstSeen": "2026-11-26T22:45:55Z",
       "lastSeen": "2026-11-29T16:49:18Z",
