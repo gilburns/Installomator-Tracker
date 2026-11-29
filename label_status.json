@@ -14484,10 +14484,10 @@
     "label": "zen",
     "name": "Zen",
     "appName": "",
-    "appNewVersion": "1.24.3",
-    "timeStamp": "2026-11-18T19:50:01Z",
+    "appNewVersion": "1.25",
+    "timeStamp": "2026-11-29T19:48:36Z",
     "status": "success",
-    "downloadURL": "https://github.com/zen-browser/desktop/releases/download/1.24.3b/zen.macos-universal.dmg",
+    "downloadURL": "https://github.com/zen-browser/desktop/releases/download/1.25b/zen.macos-universal.dmg",
     "expectedTeamID": "9V5K9TP787",
     "type": "dmg"
   },
