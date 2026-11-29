@@ -3,11 +3,21 @@
     "appName": "",
     "appNewVersion": "42.2",
     "blockingProcesses": [],
-    "downloadURL": "https://macflux.b-cdn.net/Flux.zip",
     "expectedTeamID": "VZKSA7H9J9",
     "label": "flux",
     "name": "Flux",
     "timeStamp": "2026-07-03T15:46:19Z",
+    "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "42.5",
+    "blockingProcesses": [],
+    "downloadURL": "https://macflux.b-cdn.net/Flux.zip",
+    "expectedTeamID": "VZKSA7H9J9",
+    "label": "flux",
+    "name": "Flux",
+    "timeStamp": "2026-11-29T17:28:03Z",
     "type": "zip"
   }
 ]
