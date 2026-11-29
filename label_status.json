@@ -1653,7 +1653,7 @@
     "appName": "Blackmagic Videohub/Videohub Setup.app",
     "appNewVersion": "11.0.1",
     "timeStamp": "2026-10-19T01:58:05Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://sw.blackmagicdesign.com/Videohub/v11.0.1/Blackmagic_Videohub_Macintosh_11.0.1.zip?Key-Pair-Id=APKAJTKA3ZJMJRQITVEA&Signature=iBrxUWj0S0btGPh1PbI+SioPgHcpdPVbkssEvjFKTNo03BxyJ7mQ4MmaDr8CRkbdOle40yYzOX2J9YQULkRFle4WYHB2lDXznc4cCiwXFGT00R64p3QFfs7uW3IJ/iuYdWU2sj7Zo3hI3NXq65uIZd74/VAS3WRoLRP3X9yVJbWt8A5S0gD1eiOJKzKdhMm6X3zAMlqAcajbboH4iK5vtVWrg7CHzfPtoZcGTzxneH6IcVnY+De2GjHKQrmJEprZ/xLJXBL/hRXjUxv0+m/a/IgNF75Ozfg8dF0mDXSXWP797kCQXyyKBNxEZH7bOgrgV2Wk3Qk9QEOTcX4YbLCrcw==&Expires=1792385885",
     "expectedTeamID": "9ZGFBWLSYP",
     "type": "pkgInDmgInZip"
@@ -2011,7 +2011,7 @@
     "appName": "",
     "appNewVersion": "2022.6.10",
     "timeStamp": "2026-07-03T15:40:26Z",
-    "status": "missing appNewVersion and downloadURL",
+    "status": "success",
     "downloadURL": "https://download.techsmith.com/camtasiamac/releases/2022.6.10/camtasia.dmg",
     "expectedTeamID": "7TQL462TU8",
     "type": "dmg"
@@ -6399,7 +6399,7 @@
     "appName": "",
     "appNewVersion": "0.29.0",
     "timeStamp": "2026-11-13T21:28:22Z",
-    "status": "missing appNewVersion and downloadURL",
+    "status": "success",
     "downloadURL": "https://s3.amazonaws.com/itsycal/Itsycal-0.29.0.zip",
     "expectedTeamID": "HFT3T55WND",
     "type": "zip"
@@ -6410,7 +6410,7 @@
     "appName": "",
     "appNewVersion": "1.4.9",
     "timeStamp": "2026-07-03T15:49:29Z",
-    "status": "missing appNewVersion and downloadURL",
+    "status": "success",
     "downloadURL": "https://downloads.izotope.com/product_download/iZotope_Product_Portal_v1_4_9.dmg",
     "expectedTeamID": "QGULMAPEB2",
     "type": "dmg"
@@ -6432,7 +6432,7 @@
     "appName": "",
     "appNewVersion": "2.4.1",
     "timeStamp": "2026-11-02T14:23:52Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://github.com/txhaflaire/JamfCheck/releases/download/v2.4.1/JamfCheck.dmg",
     "expectedTeamID": "CLQKFNPCCP",
     "type": "dmg"
@@ -7820,7 +7820,7 @@
     "appName": "MacVector/MacVector.app",
     "appNewVersion": "26.1.1",
     "timeStamp": "2026-10-21T18:22:16Z",
-    "status": "downloadURL not found (HTTP 404)",
+    "status": "missing appNewVersion",
     "downloadURL": "https://macvector.net/MacVector26.1.1(64).dmg",
     "expectedTeamID": "BK85R8X44N",
     "type": "dmg"
@@ -12971,7 +12971,7 @@
     "appName": "",
     "appNewVersion": "8.6",
     "timeStamp": "2026-11-12T14:45:39Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://cdn.textexpander.com/electron-mac/908.6.999/TextExpander_8.6.dmg",
     "expectedTeamID": "7PKJ6G4DXL",
     "type": "dmg"
