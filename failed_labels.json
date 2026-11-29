@@ -580,6 +580,11 @@
       "lastSeen": "2026-11-29T01:40:51Z",
       "reason": "label does not set appNewVersion"
     },
+    "mkuser": {
+      "firstSeen": "2026-11-29T04:38:51Z",
+      "lastSeen": "2026-11-29T04:38:51Z",
+      "reason": "missing appNewVersion"
+    },
     "mmhmm": {
       "firstSeen": "2026-11-26T22:37:11Z",
       "lastSeen": "2026-11-29T01:40:59Z",
