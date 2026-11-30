@@ -42,5 +42,16 @@
     "name": "nodejs",
     "timeStamp": "2026-11-11T17:36:35Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "v26.14.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://nodejs.org/dist/v26.14.0/node-v26.14.0.pkg",
+    "expectedTeamID": "HX7739G8FX",
+    "label": "nodejslts",
+    "name": "nodejs",
+    "timeStamp": "2026-11-30T23:37:20Z",
+    "type": "pkg"
   }
 ]
