@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-27T14:42:03Z",
-      "updatedAt": "2026-11-30T04:47:32Z",
+      "updatedAt": "2026-11-30T09:15:52Z",
       "baseBranch": "main",
       "headBranch": "add_threatdragon",
       "headRepository": "BonnierNews/Installomator",
@@ -27,16 +27,18 @@
           "submittedAt": "2026-11-30T04:44:49Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "9a07275939801f31713601f194d260a1158dd00e",
-      "commitCount": 1,
-      "commentCount": 0,
+      "headCommit": "f04d612a6d3286bf0139af726c0f2d1b42d6fc28",
+      "commitCount": 2,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "ADDED",
-        "additions": 7,
+        "additions": 12,
         "deletions": 0
       },
       "labelsInPR": [
