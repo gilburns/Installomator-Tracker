@@ -53,5 +53,16 @@
     "name": "ZoomPresence",
     "timeStamp": "2026-11-09T08:21:56Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "7.2.6.14749",
+    "blockingProcesses": [],
+    "downloadURL": "https://cdn.zoom.us/prod/7.2.6.14749/ZoomRooms.pkg",
+    "expectedTeamID": "BJ4HAAB9B3",
+    "label": "zoomrooms",
+    "name": "ZoomPresence",
+    "timeStamp": "2026-11-30T07:56:20Z",
+    "type": "pkg"
   }
 ]
