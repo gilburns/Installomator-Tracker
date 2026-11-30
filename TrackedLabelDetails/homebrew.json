@@ -361,5 +361,16 @@
     "name": "Homebrew",
     "timeStamp": "2026-11-27T15:32:21Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "7.0.18",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/Homebrew/brew/releases/download/7.0.18/Homebrew.pkg",
+    "expectedTeamID": "927JGANW46",
+    "label": "homebrew",
+    "name": "Homebrew",
+    "timeStamp": "2026-11-30T09:36:21Z",
+    "type": "pkg"
   }
 ]
