@@ -1,0 +1,44 @@
+{
+  "label": "topazvideo",
+  "labelFile": "fragments/labels/topazvideo.sh",
+  "pullRequests": [
+    {
+      "number": 3690,
+      "title": "Point topaz labels at Topaz Gigapixel, Photo and Video; keep the AI apps as their own labels",
+      "url": "https://github.com/Installomator/Installomator/pull/3690",
+      "author": {
+        "login": "perkolatte",
+        "url": "https://github.com/perkolatte"
+      },
+      "isDraft": false,
+      "createdAt": "2026-11-30T05:52:02Z",
+      "updatedAt": "2026-11-30T05:52:02Z",
+      "baseBranch": "main",
+      "headBranch": "topaz-studio-labels",
+      "headRepository": "perkolatte/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "a70c5a79f9723e8b883616de155c62754673a4d3",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 6,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 5,
+        "deletions": 7
+      },
+      "labelsInPR": [
+        "topazgigapixel",
+        "topazgigapixelai",
+        "topazphoto",
+        "topazphotoai",
+        "topazvideo",
+        "topazvideoai"
+      ]
+    }
+  ]
+}

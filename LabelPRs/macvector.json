@@ -1,0 +1,39 @@
+{
+  "label": "macvector",
+  "labelFile": "fragments/labels/macvector.sh",
+  "pullRequests": [
+    {
+      "number": 3692,
+      "title": "macvector: take the download URL from the installers page",
+      "url": "https://github.com/Installomator/Installomator/pull/3692",
+      "author": {
+        "login": "perkolatte",
+        "url": "https://github.com/perkolatte"
+      },
+      "isDraft": false,
+      "createdAt": "2026-11-30T06:05:59Z",
+      "updatedAt": "2026-11-30T06:05:59Z",
+      "baseBranch": "main",
+      "headBranch": "macvector-download-url",
+      "headRepository": "perkolatte/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "b6355f0262a990921f3188e9ddaa93f8a197c8fb",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 2,
+        "deletions": 2
+      },
+      "labelsInPR": [
+        "macvector"
+      ]
+    }
+  ]
+}

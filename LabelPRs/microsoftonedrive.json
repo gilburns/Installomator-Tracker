@@ -1,0 +1,39 @@
+{
+  "label": "microsoftonedrive",
+  "labelFile": "fragments/labels/microsoftonedrive.sh",
+  "pullRequests": [
+    {
+      "number": 3694,
+      "title": "microsoftonedrive: read the Production feed of the OneDrive standalone updater",
+      "url": "https://github.com/Installomator/Installomator/pull/3694",
+      "author": {
+        "login": "perkolatte",
+        "url": "https://github.com/perkolatte"
+      },
+      "isDraft": false,
+      "createdAt": "2026-11-30T06:57:32Z",
+      "updatedAt": "2026-11-30T06:57:32Z",
+      "baseBranch": "main",
+      "headBranch": "onedrive-production-feed",
+      "headRepository": "perkolatte/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "2bfe9be8fa63cb0cce6a71cca7f3fe12cb6e3ef8",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 5,
+        "deletions": 5
+      },
+      "labelsInPR": [
+        "microsoftonedrive"
+      ]
+    }
+  ]
+}

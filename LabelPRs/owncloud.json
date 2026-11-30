@@ -1,0 +1,39 @@
+{
+  "label": "owncloud",
+  "labelFile": "fragments/labels/owncloud.sh",
+  "pullRequests": [
+    {
+      "number": 3693,
+      "title": "owncloud: download the pkg from the GitHub release",
+      "url": "https://github.com/Installomator/Installomator/pull/3693",
+      "author": {
+        "login": "perkolatte",
+        "url": "https://github.com/perkolatte"
+      },
+      "isDraft": false,
+      "createdAt": "2026-11-30T06:10:34Z",
+      "updatedAt": "2026-11-30T06:10:34Z",
+      "baseBranch": "main",
+      "headBranch": "owncloud-github-release",
+      "headRepository": "perkolatte/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "0049190545cf90fbaa02e586f05494b804c8b669",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 5,
+        "deletions": 4
+      },
+      "labelsInPR": [
+        "owncloud"
+      ]
+    }
+  ]
+}
