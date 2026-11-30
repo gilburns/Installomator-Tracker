@@ -22,5 +22,17 @@
     "name": "ELAN_.",
     "timeStamp": "2026-09-04T18:21:00Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "7.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://www.mpi.nl/tools/elan/ELAN_7-2_M1_mac.dmg",
+    "downloadURLi386": "https://www.mpi.nl/tools/elan/ELAN_7-2_mac.dmg",
+    "expectedTeamID": "P7N398ZW7F",
+    "label": "elan",
+    "name": "ELAN_7.2",
+    "timeStamp": "2026-11-30T16:28:56Z",
+    "type": "dmg"
   }
 ]

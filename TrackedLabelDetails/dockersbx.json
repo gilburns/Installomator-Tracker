@@ -42,5 +42,16 @@
     "name": "Sbx",
     "timeStamp": "2026-11-24T14:26:02Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.55.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/docker/sbx-releases/releases/download/v0.55.0/DockerSandboxes-darwin.dmg",
+    "expectedTeamID": "9BNSXJN65R",
+    "label": "dockersbx",
+    "name": "Sbx",
+    "timeStamp": "2026-11-30T16:27:41Z",
+    "type": "dmg"
   }
 ]
