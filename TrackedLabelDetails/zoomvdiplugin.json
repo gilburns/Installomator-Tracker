@@ -54,5 +54,19 @@
     "name": "ZoomVDI",
     "timeStamp": "2026-11-16T22:53:10Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "7.2.10.27220",
+    "blockingProcesses": [
+      "ZoomVDI",
+      "zoom.us"
+    ],
+    "downloadURL": "https://cdn.zoom.us/prod/vdi/7.2.10.27220/ZoomVDI_7.2.10.universal.pkg",
+    "expectedTeamID": "BJ4HAAB9B3",
+    "label": "zoomvdiplugin",
+    "name": "ZoomVDI",
+    "timeStamp": "2026-11-30T21:49:57Z",
+    "type": "pkg"
   }
 ]

@@ -460,6 +460,11 @@
       "lastSeen": "2026-11-30T17:33:14Z",
       "reason": "label does not set appNewVersion"
     },
+    "lcadvancedvpnclient": {
+      "firstSeen": "2026-11-30T21:34:12Z",
+      "lastSeen": "2026-11-30T21:34:12Z",
+      "reason": "missing appNewVersion"
+    },
     "libreofficelanguagepackintl": {
       "firstSeen": "2026-11-26T22:34:54Z",
       "lastSeen": "2026-11-30T17:34:15Z",
@@ -930,6 +935,11 @@
       "lastSeen": "2026-11-30T17:44:24Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "textexpander": {
+      "firstSeen": "2026-11-30T21:45:50Z",
+      "lastSeen": "2026-11-30T21:45:50Z",
+      "reason": "missing appNewVersion"
+    },
     "thunderbird_intl": {
       "firstSeen": "2026-11-26T22:45:55Z",
       "lastSeen": "2026-11-30T17:45:27Z",
@@ -999,6 +1009,11 @@
       "firstSeen": "2026-11-26T22:46:56Z",
       "lastSeen": "2026-11-30T17:46:29Z",
       "reason": "label does not set appNewVersion"
+    },
+    "uviportal": {
+      "firstSeen": "2026-11-30T21:47:54Z",
+      "lastSeen": "2026-11-30T21:47:54Z",
+      "reason": "missing appNewVersion"
     },
     "vanilla": {
       "firstSeen": "2026-11-26T22:47:31Z",

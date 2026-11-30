@@ -7249,7 +7249,7 @@
     "appName": "",
     "appNewVersion": "4.74",
     "timeStamp": "2026-09-02T18:21:26Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://ftp.lancom.de/LANCOM-Releases/LC-VPN-Client/LC-Advanced-VPN-Client-macOS-474-Rel-x86-64.dmg",
     "expectedTeamID": "LL3KBL2M3A",
     "type": "pkgInDmg"
@@ -12970,7 +12970,7 @@
     "appName": "",
     "appNewVersion": "8.6",
     "timeStamp": "2026-11-12T14:45:39Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://cdn.textexpander.com/electron-mac/908.6.999/TextExpander_8.6.dmg",
     "expectedTeamID": "7PKJ6G4DXL",
     "type": "dmg"
@@ -13659,7 +13659,7 @@
     "appName": "",
     "appNewVersion": "portal/mac",
     "timeStamp": "2026-10-19T01:18:19Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://cdn.uvi.net/PORTAL_Uvi_portal/files/3.0.15/20250116_111109/UVI_Portal.dmg",
     "expectedTeamID": "BB6L4C84AT",
     "type": "pkgInDmg"
@@ -14650,10 +14650,10 @@
     "label": "zoomvdiplugin",
     "name": "ZoomVDI",
     "appName": "",
-    "appNewVersion": "7.0.14.27210",
-    "timeStamp": "2026-11-16T22:53:10Z",
+    "appNewVersion": "7.2.10.27220",
+    "timeStamp": "2026-11-30T21:49:57Z",
     "status": "success",
-    "downloadURL": "https://cdn.zoom.us/prod/vdi/7.0.14.27210/ZoomVDI_7.0.14.universal.pkg",
+    "downloadURL": "https://cdn.zoom.us/prod/vdi/7.2.10.27220/ZoomVDI_7.2.10.universal.pkg",
     "expectedTeamID": "BJ4HAAB9B3",
     "type": "pkg"
   },
