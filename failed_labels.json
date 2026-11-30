@@ -225,6 +225,11 @@
       "lastSeen": "2026-11-30T07:31:23Z",
       "reason": "invalid downloadURL"
     },
+    "doctolib": {
+      "firstSeen": "2026-11-30T08:33:20Z",
+      "lastSeen": "2026-11-30T08:33:20Z",
+      "reason": "missing appNewVersion"
+    },
     "drift": {
       "firstSeen": "2026-11-26T22:25:35Z",
       "lastSeen": "2026-11-30T07:32:28Z",
