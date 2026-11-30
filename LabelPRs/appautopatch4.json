@@ -1,0 +1,39 @@
+{
+  "label": "appautopatch4",
+  "labelFile": "fragments/labels/appautopatch4.sh",
+  "pullRequests": [
+    {
+      "number": 3697,
+      "title": "Update expectedTeamID in appautopatch4.sh",
+      "url": "https://github.com/Installomator/Installomator/pull/3697",
+      "author": {
+        "login": "TechTrekkie",
+        "url": "https://github.com/TechTrekkie"
+      },
+      "isDraft": false,
+      "createdAt": "2026-11-30T17:34:48Z",
+      "updatedAt": "2026-11-30T17:34:48Z",
+      "baseBranch": "main",
+      "headBranch": "main",
+      "headRepository": "TechTrekkie/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "dc66c4865d8e9b88d3a7c40f9363689bccd2b916",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 1,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "appautopatch4"
+      ]
+    }
+  ]
+}
