@@ -115,5 +115,17 @@
     "name": "Magnolia",
     "timeStamp": "2026-11-19T09:38:56Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.3.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/caledavis/Magnolia/releases/download/v2.3.0/Magnolia-mac-arm64.dmg",
+    "downloadURLi386": "https://github.com/caledavis/Magnolia/releases/download/v2.3.0/Magnolia-mac-x64.dmg",
+    "expectedTeamID": "DTRLLXT8T7",
+    "label": "magnolia",
+    "name": "Magnolia",
+    "timeStamp": "2026-11-30T11:35:20Z",
+    "type": "dmg"
   }
 ]

@@ -425,6 +425,11 @@
       "lastSeen": "2026-11-30T07:38:13Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "inkscape": {
+      "firstSeen": "2026-11-30T11:31:09Z",
+      "lastSeen": "2026-11-30T11:31:09Z",
+      "reason": "missing appNewVersion"
+    },
     "ipvisionconnect": {
       "firstSeen": "2026-11-26T22:32:01Z",
       "lastSeen": "2026-11-30T07:38:35Z",
@@ -694,6 +699,11 @@
       "firstSeen": "2026-11-26T22:39:38Z",
       "lastSeen": "2026-11-30T07:46:29Z",
       "reason": "label does not set appNewVersion"
+    },
+    "polleverywhere": {
+      "firstSeen": "2026-11-30T11:39:14Z",
+      "lastSeen": "2026-11-30T11:39:14Z",
+      "reason": "missing appNewVersion"
     },
     "portingkit": {
       "firstSeen": "2026-11-26T22:39:54Z",

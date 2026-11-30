@@ -53,5 +53,16 @@
     "name": "ContainerManager",
     "timeStamp": "2026-08-19T06:14:15Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.2.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/bartreardon/ContainerManager-App/releases/download/v1.2.0/ContainerManager.dmg",
+    "expectedTeamID": "N8GJ2Y5Z9T",
+    "label": "containermanager",
+    "name": "ContainerManager",
+    "timeStamp": "2026-11-30T11:23:10Z",
+    "type": "dmg"
   }
 ]
