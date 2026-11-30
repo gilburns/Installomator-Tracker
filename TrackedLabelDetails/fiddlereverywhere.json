@@ -58,5 +58,17 @@
     "name": "Fiddler Everywhere",
     "timeStamp": "2026-11-06T13:26:36Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "8.5.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.getfiddler.com/mac-arm64/Fiddler%20Everywhere%208.5.0.dmg",
+    "downloadURLi386": "https://downloads.getfiddler.com/mac/Fiddler%20Everywhere%208.5.0.dmg",
+    "expectedTeamID": "CHSQ3M3P37",
+    "label": "fiddlereverywhere",
+    "name": "Fiddler Everywhere",
+    "timeStamp": "2026-11-30T15:29:07Z",
+    "type": "dmg"
   }
 ]

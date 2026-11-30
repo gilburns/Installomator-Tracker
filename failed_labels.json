@@ -1030,6 +1030,11 @@
       "lastSeen": "2026-11-30T12:55:15Z",
       "reason": "label does not set appNewVersion"
     },
+    "webexvdiplugin": {
+      "firstSeen": "2026-11-30T15:49:36Z",
+      "lastSeen": "2026-11-30T15:49:36Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "wechat": {
       "firstSeen": "2026-11-30T12:55:41Z",
       "lastSeen": "2026-11-30T12:55:41Z",
