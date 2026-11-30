@@ -117,5 +117,17 @@
     "name": "Hoppscotch",
     "timeStamp": "2026-11-23T22:27:52Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "26.11.10",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_mac_aarch64.dmg",
+    "downloadURLi386": "https://github.com/hoppscotch/releases/releases/download/v26.11.1-0/Hoppscotch_mac_x64.dmg",
+    "expectedTeamID": "XBK86CMQGZ",
+    "label": "hoppscotch",
+    "name": "Hoppscotch",
+    "timeStamp": "2026-11-30T17:30:24Z",
+    "type": "dmg"
   }
 ]

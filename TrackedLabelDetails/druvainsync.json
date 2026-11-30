@@ -53,5 +53,16 @@
     "name": "Druva inSync",
     "timeStamp": "2026-11-13T13:24:37Z",
     "type": "pkgInDmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "8.2.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.druva.com/downloads/inSync/MAC/8.2.1/inSync-8.2.1-r111006.dmg",
+    "expectedTeamID": "JN6HK3RMAP",
+    "label": "druvainsync",
+    "name": "Druva inSync",
+    "timeStamp": "2026-11-30T17:25:11Z",
+    "type": "pkgInDmg"
   }
 ]

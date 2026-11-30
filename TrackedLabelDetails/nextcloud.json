@@ -96,5 +96,16 @@
     "name": "Nextcloud",
     "timeStamp": "2026-11-12T14:38:18Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "35.0.5",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/nextcloud-releases/desktop/releases/download/v35.0.5/Nextcloud-35.0.5.pkg",
+    "expectedTeamID": "NKUJUXUJ3B",
+    "label": "nextcloud",
+    "name": "Nextcloud",
+    "timeStamp": "2026-11-30T17:37:25Z",
+    "type": "pkg"
   }
 ]

@@ -33,5 +33,17 @@
     "name": "SmartGit",
     "timeStamp": "2026-11-20T15:40:42Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "26.2.027",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.smartgit.dev/smartgit/smartgit-26_2_027-macos-arm64.dmg",
+    "downloadURLi386": "https://download.smartgit.dev/smartgit/smartgit-26_2_027-macos-x86_64.dmg",
+    "expectedTeamID": "PHMY45PTNW",
+    "label": "smartgit",
+    "name": "SmartGit",
+    "timeStamp": "2026-11-30T17:42:01Z",
+    "type": "dmg"
   }
 ]
