@@ -158,5 +158,19 @@
     "name": "DBeaver",
     "timeStamp": "2026-11-24T16:25:50Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "26.3.0",
+    "blockingProcesses": [
+      "dbeaver"
+    ],
+    "downloadURL": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-macos-aarch64.dmg",
+    "downloadURLi386": "https://github.com/dbeaver/dbeaver/releases/download/26.3.0/dbeaver-ce-26.3.0-macos-x86_64.dmg",
+    "expectedTeamID": "42B6MDKMW8",
+    "label": "dbeaverce",
+    "name": "DBeaver",
+    "timeStamp": "2026-11-30T10:25:19Z",
+    "type": "dmg"
   }
 ]
