@@ -4,7 +4,7 @@
   "pullRequests": [
     {
       "number": 3683,
-      "title": "lsagent: fix appNewVersion, appCustomVersion, and installer bundle name",
+      "title": "Update lsagent: fix appNewVersion, appCustomVersion, and installer bundle name",
       "url": "https://github.com/Installomator/Installomator/pull/3683",
       "author": {
         "login": "sjurlohne",
@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-26T07:48:23Z",
-      "updatedAt": "2026-11-26T07:48:23Z",
+      "updatedAt": "2026-11-30T13:44:06Z",
       "baseBranch": "main",
       "headBranch": "fix/lsagent",
       "headRepository": "sjurlohne/Installomator",
