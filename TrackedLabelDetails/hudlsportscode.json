@@ -174,5 +174,16 @@
     "name": "Hudl Sportscode",
     "timeStamp": "2026-11-18T12:37:31Z",
     "type": "appInDmgInZip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "12.94.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://sportscode64-updates.s3.amazonaws.com/PublicReleaseDmgs/HudlSportscode-12.94.0.dmg.zip",
+    "expectedTeamID": "4M6T2C723P",
+    "label": "hudlsportscode",
+    "name": "Hudl Sportscode",
+    "timeStamp": "2026-11-30T18:36:21Z",
+    "type": "appInDmgInZip"
   }
 ]

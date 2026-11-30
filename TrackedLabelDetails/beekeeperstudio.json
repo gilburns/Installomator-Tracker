@@ -250,5 +250,17 @@
     "name": "Beekeeper Studio",
     "timeStamp": "2026-11-19T18:22:05Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "6.3.4",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4-arm64.dmg",
+    "downloadURLi386": "https://github.com/beekeeper-studio/beekeeper-studio/releases/download/v6.3.4/Beekeeper-Studio-6.3.4.dmg",
+    "expectedTeamID": "7KK583U8H2",
+    "label": "beekeeperstudio",
+    "name": "Beekeeper Studio",
+    "timeStamp": "2026-11-30T18:23:50Z",
+    "type": "dmg"
   }
 ]

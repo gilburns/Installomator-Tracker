@@ -123,11 +123,21 @@
     "appName": "",
     "appNewVersion": "1.58.2",
     "blockingProcesses": [],
-    "downloadURL": "https://releases.diabrowser.com/release/Dia-latest.dmg",
     "expectedTeamID": "S6N382Y83G",
     "label": "dia",
     "name": "Dia",
     "timeStamp": "2026-11-24T23:21:31Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.59.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://releases.diabrowser.com/release/Dia-latest.dmg",
+    "expectedTeamID": "S6N382Y83G",
+    "label": "dia",
+    "name": "Dia",
+    "timeStamp": "2026-11-30T18:29:47Z",
     "type": "dmg"
   }
 ]
