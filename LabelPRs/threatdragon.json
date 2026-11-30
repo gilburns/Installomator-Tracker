@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-27T14:42:03Z",
-      "updatedAt": "2026-11-27T14:42:03Z",
+      "updatedAt": "2026-11-30T03:05:17Z",
       "baseBranch": "main",
       "headBranch": "add_threatdragon",
       "headRepository": "BonnierNews/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-11-30T03:05:04Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
