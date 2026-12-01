@@ -9,5 +9,16 @@
     "name": "Foxit PDF Reader",
     "timeStamp": "2026-10-13T18:22:51Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2026.2.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://cdn01.foxitsoftware.com/pub/foxit/reader/desktop/mac/2026.2.2/FoxitPDFReader202622.L10N.Setup.pkg",
+    "expectedTeamID": "8GN47HTP75",
+    "label": "foxitpdfreader",
+    "name": "Foxit PDF Reader",
+    "timeStamp": "2026-12-01T03:41:27Z",
+    "type": "pkg"
   }
 ]

@@ -26,5 +26,19 @@
     "name": "Blackmagic Desktop Video",
     "timeStamp": "2026-10-30T06:11:43Z",
     "type": "pkgInDmgInZip"
+  },
+  {
+    "appName": "Blackmagic Desktop Video/Desktop Video Setup.app",
+    "appNewVersion": "16.6",
+    "blockingProcesses": [
+      "BlackmagicDesktopVideoSetup",
+      "LiveKey"
+    ],
+    "downloadURL": "https://sw.blackmagicdesign.com/DesktopVideo/v16.6/Blackmagic_Desktop_Video_Macintosh_16.6.zip?Key-Pair-Id=APKAJTKA3ZJMJRQITVEA&Signature=f18FvpLLCD/T0tWNwaTgXvuOUpFPfW1QtpZEaecN6WfmUFzsnnihU/33sBHOjwFOXaoaV2H7cVF4/FKjG7xkjAW4SVeRv9y3fV8+oezP5AMHLrq71r47iaqjFpZ/balyNrFHT5sa2rMsAS6vJ09uHnl7KgYJdke+yyCkkIQgIkTKHkKi8IbXCHid/nMQIkGyj8B8493+RVJJoFC9E89YJgXXnXXc5aDezlpZ3Mt4Ir0f2Xlx2Kko1qyGURF825AXErj/36/6O/VlZRWLoDvC+qFJ8EmNyNMePEo8+NhtY/rBYsegNGndBxRffRyYd27+RgIGgs7QrydfetMnTlo+kQ==&Expires=1796106585",
+    "expectedTeamID": "9ZGFBWLSYP",
+    "label": "blackmagicdesktopvideo",
+    "name": "Blackmagic Desktop Video",
+    "timeStamp": "2026-12-01T03:29:44Z",
+    "type": "pkgInDmgInZip"
   }
 ]
