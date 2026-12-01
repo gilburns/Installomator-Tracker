@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-30T17:34:48Z",
-      "updatedAt": "2026-11-30T17:34:48Z",
+      "updatedAt": "2026-12-01T02:24:39Z",
       "baseBranch": "main",
       "headBranch": "main",
       "headRepository": "TechTrekkie/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-01T02:24:38Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",

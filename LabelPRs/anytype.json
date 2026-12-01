@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-09-22T00:41:18Z",
-      "updatedAt": "2026-11-12T15:16:04Z",
+      "updatedAt": "2026-12-01T02:13:47Z",
       "baseBranch": "main",
       "headBranch": "add-anytype-label",
       "headRepository": "kylebcooke/Installomator",
@@ -35,7 +35,7 @@
       "checksState": "SUCCESS",
       "headCommit": "337f05a9c5990b419704e758d58799f268dc722d",
       "commitCount": 3,
-      "commentCount": 2,
+      "commentCount": 3,
       "changedFileCount": 2,
       "labelChange": {
         "changeType": "ADDED",

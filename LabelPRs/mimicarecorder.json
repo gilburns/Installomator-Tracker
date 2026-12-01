@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-10-19T19:54:04Z",
-      "updatedAt": "2026-11-12T15:15:50Z",
+      "updatedAt": "2026-12-01T02:12:17Z",
       "baseBranch": "main",
       "headBranch": "mimicarecorder",
       "headRepository": "Bashbro92/Installomator",
@@ -39,7 +39,7 @@
       "checksState": "SUCCESS",
       "headCommit": "6b7e42aa3a089d23e706b4385a1f7510d1a43fb0",
       "commitCount": 2,
-      "commentCount": 0,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "ADDED",

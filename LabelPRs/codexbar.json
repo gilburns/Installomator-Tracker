@@ -12,23 +12,27 @@
       },
       "isDraft": false,
       "createdAt": "2026-10-20T20:12:32Z",
-      "updatedAt": "2026-11-12T15:15:49Z",
+      "updatedAt": "2026-12-01T02:11:24Z",
       "baseBranch": "main",
       "headBranch": "label/codexbar",
       "headRepository": "jonpage-upstart/Installomator",
       "prLabels": [
         "application"
       ],
-      "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [
-        "gilburns"
+      "reviewDecision": "CHANGES_REQUESTED",
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "CHANGES_REQUESTED",
+          "submittedAt": "2026-12-01T02:09:32Z"
+        }
       ],
+      "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "bee50b5abc9d02331fa9493ea64802f65d40654b",
       "commitCount": 1,
-      "commentCount": 0,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "ADDED",

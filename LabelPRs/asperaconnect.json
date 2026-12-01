@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-08-05T07:55:46Z",
-      "updatedAt": "2026-11-12T15:16:16Z",
+      "updatedAt": "2026-12-01T02:19:43Z",
       "baseBranch": "main",
       "headBranch": "aspera-connect-fix3",
       "headRepository": "kryptonit1/Installomator",
@@ -23,25 +23,29 @@
       "reviewDecision": "CHANGES_REQUESTED",
       "reviews": [
         {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-01T02:19:43Z"
+        },
+        {
           "reviewer": "uurazzle",
           "state": "CHANGES_REQUESTED",
           "submittedAt": "2026-08-05T15:49:20Z"
         }
       ],
       "requestedReviewers": [
-        "gilburns",
         "uurazzle"
       ],
-      "mergeable": "CONFLICTING",
+      "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "7c8d0a50a472d664072216ad9ffe083b4e55548f",
-      "commitCount": 1,
+      "headCommit": "1ee7cc4943eac50679186d3090e57d330b4ac9a3",
+      "commitCount": 3,
       "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
-        "additions": 3,
-        "deletions": 3
+        "additions": 7,
+        "deletions": 6
       },
       "labelsInPR": [
         "asperaconnect"

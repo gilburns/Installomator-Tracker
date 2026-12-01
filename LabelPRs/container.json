@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-04-14T14:54:45Z",
-      "updatedAt": "2026-11-17T21:07:35Z",
+      "updatedAt": "2026-12-01T02:22:49Z",
       "baseBranch": "main",
       "headBranch": "container-fix",
       "headRepository": "adibue/Installomator",
@@ -33,7 +33,9 @@
           "submittedAt": "2026-11-15T17:15:34Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "2873c98f7d328392fd91235f303a6b1eaa7804b4",
