@@ -440,5 +440,18 @@
     "name": "App Auto-Patch",
     "timeStamp": "2026-11-28T01:19:12Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "135",
+    "blockingProcesses": [
+      "NONE"
+    ],
+    "downloadURL": "https://downloads.appautopatch.app/AppAutoPatch-4.0.0-135.pkg",
+    "expectedTeamID": "VRP7YQ5V7J",
+    "label": "appautopatch4",
+    "name": "App Auto-Patch",
+    "timeStamp": "2026-12-01T18:28:24Z",
+    "type": "pkg"
   }
 ]
