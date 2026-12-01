@@ -1,0 +1,39 @@
+{
+  "label": "signiantapp2",
+  "labelFile": "fragments/labels/signiantapp2.sh",
+  "pullRequests": [
+    {
+      "number": 3699,
+      "title": "Create signiantapp2.sh",
+      "url": "https://github.com/Installomator/Installomator/pull/3699",
+      "author": {
+        "login": "kevinstrick",
+        "url": "https://github.com/kevinstrick"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-01T22:42:11Z",
+      "updatedAt": "2026-12-01T22:42:11Z",
+      "baseBranch": "main",
+      "headBranch": "label-signiantapp2",
+      "headRepository": "kevinstrick/Installomator-fork1",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "2c14d14f397149992cd837576c566505f5cf4e5c",
+      "commitCount": 2,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 11,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "signiantapp2"
+      ]
+    }
+  ]
+}

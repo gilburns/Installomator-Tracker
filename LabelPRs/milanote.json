@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-26T14:10:07Z",
-      "updatedAt": "2026-12-01T13:31:12Z",
+      "updatedAt": "2026-12-01T22:52:13Z",
       "baseBranch": "main",
       "headBranch": "new-label/milanote",
       "headRepository": "it-mofakult/Installomator",
@@ -27,7 +27,9 @@
           "submittedAt": "2026-11-26T14:37:14Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "a0f6163bfb34b4f28adef58efbc8fc6a8ed3b27b",
