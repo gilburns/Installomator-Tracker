@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2025-10-08T14:13:41Z",
-      "updatedAt": "2026-09-02T02:14:17Z",
+      "updatedAt": "2026-12-01T01:20:51Z",
       "baseBranch": "main",
       "headBranch": "panoo",
       "headRepository": "aduffner/Installomator",
@@ -32,7 +32,9 @@
           "submittedAt": "2026-05-04T17:15:14Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": null,
       "headCommit": "a06bdd85f8b99000ece7075e2d861d9b4a230038",

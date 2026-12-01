@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-08T11:23:49Z",
-      "updatedAt": "2026-11-12T15:15:20Z",
+      "updatedAt": "2026-12-01T01:11:26Z",
       "baseBranch": "main",
       "headBranch": "main",
       "headRepository": "ad2012/Installomator",
@@ -34,7 +34,7 @@
       "checksState": "SUCCESS",
       "headCommit": "3248a3ae852ecaaa53b94d3b394dd0de7d610a3f",
       "commitCount": 2,
-      "commentCount": 1,
+      "commentCount": 2,
       "changedFileCount": 2,
       "labelChange": {
         "changeType": "ADDED",
