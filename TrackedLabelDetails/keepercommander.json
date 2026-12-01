@@ -1,0 +1,14 @@
+[
+  {
+    "appName": "",
+    "appNewVersion": "v18.1.11",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/Keeper-Security/Commander/releases/download/v18.1.11/keeper-commander-mac-arm64-v18.1.11.pkg",
+    "downloadURLi386": "https://github.com/Keeper-Security/Commander/releases/download/v18.1.11/keeper-commander-mac-x86_64-v18.1.11.pkg",
+    "expectedTeamID": "234QNB7GCA",
+    "label": "keepercommander",
+    "name": "Keeper Commander",
+    "timeStamp": "2026-12-01T17:39:11Z",
+    "type": "pkg"
+  }
+]

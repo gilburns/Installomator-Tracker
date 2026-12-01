@@ -94,5 +94,17 @@
     "name": "GitKraken",
     "timeStamp": "2026-11-17T16:35:18Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "12.7.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://release.gitkraken.dev/gkd/production/normal/darwin/arm64/12.7.1/3Mrpe7DDuUyygVB9P7L3boPPgnv/GitKraken-v12.7.1.zip",
+    "downloadURLi386": "https://release.gitkraken.dev/gkd/production/normal/darwin/x64/12.7.1/3Mrs6uNgnMWU6uAoOr3uWfPm4NP/GitKraken-v12.7.1.zip",
+    "expectedTeamID": "T7QVVUTZQ8",
+    "label": "gitkraken",
+    "name": "GitKraken",
+    "timeStamp": "2026-12-01T17:35:15Z",
+    "type": "zip"
   }
 ]
