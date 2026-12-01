@@ -310,5 +310,18 @@
     "name": "Microsoft Word",
     "timeStamp": "2026-11-24T16:37:09Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "16.115.26112915",
+    "blockingProcesses": [
+      "Microsoft Word"
+    ],
+    "downloadURL": "https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_Word_16.115.26112915_Installer.pkg",
+    "expectedTeamID": "UBF8T346G9",
+    "label": "microsoftword",
+    "name": "Microsoft Word",
+    "timeStamp": "2026-12-01T16:45:47Z",
+    "type": "pkg"
   }
 ]

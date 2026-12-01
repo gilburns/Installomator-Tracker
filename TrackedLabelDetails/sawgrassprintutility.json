@@ -3,11 +3,21 @@
     "appName": "",
     "appNewVersion": "2026.3.2",
     "blockingProcesses": [],
-    "downloadURL": "https://print.sawgrassink.com/SawgrassPrintUtility.dmg",
     "expectedTeamID": "2DD4HMHX5K",
     "label": "sawgrassprintutility",
     "name": "Sawgrass Print Utility",
     "timeStamp": "2026-09-29T18:30:14Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2026.5.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://print.sawgrassink.com/SawgrassPrintUtility.dmg",
+    "expectedTeamID": "2DD4HMHX5K",
+    "label": "sawgrassprintutility",
+    "name": "Sawgrass Print Utility",
+    "timeStamp": "2026-12-01T16:50:32Z",
     "type": "dmg"
   }
 ]
