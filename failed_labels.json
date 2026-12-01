@@ -680,6 +680,11 @@
       "lastSeen": "2026-12-01T08:52:06Z",
       "reason": "missing appNewVersion"
     },
+    "pgadmin4": {
+      "firstSeen": "2026-12-01T09:47:00Z",
+      "lastSeen": "2026-12-01T09:47:00Z",
+      "reason": "missing appNewVersion"
+    },
     "pingplotter": {
       "firstSeen": "2026-11-26T22:39:37Z",
       "lastSeen": "2026-12-01T08:52:27Z",
