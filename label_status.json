@@ -1631,7 +1631,7 @@
     "appName": "Blackmagic Desktop Video/Desktop Video Setup.app",
     "appNewVersion": "16.6",
     "timeStamp": "2026-12-01T03:29:44Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://sw.blackmagicdesign.com/DesktopVideo/v16.6/Blackmagic_Desktop_Video_Macintosh_16.6.zip?Key-Pair-Id=APKAJTKA3ZJMJRQITVEA&Signature=f18FvpLLCD/T0tWNwaTgXvuOUpFPfW1QtpZEaecN6WfmUFzsnnihU/33sBHOjwFOXaoaV2H7cVF4/FKjG7xkjAW4SVeRv9y3fV8+oezP5AMHLrq71r47iaqjFpZ/balyNrFHT5sa2rMsAS6vJ09uHnl7KgYJdke+yyCkkIQgIkTKHkKi8IbXCHid/nMQIkGyj8B8493+RVJJoFC9E89YJgXXnXXc5aDezlpZ3Mt4Ir0f2Xlx2Kko1qyGURF825AXErj/36/6O/VlZRWLoDvC+qFJ8EmNyNMePEo8+NhtY/rBYsegNGndBxRffRyYd27+RgIGgs7QrydfetMnTlo+kQ==&Expires=1796106585",
     "expectedTeamID": "9ZGFBWLSYP",
     "type": "pkgInDmgInZip"
@@ -5844,7 +5844,7 @@
     "appName": "",
     "appNewVersion": "4.11.32",
     "timeStamp": "2026-11-12T06:41:59Z",
-    "status": "success",
+    "status": "downloadURL not found (HTTP 404)",
     "downloadURL": "https://ftp.hp.com/pub/softlib/software13/printers/hpdesignjetclick/HPClick-4.11.32.dmg",
     "expectedTeamID": "6HB5Y2QTA3",
     "type": "dmg"

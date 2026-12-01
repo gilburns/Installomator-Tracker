@@ -140,6 +140,11 @@
       "lastSeen": "2026-12-01T03:29:38Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blackmagicdesktopvideo": {
+      "firstSeen": "2026-12-01T04:29:00Z",
+      "lastSeen": "2026-12-01T04:29:00Z",
+      "reason": "missing appNewVersion"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2026-12-01T03:29:59Z",
@@ -389,6 +394,11 @@
       "firstSeen": "2026-11-26T22:31:14Z",
       "lastSeen": "2026-12-01T03:43:12Z",
       "reason": "missing appNewVersion"
+    },
+    "hpclick": {
+      "firstSeen": "2026-12-01T04:41:42Z",
+      "lastSeen": "2026-12-01T04:41:42Z",
+      "reason": "downloadURL not found (HTTP 404)"
     },
     "hpeasystart": {
       "firstSeen": "2026-11-26T22:31:15Z",
