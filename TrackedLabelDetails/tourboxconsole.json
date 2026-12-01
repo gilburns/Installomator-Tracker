@@ -1,0 +1,14 @@
+[
+  {
+    "appName": "",
+    "appNewVersion": "5.13.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://cdn.tourboxtech.com/prod/console/TourBoxInstall5.13.0_arm64_261125165152.zip",
+    "downloadURLi386": "https://cdn.tourboxtech.com/prod/console/TourBoxInstall5.13.0_intel_261125165325.zip",
+    "expectedTeamID": "8B253ZL4W9",
+    "label": "tourboxconsole",
+    "name": "TourBox Console",
+    "timeStamp": "2026-12-01T22:50:24Z",
+    "type": "pkgInZip"
+  }
+]

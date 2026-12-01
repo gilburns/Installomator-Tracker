@@ -42,5 +42,16 @@
     "name": "Company Portal",
     "timeStamp": "2026-11-09T21:33:39Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "53.2611001.000",
+    "blockingProcesses": [],
+    "downloadURL": "https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/CompanyPortal_5.2611.22-Installer.pkg",
+    "expectedTeamID": "UBF8T346G9",
+    "label": "microsoftcompanyportal",
+    "name": "Company Portal",
+    "timeStamp": "2026-12-01T22:40:44Z",
+    "type": "pkg"
   }
 ]

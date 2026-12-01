@@ -20,5 +20,16 @@
     "name": "HP Click",
     "timeStamp": "2026-11-12T06:41:59Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.14.20",
+    "blockingProcesses": [],
+    "downloadURL": "https://ftp.hp.com/pub/softlib/software13/printers/hpdesignjetclick/HPClick-4.14.20.dmg",
+    "expectedTeamID": "6HB5Y2QTA3",
+    "label": "hpclick",
+    "name": "HP Click",
+    "timeStamp": "2026-12-01T22:35:09Z",
+    "type": "dmg"
   }
 ]
