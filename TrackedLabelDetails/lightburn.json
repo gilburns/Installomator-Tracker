@@ -42,5 +42,16 @@
     "name": "LightBurn",
     "timeStamp": "2026-11-03T00:37:47Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.2.02",
+    "blockingProcesses": [],
+    "downloadURL": "https://files.release.lightburnsoftware.com/LightBurn/Release/LightBurn-v2.2.02/LightBurn.V2.2.02.dmg",
+    "expectedTeamID": "UWZQ3LL82C",
+    "label": "lightburn",
+    "name": "LightBurn",
+    "timeStamp": "2026-12-01T15:40:01Z",
+    "type": "dmg"
   }
 ]

@@ -1035,6 +1035,11 @@
       "lastSeen": "2026-12-01T14:55:22Z",
       "reason": "label does not set appNewVersion"
     },
+    "webex": {
+      "firstSeen": "2026-12-01T15:54:01Z",
+      "lastSeen": "2026-12-01T15:54:01Z",
+      "reason": "missing appNewVersion"
+    },
     "webexmeetings": {
       "firstSeen": "2026-11-26T22:48:42Z",
       "lastSeen": "2026-12-01T14:55:33Z",
@@ -1044,6 +1049,11 @@
       "firstSeen": "2026-11-26T22:48:42Z",
       "lastSeen": "2026-12-01T14:55:33Z",
       "reason": "label does not set appNewVersion"
+    },
+    "webexvdiplugin": {
+      "firstSeen": "2026-12-01T15:54:01Z",
+      "lastSeen": "2026-12-01T15:54:01Z",
+      "reason": "missing appNewVersion and downloadURL"
     },
     "weprint": {
       "firstSeen": "2026-11-26T22:48:49Z",
