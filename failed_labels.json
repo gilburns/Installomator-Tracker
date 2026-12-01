@@ -320,6 +320,11 @@
       "lastSeen": "2026-11-30T22:31:49Z",
       "reason": "missing appNewVersion"
     },
+    "fujifilmwebcam": {
+      "firstSeen": "2026-12-01T01:44:08Z",
+      "lastSeen": "2026-12-01T01:44:08Z",
+      "reason": "missing downloadURL"
+    },
     "googledrivebackupandsync": {
       "firstSeen": "2026-11-26T22:30:26Z",
       "lastSeen": "2026-11-30T22:32:52Z",
