@@ -20,5 +20,16 @@
     "name": "Cloudya",
     "timeStamp": "2026-08-21T18:12:29Z",
     "type": "appInDmgInZip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.4.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://cdn.cloudya.com/cloudya-2.4.0-mac.zip",
+    "expectedTeamID": "X26F74J8TH",
+    "label": "cloudya",
+    "name": "Cloudya",
+    "timeStamp": "2026-12-01T10:29:02Z",
+    "type": "appInDmgInZip"
   }
 ]

@@ -86,5 +86,17 @@
     "name": "DbVisualizer",
     "timeStamp": "2026-11-19T16:26:09Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "26.3.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.dbvis.net/product_download/dbvis-26.3.1/media/dbvis_macos-aarch64_26_3_1.dmg",
+    "downloadURLi386": "https://downloads.dbvis.net/product_download/dbvis-26.3.1/media/dbvis_macos-x64_26_3_1.dmg",
+    "expectedTeamID": "U9TP5KYV49",
+    "label": "dbvisualizer",
+    "name": "DbVisualizer",
+    "timeStamp": "2026-12-01T10:30:25Z",
+    "type": "dmg"
   }
 ]
