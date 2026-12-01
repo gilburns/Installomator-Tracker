@@ -420,6 +420,11 @@
       "lastSeen": "2026-12-01T08:44:19Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "inkscape": {
+      "firstSeen": "2026-12-01T12:45:20Z",
+      "lastSeen": "2026-12-01T12:45:20Z",
+      "reason": "missing appNewVersion"
+    },
     "ipvisionconnect": {
       "firstSeen": "2026-11-26T22:32:01Z",
       "lastSeen": "2026-12-01T08:44:43Z",

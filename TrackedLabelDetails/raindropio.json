@@ -22,5 +22,17 @@
     "name": "Raindrop.io",
     "timeStamp": "2026-07-28T18:55:19Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "5.8.7",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/raindropio/desktop/releases/download/v5.8.7/Raindrop-arm64.dmg",
+    "downloadURLi386": "https://github.com/raindropio/desktop/releases/download/v5.8.7/Raindrop-x64.dmg",
+    "expectedTeamID": "7459JWM5TY",
+    "label": "raindropio",
+    "name": "Raindrop.io",
+    "timeStamp": "2026-12-01T12:53:58Z",
+    "type": "dmg"
   }
 ]

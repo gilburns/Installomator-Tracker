@@ -9,5 +9,16 @@
     "name": "FoolCat",
     "timeStamp": "2026-11-26T01:29:17Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "26.2.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://updates.hedge.video/foolcat/macos/updates/production/FoolCat_20261127150008_v26.2.1b280/FoolCat-280.zip",
+    "expectedTeamID": "A43D9X8EYU",
+    "label": "foolcat",
+    "name": "FoolCat",
+    "timeStamp": "2026-12-01T12:42:19Z",
+    "type": "zip"
   }
 ]
