@@ -12,11 +12,13 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-26T07:57:45Z",
-      "updatedAt": "2026-11-26T14:29:02Z",
+      "updatedAt": "2026-12-01T13:30:47Z",
       "baseBranch": "main",
       "headBranch": "jabradirect",
       "headRepository": "macmangr/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [
         {
@@ -25,7 +27,9 @@
           "submittedAt": "2026-11-26T14:29:01Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "53f8b33fd853797a953b633e92cbcfe5bfd8c116",

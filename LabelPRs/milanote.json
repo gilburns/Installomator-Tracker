@@ -12,11 +12,13 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-26T14:10:07Z",
-      "updatedAt": "2026-11-27T14:47:03Z",
+      "updatedAt": "2026-12-01T13:31:12Z",
       "baseBranch": "main",
       "headBranch": "new-label/milanote",
       "headRepository": "it-mofakult/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "CHANGES_REQUESTED",
       "reviews": [
         {

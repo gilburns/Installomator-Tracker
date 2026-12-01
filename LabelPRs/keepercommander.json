@@ -12,14 +12,24 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-27T05:30:51Z",
-      "updatedAt": "2026-11-27T05:33:13Z",
+      "updatedAt": "2026-12-01T13:30:06Z",
       "baseBranch": "main",
       "headBranch": "support-keepercommander",
       "headRepository": "kenchan0130/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-01T13:29:37Z"
+        }
+      ],
+      "requestedReviewers": [
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "df78db3ae16ad72196ddfc5dec10d1180307607b",
