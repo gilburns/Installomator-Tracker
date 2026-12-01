@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-10-20T20:13:02Z",
-      "updatedAt": "2026-11-12T15:15:41Z",
+      "updatedAt": "2026-12-01T01:53:49Z",
       "baseBranch": "main",
       "headBranch": "label/systoolsmacemlconverter",
       "headRepository": "jonpage-upstart/Installomator",
@@ -34,7 +34,7 @@
       "checksState": "SUCCESS",
       "headCommit": "868b2f4bc4d36229d94bcaa6c1a8eb943fdc43ce",
       "commitCount": 1,
-      "commentCount": 0,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "ADDED",

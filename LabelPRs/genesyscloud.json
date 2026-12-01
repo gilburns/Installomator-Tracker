@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-10-20T20:12:42Z",
-      "updatedAt": "2026-11-12T15:15:46Z",
+      "updatedAt": "2026-12-01T01:57:46Z",
       "baseBranch": "main",
       "headBranch": "label/genesyscloud",
       "headRepository": "jonpage-upstart/Installomator",
@@ -20,10 +20,14 @@
         "application"
       ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [
-        "gilburns"
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-01T01:57:45Z"
+        }
       ],
+      "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "695a64a36d44d1737bb1a37475415ae715861993",

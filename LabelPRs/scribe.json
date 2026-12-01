@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-10-20T20:12:51Z",
-      "updatedAt": "2026-11-12T15:15:42Z",
+      "updatedAt": "2026-12-01T01:54:28Z",
       "baseBranch": "main",
       "headBranch": "label/scribe",
       "headRepository": "jonpage-upstart/Installomator",
@@ -34,7 +34,7 @@
       "checksState": "SUCCESS",
       "headCommit": "c8571bd55839ec9cb2aa040979033cb47209135e",
       "commitCount": 1,
-      "commentCount": 0,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "ADDED",
