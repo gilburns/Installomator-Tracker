@@ -32,11 +32,24 @@
       "Autodesk Fusion 360",
       "Fusion 360"
     ],
-    "downloadURL": "https://dl.appstreaming.autodesk.com/production/installers/Autodesk%20Fusion%20Admin%20Install.pkg",
     "expectedTeamID": "XXKJ396S2Y",
     "label": "autodeskfusion360admininstall",
     "name": "Autodesk Fusion 360 Admin Install",
     "timeStamp": "2026-10-29T06:11:02Z",
+    "type": "pkg"
+  },
+  {
+    "appName": "Autodesk Fusion 360.app",
+    "appNewVersion": "2707.1.23",
+    "blockingProcesses": [
+      "Autodesk Fusion 360",
+      "Fusion 360"
+    ],
+    "downloadURL": "https://dl.appstreaming.autodesk.com/production/installers/Autodesk%20Fusion%20Admin%20Install.pkg",
+    "expectedTeamID": "XXKJ396S2Y",
+    "label": "autodeskfusion360admininstall",
+    "name": "Autodesk Fusion 360 Admin Install",
+    "timeStamp": "2026-12-01T02:31:36Z",
     "type": "pkg"
   }
 ]
