@@ -130,5 +130,16 @@
     "name": "Camtasia",
     "timeStamp": "2026-11-16T14:40:37Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2027.0.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.techsmith.com/camtasiamac/releases/2027.0.2/camtasia.dmg",
+    "expectedTeamID": "7TQL462TU8",
+    "label": "camtasia2025",
+    "name": "Camtasia",
+    "timeStamp": "2026-12-01T13:27:54Z",
+    "type": "dmg"
   }
 ]
