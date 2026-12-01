@@ -13,5 +13,20 @@
     "name": "FxFactory",
     "timeStamp": "2026-11-18T03:34:26Z",
     "type": "pkgInZip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "9.0.8",
+    "blockingProcesses": [
+      "FxFactory",
+      "Final Cut Pro",
+      "Motion"
+    ],
+    "downloadURL": "https://files.fxfactory.com/fxfactory/FxFactory-9.0.8-8781.zip",
+    "expectedTeamID": "AZLNLGPTT3",
+    "label": "fxfactory",
+    "name": "FxFactory",
+    "timeStamp": "2026-12-01T21:33:04Z",
+    "type": "pkgInZip"
   }
 ]
