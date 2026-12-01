@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-27T20:29:24Z",
-      "updatedAt": "2026-12-01T18:23:31Z",
+      "updatedAt": "2026-12-01T23:44:01Z",
       "baseBranch": "main",
       "headBranch": "add-diktator-direct",
       "headRepository": "energissimo-mg/Installomator",
@@ -27,7 +27,9 @@
           "submittedAt": "2026-11-30T02:55:28Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "edf3ccdc960d518a4303b59e8a1d0b5a1ad08f05",

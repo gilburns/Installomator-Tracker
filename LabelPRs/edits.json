@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-06T19:15:37Z",
-      "updatedAt": "2026-12-01T22:15:48Z",
+      "updatedAt": "2026-12-01T23:08:55Z",
       "baseBranch": "main",
       "headBranch": "label-edits",
       "headRepository": "ajamaya1/Installomator",
@@ -23,8 +23,8 @@
       "reviews": [
         {
           "reviewer": "uurazzle",
-          "state": "CHANGES_REQUESTED",
-          "submittedAt": "2026-11-10T16:00:45Z"
+          "state": "APPROVED",
+          "submittedAt": "2026-12-01T23:08:55Z"
         },
         {
           "reviewer": "gilburns",
