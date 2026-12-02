@@ -119,5 +119,16 @@
     "name": "Close.io",
     "timeStamp": "2026-11-03T12:27:41Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "9.5.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/closeio/closeio-desktop-releases/releases/download/v9.5.0/Close-9.5.0.dmg",
+    "expectedTeamID": "WTNQ6773UC",
+    "label": "closeio",
+    "name": "Close.io",
+    "timeStamp": "2026-12-02T08:33:13Z",
+    "type": "dmg"
   }
 ]
