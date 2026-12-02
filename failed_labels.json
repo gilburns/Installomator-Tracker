@@ -140,6 +140,11 @@
       "lastSeen": "2026-12-02T21:25:20Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blackmagiccameras": {
+      "firstSeen": "2026-12-02T22:24:18Z",
+      "lastSeen": "2026-12-02T22:24:18Z",
+      "reason": "missing appNewVersion"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2026-12-02T21:25:45Z",
@@ -173,6 +178,16 @@
     "chromeremotedesktop": {
       "firstSeen": "2026-11-26T22:21:04Z",
       "lastSeen": "2026-12-02T21:27:51Z",
+      "reason": "missing appNewVersion"
+    },
+    "chronoagent": {
+      "firstSeen": "2026-12-02T22:26:58Z",
+      "lastSeen": "2026-12-02T22:26:58Z",
+      "reason": "missing appNewVersion"
+    },
+    "chronosync": {
+      "firstSeen": "2026-12-02T22:27:18Z",
+      "lastSeen": "2026-12-02T22:27:18Z",
       "reason": "missing appNewVersion"
     },
     "cinema4d2023": {
