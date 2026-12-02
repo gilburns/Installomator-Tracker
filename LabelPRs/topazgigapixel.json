@@ -3,51 +3,36 @@
   "labelFile": "fragments/labels/topazgigapixel.sh",
   "pullRequests": [
     {
-      "number": 3690,
-      "title": "Point topaz labels at Topaz Gigapixel, Photo and Video; keep the AI apps as their own labels",
-      "url": "https://github.com/Installomator/Installomator/pull/3690",
+      "number": 3704,
+      "title": "topazgigapixel: download Topaz Gigapixel instead of Topaz Gigapixel AI",
+      "url": "https://github.com/Installomator/Installomator/pull/3704",
       "author": {
         "login": "perkolatte",
         "url": "https://github.com/perkolatte"
       },
       "isDraft": false,
-      "createdAt": "2026-11-30T05:52:02Z",
-      "updatedAt": "2026-12-02T20:43:47Z",
+      "createdAt": "2026-12-02T21:48:57Z",
+      "updatedAt": "2026-12-02T21:49:47Z",
       "baseBranch": "main",
-      "headBranch": "topaz-studio-labels",
+      "headBranch": "topazgigapixel-studio",
       "headRepository": "perkolatte/Installomator",
-      "prLabels": [
-        "application"
-      ],
-      "reviewDecision": "CHANGES_REQUESTED",
-      "reviews": [
-        {
-          "reviewer": "uurazzle",
-          "state": "CHANGES_REQUESTED",
-          "submittedAt": "2026-12-02T20:43:47Z"
-        }
-      ],
-      "requestedReviewers": [
-        "gilburns"
-      ],
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "a70c5a79f9723e8b883616de155c62754673a4d3",
+      "headCommit": "1f1185b372ef85e004bf5ed9ae5f98cfdc68c368",
       "commitCount": 1,
       "commentCount": 0,
-      "changedFileCount": 6,
+      "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
         "additions": 8,
         "deletions": 7
       },
       "labelsInPR": [
-        "topazgigapixel",
-        "topazgigapixelai",
-        "topazphoto",
-        "topazphotoai",
-        "topazvideo",
-        "topazvideoai"
+        "topazgigapixel"
       ]
     }
   ]

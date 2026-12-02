@@ -3,48 +3,36 @@
   "labelFile": "fragments/labels/zulujdk13.sh",
   "pullRequests": [
     {
-      "number": 3691,
-      "title": "zulujdk11, zulujdk13, zulujdk15: read the download URL from the Azul metadata API",
-      "url": "https://github.com/Installomator/Installomator/pull/3691",
+      "number": 3709,
+      "title": "zulujdk13: read the download URL from the Azul metadata API",
+      "url": "https://github.com/Installomator/Installomator/pull/3709",
       "author": {
         "login": "perkolatte",
         "url": "https://github.com/perkolatte"
       },
       "isDraft": false,
-      "createdAt": "2026-11-30T06:03:39Z",
-      "updatedAt": "2026-12-02T20:47:07Z",
+      "createdAt": "2026-12-02T21:49:40Z",
+      "updatedAt": "2026-12-02T21:49:40Z",
       "baseBranch": "main",
-      "headBranch": "zulu-jdk-azul-api",
+      "headBranch": "zulujdk13-azul-api",
       "headRepository": "perkolatte/Installomator",
-      "prLabels": [
-        "application"
-      ],
-      "reviewDecision": "CHANGES_REQUESTED",
-      "reviews": [
-        {
-          "reviewer": "uurazzle",
-          "state": "CHANGES_REQUESTED",
-          "submittedAt": "2026-12-02T20:47:07Z"
-        }
-      ],
-      "requestedReviewers": [
-        "gilburns"
-      ],
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "a03d625ca81a885bcd572f43f43c99c33c506841",
+      "headCommit": "f33f32f6c811a0f30cfb0bd9bda084c699d80ed5",
       "commitCount": 1,
       "commentCount": 0,
-      "changedFileCount": 3,
+      "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
         "additions": 6,
         "deletions": 6
       },
       "labelsInPR": [
-        "zulujdk11",
-        "zulujdk13",
-        "zulujdk15"
+        "zulujdk13"
       ]
     }
   ]
