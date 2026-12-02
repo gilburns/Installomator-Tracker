@@ -23,11 +23,21 @@
     "appName": "lghub.app",
     "appNewVersion": "2026.7.1011216",
     "blockingProcesses": [],
-    "downloadURL": "https://download01.logi.com/web/ftp/pub/techsupport/gaming/lghub_installer.zip",
     "expectedTeamID": "QED4VVPZWA",
     "label": "logitechghub",
     "name": "Logi G-HUB",
     "timeStamp": "2026-11-05T17:31:25Z",
+    "type": "zip"
+  },
+  {
+    "appName": "lghub.app",
+    "appNewVersion": "2026.8.1032159",
+    "blockingProcesses": [],
+    "downloadURL": "https://download01.logi.com/web/ftp/pub/techsupport/gaming/lghub_installer.zip",
+    "expectedTeamID": "QED4VVPZWA",
+    "label": "logitechghub",
+    "name": "Logi G-HUB",
+    "timeStamp": "2026-12-02T16:42:02Z",
     "type": "zip"
   }
 ]
