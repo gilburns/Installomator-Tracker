@@ -685,6 +685,11 @@
       "lastSeen": "2026-12-02T09:46:20Z",
       "reason": "label does not set appNewVersion"
     },
+    "polleverywhere": {
+      "firstSeen": "2026-12-02T11:43:20Z",
+      "lastSeen": "2026-12-02T11:43:20Z",
+      "reason": "missing appNewVersion"
+    },
     "portingkit": {
       "firstSeen": "2026-11-26T22:39:54Z",
       "lastSeen": "2026-12-02T09:46:37Z",

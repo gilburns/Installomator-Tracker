@@ -75,5 +75,16 @@
     "name": "Bitwig Studio",
     "timeStamp": "2026-11-10T16:21:01Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "6.1.10",
+    "blockingProcesses": [],
+    "downloadURL": "https://www.bitwig.com/dl/Bitwig%20Studio/6.1.10/installer_mac/",
+    "expectedTeamID": "2B6K987585",
+    "label": "bitwigstudio",
+    "name": "Bitwig Studio",
+    "timeStamp": "2026-12-02T11:24:28Z",
+    "type": "dmg"
   }
 ]
