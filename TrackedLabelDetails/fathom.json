@@ -103,12 +103,22 @@
     "appName": "",
     "appNewVersion": "3.15.0",
     "blockingProcesses": [],
+    "expectedTeamID": "JH7GAYKCUH",
+    "label": "fathom",
+    "name": "Fathom",
+    "timeStamp": "2026-11-19T01:28:38Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.15.1",
+    "blockingProcesses": [],
     "downloadURL": "https://electron-update.fathom.video/download/dmg_arm64",
     "downloadURLi386": "https://electron-update.fathom.video/download/dmg",
     "expectedTeamID": "JH7GAYKCUH",
     "label": "fathom",
     "name": "Fathom",
-    "timeStamp": "2026-11-19T01:28:38Z",
+    "timeStamp": "2026-12-02T02:41:11Z",
     "type": "dmg"
   }
 ]
