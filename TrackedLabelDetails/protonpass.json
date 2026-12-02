@@ -42,5 +42,16 @@
     "name": "Proton Pass",
     "timeStamp": "2026-11-23T10:38:35Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.45.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://proton.me/download/pass/macos/ProtonPass_1.45.0.dmg",
+    "expectedTeamID": "2SB5Z68H26",
+    "label": "protonpass",
+    "name": "Proton Pass",
+    "timeStamp": "2026-12-02T09:47:05Z",
+    "type": "dmg"
   }
 ]
