@@ -10,5 +10,17 @@
     "name": "ownCloud",
     "timeStamp": "2026-07-03T15:59:04Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "7.2.0.20063",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-arm64.pkg",
+    "downloadURLi386": "https://github.com/owncloud/client/releases/download/v7.2.0/ownCloud-7.2.0.20063-x86_64.pkg",
+    "expectedTeamID": "4AP2STM4H5",
+    "label": "owncloud",
+    "name": "ownCloud",
+    "timeStamp": "2026-12-02T21:47:11Z",
+    "type": "pkg"
   }
 ]
