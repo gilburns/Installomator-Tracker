@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-01T23:51:31Z",
-      "updatedAt": "2026-12-02T00:24:37Z",
+      "updatedAt": "2026-12-02T14:33:25Z",
       "baseBranch": "main",
       "headBranch": "update-cursorai-label",
       "headRepository": "a-martin253/Installomator",
@@ -20,10 +20,14 @@
         "application"
       ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [
-        "gilburns"
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-02T14:33:24Z"
+        }
       ],
+      "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "02d3c6219b8aad8d6e53bf912fede319e5f0bfbb",
