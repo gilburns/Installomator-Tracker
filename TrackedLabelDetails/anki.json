@@ -88,5 +88,17 @@
     "name": "Anki",
     "timeStamp": "2026-11-04T15:19:21Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "26.9.5",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-mac-apple.dmg",
+    "downloadURLi386": "https://github.com/ankitects/anki/releases/download/26.09.5/anki-26.09.5-mac-intel.dmg",
+    "expectedTeamID": "ZL66D3NMZM",
+    "label": "anki",
+    "name": "Anki",
+    "timeStamp": "2026-12-02T13:24:21Z",
+    "type": "dmg"
   }
 ]
