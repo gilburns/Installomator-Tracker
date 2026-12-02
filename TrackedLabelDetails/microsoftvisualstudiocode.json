@@ -453,5 +453,18 @@
     "name": "Visual Studio Code",
     "timeStamp": "2026-11-25T09:38:19Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.149.0",
+    "blockingProcesses": [
+      "Code"
+    ],
+    "downloadURL": "https://vscode.download.prss.microsoft.com/dbazure/download/stable/fd90a6deb021003d28f232fd2199a70348aa3d28/VSCode-darwin-universal.zip",
+    "expectedTeamID": "UBF8T346G9",
+    "label": "microsoftvisualstudiocode",
+    "name": "Visual Studio Code",
+    "timeStamp": "2026-12-02T12:51:04Z",
+    "type": "zip"
   }
 ]

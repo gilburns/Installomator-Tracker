@@ -43,11 +43,21 @@
     "appName": "",
     "appNewVersion": "13.3.0",
     "blockingProcesses": [],
-    "downloadURL": "https://osx.telegram.org/updates/Telegram.dmg",
     "expectedTeamID": "6N38VWS5BX",
     "label": "telegram",
     "name": "Telegram",
     "timeStamp": "2026-11-28T20:52:08Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "13.4.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://osx.telegram.org/updates/Telegram.dmg",
+    "expectedTeamID": "6N38VWS5BX",
+    "label": "telegram",
+    "name": "Telegram",
+    "timeStamp": "2026-12-02T12:58:20Z",
     "type": "dmg"
   }
 ]
