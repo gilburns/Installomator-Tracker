@@ -12,24 +12,28 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-01T23:51:31Z",
-      "updatedAt": "2026-12-01T23:51:31Z",
+      "updatedAt": "2026-12-02T00:24:37Z",
       "baseBranch": "main",
       "headBranch": "update-cursorai-label",
       "headRepository": "a-martin253/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
-      "checksState": "PENDING",
-      "headCommit": "37c3ad351d9b20eb76221c63094102dbe1f9351e",
-      "commitCount": 1,
-      "commentCount": 0,
+      "checksState": "SUCCESS",
+      "headCommit": "02d3c6219b8aad8d6e53bf912fede319e5f0bfbb",
+      "commitCount": 2,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
         "additions": 3,
-        "deletions": 3
+        "deletions": 2
       },
       "labelsInPR": [
         "cursorai"
