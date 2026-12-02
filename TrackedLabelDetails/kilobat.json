@@ -878,5 +878,16 @@
     "name": "Kilobat",
     "timeStamp": "2026-11-30T14:36:27Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.55.3",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/seifip/kilobat-releases/releases/download/v1.55.3/Kilobat-1.55.3.dmg",
+    "expectedTeamID": "HAR874R67J",
+    "label": "kilobat",
+    "name": "Kilobat",
+    "timeStamp": "2026-12-02T17:36:47Z",
+    "type": "dmg"
   }
 ]
