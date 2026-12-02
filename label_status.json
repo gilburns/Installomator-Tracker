@@ -484,7 +484,7 @@
     "appName": "",
     "appNewVersion": "2.8.14",
     "timeStamp": "2026-11-08T18:49:53Z",
-    "status": "missing appNewVersion and downloadURL",
+    "status": "success",
     "downloadURL": "https://s3.amazonaws.com/AmadeusPro2/AmadeusPro_2.8.14.zip",
     "expectedTeamID": "FWDH9W45C2",
     "type": "zip"
@@ -1631,7 +1631,7 @@
     "appName": "Blackmagic Desktop Video/Desktop Video Setup.app",
     "appNewVersion": "16.6",
     "timeStamp": "2026-12-01T03:29:44Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://sw.blackmagicdesign.com/DesktopVideo/v16.6/Blackmagic_Desktop_Video_Macintosh_16.6.zip?Key-Pair-Id=APKAJTKA3ZJMJRQITVEA&Signature=f18FvpLLCD/T0tWNwaTgXvuOUpFPfW1QtpZEaecN6WfmUFzsnnihU/33sBHOjwFOXaoaV2H7cVF4/FKjG7xkjAW4SVeRv9y3fV8+oezP5AMHLrq71r47iaqjFpZ/balyNrFHT5sa2rMsAS6vJ09uHnl7KgYJdke+yyCkkIQgIkTKHkKi8IbXCHid/nMQIkGyj8B8493+RVJJoFC9E89YJgXXnXXc5aDezlpZ3Mt4Ir0f2Xlx2Kko1qyGURF825AXErj/36/6O/VlZRWLoDvC+qFJ8EmNyNMePEo8+NhtY/rBYsegNGndBxRffRyYd27+RgIGgs7QrydfetMnTlo+kQ==&Expires=1796106585",
     "expectedTeamID": "9ZGFBWLSYP",
     "type": "pkgInDmgInZip"
@@ -1934,7 +1934,7 @@
     "appName": "",
     "appNewVersion": "9.19.0",
     "timeStamp": "2026-12-01T23:22:56Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://calibre-ebook.com/dist/osx",
     "expectedTeamID": "NTY7FVCEKP",
     "type": "dmg"
@@ -2785,7 +2785,7 @@
     "appName": "",
     "appNewVersion": "https://download.clipgrab.org/ClipGrab-4.0.0-beta2.dmg",
     "timeStamp": "2026-08-14T18:22:29Z",
-    "status": "invalid JSON output",
+    "status": "missing appNewVersion",
     "downloadURL": "https://download.clipgrab.org/ClipGrab-4.0.0-beta2.dmg",
     "expectedTeamID": "E8BJ3ZV5W8",
     "type": "dmg"
@@ -3591,10 +3591,10 @@
     "label": "discordcanary",
     "name": "Discord Canary",
     "appName": "",
-    "appNewVersion": "0.0.1599",
-    "timeStamp": "2026-11-30T18:30:37Z",
+    "appNewVersion": "0.0.1600",
+    "timeStamp": "2026-12-02T19:30:23Z",
     "status": "success",
-    "downloadURL": "https://canary.dl2.discordapp.net/distro/app/canary/osx/universal/0.0.1599/DiscordCanary.dmg",
+    "downloadURL": "https://canary.dl2.discordapp.net/distro/app/canary/osx/universal/0.0.1600/DiscordCanary.dmg",
     "expectedTeamID": "53Q6R32WPB",
     "type": "dmg"
   },
@@ -5007,7 +5007,7 @@
     "appName": "",
     "appNewVersion": "2.1",
     "timeStamp": "2026-07-03T15:46:35Z",
-    "status": "missing downloadURL",
+    "status": "success",
     "downloadURL": "https://dl.fujifilm-x.com/support/software/x-webcam-mac210-z0lr203j/XWebcamIns210.pkg",
     "expectedTeamID": "34LRP8AV2M",
     "type": "pkg"
@@ -5018,7 +5018,7 @@
     "appName": "",
     "appNewVersion": "9.0.8",
     "timeStamp": "2026-12-01T21:33:04Z",
-    "status": "downloadURL not found (HTTP 404)",
+    "status": "success",
     "downloadURL": "https://files.fxfactory.com/fxfactory/FxFactory-9.0.8-8781.zip",
     "expectedTeamID": "AZLNLGPTT3",
     "type": "pkgInZip"
