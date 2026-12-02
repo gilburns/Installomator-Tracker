@@ -37,5 +37,18 @@
     "name": "CrashPlan",
     "timeStamp": "2026-10-29T18:12:16Z",
     "type": "pkgInDmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "12.2.0",
+    "blockingProcesses": [
+      "NONE"
+    ],
+    "downloadURL": "https://download.crashplan.com/installs/agent/cloud/12.2.0/135/install/CrashPlan_12.2.0_135_Mac.dmg",
+    "expectedTeamID": "UGHXR79U6M",
+    "label": "crashplansmb",
+    "name": "CrashPlan",
+    "timeStamp": "2026-12-02T03:32:33Z",
+    "type": "pkgInDmg"
   }
 ]
