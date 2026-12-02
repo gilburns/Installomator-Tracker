@@ -284,5 +284,18 @@
     "name": "Firefox",
     "timeStamp": "2026-11-24T14:29:29Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "161.0.1",
+    "blockingProcesses": [
+      "firefox"
+    ],
+    "downloadURL": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/win32/en-US/Firefox%20Setup%20161.0.1.exe",
+    "expectedTeamID": "43AQ936H96",
+    "label": "firefox_da",
+    "name": "Firefox",
+    "timeStamp": "2026-12-02T14:38:47Z",
+    "type": "dmg"
   }
 ]
