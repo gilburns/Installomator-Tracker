@@ -394,12 +394,22 @@
     "appName": "",
     "appNewVersion": "12.39.2",
     "blockingProcesses": [],
+    "expectedTeamID": "H7H8Q7M5CK",
+    "label": "postman",
+    "name": "Postman",
+    "timeStamp": "2026-12-01T07:50:59Z",
+    "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "12.39.4",
+    "blockingProcesses": [],
     "downloadURL": "https://dl.pstmn.io/download/latest/osx_arm64",
     "downloadURLi386": "https://dl.pstmn.io/download/latest/osx_64",
     "expectedTeamID": "H7H8Q7M5CK",
     "label": "postman",
     "name": "Postman",
-    "timeStamp": "2026-12-01T07:50:59Z",
+    "timeStamp": "2026-12-02T04:49:00Z",
     "type": "zip"
   }
 ]

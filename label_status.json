@@ -1934,7 +1934,7 @@
     "appName": "",
     "appNewVersion": "9.19.0",
     "timeStamp": "2026-12-01T23:22:56Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://calibre-ebook.com/dist/osx",
     "expectedTeamID": "NTY7FVCEKP",
     "type": "dmg"
@@ -2089,7 +2089,7 @@
     "appName": "",
     "appNewVersion": "9.9.0",
     "timeStamp": "2026-11-25T09:22:55Z",
-    "status": "missing appNewVersion and downloadURL",
+    "status": "success",
     "downloadURL": "https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_9_9_0_4841_capcutpc_0_creatortool_nosandbox.dmg",
     "expectedTeamID": "22MMUN2RN5",
     "type": "dmg"
@@ -8120,7 +8120,7 @@
     "appName": "",
     "appNewVersion": "17.0.1",
     "timeStamp": "2026-07-13T07:22:43Z",
-    "status": "downloadURL not found (HTTP 404)",
+    "status": "success",
     "downloadURL": "https://mestrelab.com/downloads/mnova/mac/MestReNova-17.0.1-41952.dmg",
     "expectedTeamID": "DH5EKRR34H",
     "type": "dmg"
@@ -10331,8 +10331,8 @@
     "label": "postman",
     "name": "Postman",
     "appName": "",
-    "appNewVersion": "12.39.2",
-    "timeStamp": "2026-12-01T07:50:59Z",
+    "appNewVersion": "12.39.4",
+    "timeStamp": "2026-12-02T04:49:00Z",
     "status": "success",
     "downloadURL": "https://dl.pstmn.io/download/latest/osx_arm64",
     "downloadURLi386": "https://dl.pstmn.io/download/latest/osx_64",
