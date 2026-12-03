@@ -31,5 +31,16 @@
     "name": "Synergy Baseball",
     "timeStamp": "2026-10-08T18:30:39Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.0.9.607",
+    "blockingProcesses": [],
+    "downloadURL": "https://www.synergysportstech.com/baseballclient/MacOS/Synergy_Baseball_2_0_9_607_osx-arm64.dmg",
+    "expectedTeamID": "BATB6XS52B",
+    "label": "synergybaseball",
+    "name": "Synergy Baseball",
+    "timeStamp": "2026-12-03T14:54:28Z",
+    "type": "dmg"
   }
 ]
