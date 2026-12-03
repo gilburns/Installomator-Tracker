@@ -1519,7 +1519,7 @@
     "appName": "",
     "appNewVersion": "5.1.3",
     "timeStamp": "2026-11-12T22:17:14Z",
-    "status": "missing appNewVersion and downloadURL",
+    "status": "success",
     "downloadURL": "https://cf-pub.bitfocus.io/companion/companion/companion-mac-arm64-5.1.3-10036-stable-93ea3fa61c.dmg",
     "downloadURLi386": "https://cf-pub.bitfocus.io/companion/companion/companion-mac-x64-5.1.3-10036-stable-93ea3fa61c.dmg",
     "expectedTeamID": "FGQ2G3HYBT",
@@ -1967,7 +1967,7 @@
     "appName": "",
     "appNewVersion": "2.9.1.30073",
     "timeStamp": "2026-11-19T17:19:07Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://releases.reincubate.com/camo/camo-macos-latest.zip",
     "expectedTeamID": "Q248YREB53",
     "type": "zip"
@@ -4233,11 +4233,11 @@
     "label": "emdash",
     "name": "Emdash",
     "appName": "",
-    "appNewVersion": "1.2.13",
-    "timeStamp": "2026-11-19T20:27:44Z",
+    "appNewVersion": "1.2.14",
+    "timeStamp": "2026-12-03T09:34:45Z",
     "status": "success",
-    "downloadURL": "https://github.com/generalaction/emdash/releases/download/v1.2.13/emdash-arm64.dmg",
-    "downloadURLi386": "https://github.com/generalaction/emdash/releases/download/v1.2.13/emdash-x64.dmg",
+    "downloadURL": "https://github.com/generalaction/emdash/releases/download/v1.2.14/emdash-arm64.dmg",
+    "downloadURLi386": "https://github.com/generalaction/emdash/releases/download/v1.2.14/emdash-x64.dmg",
     "expectedTeamID": "2AZ6648627",
     "type": "dmg"
   },
@@ -4358,7 +4358,7 @@
     "appName": "",
     "appNewVersion": "1.6.2",
     "timeStamp": "2026-07-03T15:45:39Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://github.com/gao-sun/eul/releases/download/v1.6.2/eul.app.zip",
     "expectedTeamID": "M8G2RFZVFV",
     "type": "zip"
@@ -4378,10 +4378,10 @@
     "label": "evernote",
     "name": "Evernote",
     "appName": "",
-    "appNewVersion": "11.44.6",
-    "timeStamp": "2026-11-26T09:27:10Z",
+    "appNewVersion": "11.45.7",
+    "timeStamp": "2026-12-03T09:35:05Z",
     "status": "success",
-    "downloadURL": "https://mac.desktop.evernote.com/builds/Evernote-11.44.6-mac-ddl-stage-20261123123207-a56163311f15eccea2754f37d8707b42a04262a2.dmg",
+    "downloadURL": "https://mac.desktop.evernote.com/builds/Evernote-11.45.7-mac-ddl-stage-20261130133509-92086d330b5b2ad49f7f6f20e622febceee87633.dmg",
     "expectedTeamID": "Q79WDW8YH9",
     "type": "dmg"
   },
@@ -4749,7 +4749,7 @@
     "appName": "",
     "appNewVersion": "161.0.1",
     "timeStamp": "2026-12-02T14:38:48Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/mac/en-US/Firefox%20161.0.1.dmg",
     "expectedTeamID": "43AQ936H96",
     "type": "dmg"
@@ -4760,7 +4760,7 @@
     "appName": "",
     "appNewVersion": "161.0.1",
     "timeStamp": "2026-12-02T14:38:49Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/mac/en-US/Firefox%20161.0.1.dmg",
     "expectedTeamID": "43AQ936H96",
     "type": "dmg"
@@ -4771,7 +4771,7 @@
     "appName": "",
     "appNewVersion": "162.0b5",
     "timeStamp": "2026-12-02T16:35:28Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/162.0b5/mac/en-US/Firefox%20162.0b5.dmg",
     "expectedTeamID": "43AQ936H96",
     "type": "dmg"
@@ -4782,7 +4782,7 @@
     "appName": "",
     "appNewVersion": "153.8.0",
     "timeStamp": "2026-11-24T14:29:34Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/mac/en-US/Firefox%20153.8.0esr.pkg",
     "expectedTeamID": "43AQ936H96",
     "type": "pkg"
@@ -4804,7 +4804,7 @@
     "appName": "",
     "appNewVersion": "161.0.1",
     "timeStamp": "2026-12-02T14:38:52Z",
-    "status": "timed out after 60s",
+    "status": "success",
     "downloadURL": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/mac/en-US/Firefox%20161.0.1.pkg",
     "expectedTeamID": "43AQ936H96",
     "type": "pkg"
@@ -4815,7 +4815,7 @@
     "appName": "",
     "appNewVersion": "161.0.1",
     "timeStamp": "2026-12-02T14:38:53Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/mac/en-US/Firefox%20161.0.1.pkg",
     "expectedTeamID": "43AQ936H96",
     "type": "pkg"
@@ -4850,7 +4850,7 @@
     "appName": "FL Studio 2026.app",
     "appNewVersion": "26.2.0.5708",
     "timeStamp": "2026-12-01T11:33:35Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://install.image-line.com/flstudio/flstudio_mac_26.2.0.5708.dmg",
     "expectedTeamID": "N68WEP5ZZZ",
     "type": "pkgInDmg"
@@ -8806,7 +8806,7 @@
     "appName": "",
     "appNewVersion": "2026.9.11-1",
     "timeStamp": "2026-09-24T06:36:20Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://github.com/freegeek-pdx/mkuser/releases/download/2026.9.11-1/mkuser-2026.9.11-1.pkg",
     "expectedTeamID": "YRW6NUGA63",
     "type": "pkg"
@@ -13038,7 +13038,7 @@
     "appName": "",
     "appNewVersion": "8.6",
     "timeStamp": "2026-11-12T14:45:39Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://cdn.textexpander.com/electron-mac/908.6.999/TextExpander_8.6.dmg",
     "expectedTeamID": "7PKJ6G4DXL",
     "type": "dmg"
@@ -14188,7 +14188,7 @@
     "appName": "",
     "appNewVersion": "4.2.1.12",
     "timeStamp": "2026-11-26T12:49:55Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.12_270604.dmg?t=1795687923",
     "expectedTeamID": "5A4RE8SF68",
     "type": "dmg"
