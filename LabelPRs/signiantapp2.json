@@ -12,14 +12,24 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-01T22:42:11Z",
-      "updatedAt": "2026-12-01T22:42:11Z",
+      "updatedAt": "2026-12-03T15:55:13Z",
       "baseBranch": "main",
       "headBranch": "label-signiantapp2",
       "headRepository": "kevinstrick/Installomator-fork1",
-      "prLabels": [],
-      "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [],
+      "prLabels": [
+        "application"
+      ],
+      "reviewDecision": "CHANGES_REQUESTED",
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "CHANGES_REQUESTED",
+          "submittedAt": "2026-12-03T15:55:13Z"
+        }
+      ],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "2c14d14f397149992cd837576c566505f5cf4e5c",

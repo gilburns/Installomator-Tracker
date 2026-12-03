@@ -12,24 +12,23 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-30T05:52:02Z",
-      "updatedAt": "2026-12-03T14:57:03Z",
+      "updatedAt": "2026-12-03T15:21:41Z",
       "baseBranch": "main",
       "headBranch": "topaz-studio-labels",
       "headRepository": "perkolatte/Installomator",
       "prLabels": [
         "application"
       ],
-      "reviewDecision": "CHANGES_REQUESTED",
+      "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [
         {
           "reviewer": "uurazzle",
-          "state": "CHANGES_REQUESTED",
-          "submittedAt": "2026-12-02T20:43:47Z"
+          "state": "APPROVED",
+          "submittedAt": "2026-12-03T15:21:41Z"
         }
       ],
       "requestedReviewers": [
-        "gilburns",
-        "uurazzle"
+        "gilburns"
       ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
