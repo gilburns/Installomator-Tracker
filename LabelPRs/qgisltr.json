@@ -12,14 +12,19 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-27T09:23:25Z",
-      "updatedAt": "2026-11-27T09:27:27Z",
+      "updatedAt": "2026-12-03T17:52:41Z",
       "baseBranch": "main",
       "headBranch": "fix/qgisltr",
       "headRepository": "sjurlohne/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "gilburns",
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "a630070f93120ea52e264cfa518a4a6e11efdad5",

@@ -12,14 +12,24 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-02T21:49:45Z",
-      "updatedAt": "2026-12-02T21:49:45Z",
+      "updatedAt": "2026-12-03T17:29:16Z",
       "baseBranch": "main",
       "headBranch": "zulujdk15-azul-api",
       "headRepository": "perkolatte/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [],
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-03T17:29:16Z"
+        }
+      ],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "b5cc1dd4261bfcb221e63e9d4e63bf7d68b59349",
