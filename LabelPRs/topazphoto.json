@@ -12,14 +12,24 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-02T21:49:06Z",
-      "updatedAt": "2026-12-02T21:49:52Z",
+      "updatedAt": "2026-12-03T16:50:15Z",
       "baseBranch": "main",
       "headBranch": "topazphoto-studio",
       "headRepository": "perkolatte/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [],
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-03T16:50:14Z"
+        }
+      ],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "d0233174354e8e54d1a96f5e0bf240f3e5abc5d5",

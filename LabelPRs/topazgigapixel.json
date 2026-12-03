@@ -12,14 +12,24 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-02T21:48:57Z",
-      "updatedAt": "2026-12-02T21:49:47Z",
+      "updatedAt": "2026-12-03T16:25:55Z",
       "baseBranch": "main",
       "headBranch": "topazgigapixel-studio",
       "headRepository": "perkolatte/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [],
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-03T16:25:54Z"
+        }
+      ],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "1f1185b372ef85e004bf5ed9ae5f98cfdc68c368",

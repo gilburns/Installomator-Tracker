@@ -12,23 +12,33 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-02T07:02:17Z",
-      "updatedAt": "2026-12-03T04:18:14Z",
+      "updatedAt": "2026-12-03T16:55:21Z",
       "baseBranch": "main",
       "headBranch": "surfstage-label",
       "headRepository": "surfstage/Installomator",
-      "prLabels": [],
-      "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [],
+      "prLabels": [
+        "application"
+      ],
+      "reviewDecision": "CHANGES_REQUESTED",
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "CHANGES_REQUESTED",
+          "submittedAt": "2026-12-03T16:18:49Z"
+        }
+      ],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "ae9fa68eaeefa1e17ddcbc35ea6705fbcd17bbaf",
-      "commitCount": 2,
-      "commentCount": 3,
+      "headCommit": "3dc879730c392960f97a3566e491612df1c91492",
+      "commitCount": 3,
+      "commentCount": 4,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "ADDED",
-        "additions": 7,
+        "additions": 8,
         "deletions": 0
       },
       "labelsInPR": [
