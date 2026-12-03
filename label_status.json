@@ -2153,10 +2153,10 @@
     "label": "chatgpt",
     "name": "ChatGPT",
     "appName": "",
-    "appNewVersion": "26.1123.92249",
-    "timeStamp": "2026-12-02T11:25:36Z",
+    "appNewVersion": "26.1123.101703",
+    "timeStamp": "2026-12-03T03:31:06Z",
     "status": "success",
-    "downloadURL": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1123.92249.zip",
+    "downloadURL": "https://persistent.oaistatic.com/codex-app-prod/ChatGPT-darwin-arm64-26.1123.101703.zip",
     "expectedTeamID": "2DC432GLL2",
     "type": "zip"
   },
@@ -3591,10 +3591,10 @@
     "label": "discordcanary",
     "name": "Discord Canary",
     "appName": "",
-    "appNewVersion": "0.0.1603",
-    "timeStamp": "2026-12-02T23:29:58Z",
+    "appNewVersion": "0.0.1605",
+    "timeStamp": "2026-12-03T03:36:38Z",
     "status": "success",
-    "downloadURL": "https://canary.dl2.discordapp.net/distro/app/canary/osx/universal/0.0.1603/DiscordCanary.dmg",
+    "downloadURL": "https://canary.dl2.discordapp.net/distro/app/canary/osx/universal/0.0.1605/DiscordCanary.dmg",
     "expectedTeamID": "53Q6R32WPB",
     "type": "dmg"
   },
@@ -4086,6 +4086,17 @@
     "type": "zip"
   },
   {
+    "label": "edits",
+    "name": "Edits",
+    "appName": "",
+    "appNewVersion": "457.0.0.32.106",
+    "timeStamp": "2026-12-03T03:38:06Z",
+    "status": "success",
+    "downloadURL": "https://scontent-ord5-2.xx.fbcdn.net/v/t39.116104-6/10000000_3389990981185591_5069802834917483488_n.dmg/Edits-457.0.0.32.106.dmg?_nc_cat=100&_nc_map=urlgen_bucketless&ccb=1-7&_nc_sid=cd4ba4&_nc_ohc=7icAm27nCRgQ7kNvwElX6Aj&_nc_oc=Adqcb9VobcC3uai9phtHU5Qp5v8Qn_e18B_df2xAp7g9BicbctjUU0WRuEm663JemV_TOAjnysPAS0mP1_T2rnXV&_nc_zt=14&_nc_ht=scontent-ord5-2.xx&_nc_gid=K0VkHy3gtOIruZIGbGznHQ&_nc_ss=7030f&oh=00_AQX0_1k7zCVEAeenzg8kpcPR_mCE5OVZ5GTiY2cRnrzHgg&oe=6B16B7A3",
+    "expectedTeamID": "777W53UFB2",
+    "type": "dmg"
+  },
+  {
     "label": "editshare-connect",
     "name": "EditShare Connect",
     "appName": "",
@@ -4258,7 +4269,7 @@
     "appName": "",
     "appNewVersion": "20.3.11",
     "timeStamp": "2026-12-02T14:37:28Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://epicgames-download1.akamaized.net/Builds/UnrealEngineLauncher/Installers/Mac/EpicInstaller-20.3.3.dmg?launcherfilename=EpicInstaller-20.3.3.dmg",
     "expectedTeamID": "96DBZ92D3Y",
     "type": "dmg"
@@ -7224,6 +7235,17 @@
     "type": "pkg"
   },
   {
+    "label": "labellive",
+    "name": "Label LIVE",
+    "appName": "",
+    "appNewVersion": "4.14.3",
+    "timeStamp": "2026-12-03T03:47:13Z",
+    "status": "success",
+    "downloadURL": "https://s3.amazonaws.com/labellive.semireg.com/Label-LIVE-4.14.3.dmg",
+    "expectedTeamID": "7NB4X9P2DR",
+    "type": "dmg"
+  },
+  {
     "label": "lastpass",
     "name": "LastPass",
     "appName": "",
@@ -7830,10 +7852,10 @@
     "label": "mactracker",
     "name": "Mactracker",
     "appName": "",
-    "appNewVersion": "8.3.3",
-    "timeStamp": "2026-11-19T05:38:34Z",
+    "appNewVersion": "8.4",
+    "timeStamp": "2026-12-03T03:48:54Z",
     "status": "success",
-    "downloadURL": "https://mactracker.ca/downloads/Mactracker_8.3.3.zip",
+    "downloadURL": "https://mactracker.ca/downloads/Mactracker_8.4.zip",
     "expectedTeamID": "63TP32R3AB",
     "type": "zip"
   },
@@ -7854,7 +7876,7 @@
     "appName": "MacVector/MacVector.app",
     "appNewVersion": "26.1.1",
     "timeStamp": "2026-10-21T18:22:16Z",
-    "status": "downloadURL not found (HTTP 404)",
+    "status": "success",
     "downloadURL": "https://macvector.net/MacVector26.1.1(64).dmg",
     "expectedTeamID": "BK85R8X44N",
     "type": "dmg"
@@ -8120,7 +8142,7 @@
     "appName": "",
     "appNewVersion": "17.0.1",
     "timeStamp": "2026-07-13T07:22:43Z",
-    "status": "success",
+    "status": "downloadURL not found (HTTP 404)",
     "downloadURL": "https://mestrelab.com/downloads/mnova/mac/MestReNova-17.0.1-41952.dmg",
     "expectedTeamID": "DH5EKRR34H",
     "type": "dmg"
@@ -13005,7 +13027,7 @@
     "appName": "",
     "appNewVersion": "8.6",
     "timeStamp": "2026-11-12T14:45:39Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://cdn.textexpander.com/electron-mac/908.6.999/TextExpander_8.6.dmg",
     "expectedTeamID": "7PKJ6G4DXL",
     "type": "dmg"
@@ -13107,6 +13129,18 @@
     "status": "success",
     "downloadURL": "https://github.com/edrlab/thorium-reader/releases/download/v3.5.1/Thorium-3.5.1-arm64.dmg",
     "expectedTeamID": "327YA3JNGT",
+    "type": "dmg"
+  },
+  {
+    "label": "threatdragon",
+    "name": "Threat-Dragon-ng",
+    "appName": "",
+    "appNewVersion": "2.6.2",
+    "timeStamp": "2026-12-03T03:59:43Z",
+    "status": "success",
+    "downloadURL": "https://github.com/OWASP/threat-dragon/releases/download/v2.6.2/Threat-Dragon-ng-2.6.2-arm64.dmg",
+    "downloadURLi386": "https://github.com",
+    "expectedTeamID": "J8C9TX9747",
     "type": "dmg"
   },
   {

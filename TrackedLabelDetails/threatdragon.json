@@ -1,0 +1,14 @@
+[
+  {
+    "appName": "",
+    "appNewVersion": "2.6.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/OWASP/threat-dragon/releases/download/v2.6.2/Threat-Dragon-ng-2.6.2-arm64.dmg",
+    "downloadURLi386": "https://github.com",
+    "expectedTeamID": "J8C9TX9747",
+    "label": "threatdragon",
+    "name": "Threat-Dragon-ng",
+    "timeStamp": "2026-12-03T03:59:43Z",
+    "type": "dmg"
+  }
+]
