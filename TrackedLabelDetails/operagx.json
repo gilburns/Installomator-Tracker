@@ -53,5 +53,16 @@
     "name": "Opera GX",
     "timeStamp": "2026-11-26T10:34:50Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "141.0.6089.56",
+    "blockingProcesses": [],
+    "downloadURL": "https://get.geo.opera.com/pub/opera_gx/141.0.6089.56/mac/Opera_GX_141.0.6089.56_Setup.dmg",
+    "expectedTeamID": "A2P9LX4JPN",
+    "label": "operagx",
+    "name": "Opera GX",
+    "timeStamp": "2026-12-03T10:46:35Z",
+    "type": "dmg"
   }
 ]

@@ -207,5 +207,16 @@
     "name": "AudioPen",
     "timeStamp": "2026-11-28T05:20:08Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.53",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/louispereira23/AudioPen-Releases/releases/download/v2.53/AudioPen-2.53.dmg",
+    "expectedTeamID": "WBFQ68C53U",
+    "label": "audiopen",
+    "name": "AudioPen",
+    "timeStamp": "2026-12-03T10:25:26Z",
+    "type": "dmg"
   }
 ]
