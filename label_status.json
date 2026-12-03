@@ -1609,7 +1609,7 @@
     "appName": "Blackmagic Cameras/Blackmagic Camera Setup.app",
     "appNewVersion": "10.3.4",
     "timeStamp": "2026-11-10T05:19:50Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://sw.blackmagicdesign.com/CinemaCamera/v10.3.4/Blackmagic_Camera_Setup_Macintosh_10.3.4.zip?Key-Pair-Id=APKAJTKA3ZJMJRQITVEA&Signature=Cz0ygHbs7BN5sG6tiIq/EHCaaZoo7m4hBccVknnlWRy8BF20sRHHQFRRAeFzJ2RgYeELFLsShpOHjCOGE7ElFOYb2sGruJWG0GuUGMzbLq4NIJhCBCHmO1r0Okuvoyzzp2AV82bFk+ao/cl/TcoK24Q+os9uC9DtVOiBB88j6ISU1mrv+KgKeswFfqK5p7f/otJTS4GAHADT8qyWVR5ErbmGjzZaX4u0Pi1Nc1WuZcitLj4Rieoq+9zN1qtgyi7aZwjuN0PjzMoFFzmXL6zJLEuZNUCQVoJHHx2gMWDJV5DcWdn5zE6MT7NNwZci17zpc5TYEf8qO5ucTkDESvHmRg==&Expires=1794298790",
     "expectedTeamID": "9ZGFBWLSYP",
     "type": "pkgInDmgInZip"
@@ -2608,7 +2608,7 @@
     "appName": "",
     "appNewVersion": "12.0.3",
     "timeStamp": "2026-11-09T22:19:19Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://downloads.econtechnologies.com/CA_Mac_Download.dmg",
     "expectedTeamID": "9U697UM7YX",
     "type": "pkgInDmg"
@@ -2619,7 +2619,7 @@
     "appName": "",
     "appNewVersion": "12.0.4",
     "timeStamp": "2026-11-09T22:19:20Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://downloads.econtechnologies.com/CS4_Download.dmg",
     "expectedTeamID": "9U697UM7YX",
     "type": "pkgInDmg"
@@ -11653,10 +11653,10 @@
     "label": "signal",
     "name": "Signal",
     "appName": "",
-    "appNewVersion": "8.36.0",
-    "timeStamp": "2026-11-19T15:43:15Z",
+    "appNewVersion": "8.37.0",
+    "timeStamp": "2026-12-03T03:02:08Z",
     "status": "success",
-    "downloadURL": "https://updates.signal.org/desktop/signal-desktop-mac-universal-8.36.0.dmg",
+    "downloadURL": "https://updates.signal.org/desktop/signal-desktop-mac-universal-8.37.0.dmg",
     "expectedTeamID": "U68MSDN6DR",
     "type": "dmg"
   },
@@ -13005,7 +13005,7 @@
     "appName": "",
     "appNewVersion": "8.6",
     "timeStamp": "2026-11-12T14:45:39Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://cdn.textexpander.com/electron-mac/908.6.999/TextExpander_8.6.dmg",
     "expectedTeamID": "7PKJ6G4DXL",
     "type": "dmg"
