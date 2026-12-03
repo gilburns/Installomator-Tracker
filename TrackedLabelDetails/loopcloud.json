@@ -86,5 +86,16 @@
     "name": "Loopcloud",
     "timeStamp": "2026-11-09T11:28:43Z",
     "type": "pkgInZip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "8.0.13",
+    "blockingProcesses": [],
+    "downloadURL": "https://www.loopmasters.com/cloud/autoupdate/archive/Loopcloud/8.0.13/Install%20Loopcloud%208.0.13%20Mac.pkg.zip",
+    "expectedTeamID": "6J526HR25E",
+    "label": "loopcloud",
+    "name": "Loopcloud",
+    "timeStamp": "2026-12-03T15:44:42Z",
+    "type": "pkgInZip"
   }
 ]
