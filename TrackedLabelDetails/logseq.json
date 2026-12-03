@@ -34,5 +34,17 @@
     "name": "Logseq",
     "timeStamp": "2026-10-07T18:24:35Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.0.3",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-arm64-2.0.3.dmg",
+    "downloadURLi386": "https://github.com/logseq/logseq/releases/download/2.0.3/Logseq-darwin-x64-2.0.3.dmg",
+    "expectedTeamID": "K378MFWK59",
+    "label": "logseq",
+    "name": "Logseq",
+    "timeStamp": "2026-12-03T12:52:11Z",
+    "type": "dmg"
   }
 ]

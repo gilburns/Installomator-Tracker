@@ -97,5 +97,16 @@
     "name": "Vienna Assistant",
     "timeStamp": "2026-11-18T08:55:14Z",
     "type": "pkgInZip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.2.666",
+    "blockingProcesses": [],
+    "downloadURL": "https://cdn6.vsl.co.at:443/8d3a1157-faeb-46d1-9b0e-ea783225d770/e9ba57fc-6dbf-4979-b01b-a9003b66c721.zip?fn=ViennaAssistant-macOS-1.2.666.zip",
+    "expectedTeamID": "XR8G94NNCL",
+    "label": "viennaassistant",
+    "name": "Vienna Assistant",
+    "timeStamp": "2026-12-03T13:08:39Z",
+    "type": "pkgInZip"
   }
 ]
