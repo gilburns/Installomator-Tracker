@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-23T10:07:36Z",
-      "updatedAt": "2026-11-27T14:23:42Z",
+      "updatedAt": "2026-12-03T03:23:19Z",
       "baseBranch": "main",
       "headBranch": "fix_dymoconnectdesktop_appNewVersion",
       "headRepository": "BonnierNews/Installomator",
@@ -22,13 +22,17 @@
       "reviewDecision": "CHANGES_REQUESTED",
       "reviews": [
         {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-03T03:23:19Z"
+        },
+        {
           "reviewer": "uurazzle",
           "state": "CHANGES_REQUESTED",
           "submittedAt": "2026-11-24T19:13:33Z"
         }
       ],
       "requestedReviewers": [
-        "gilburns",
         "uurazzle"
       ],
       "mergeable": "MERGEABLE",

@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-27T20:29:24Z",
-      "updatedAt": "2026-12-01T23:44:01Z",
+      "updatedAt": "2026-12-03T03:27:09Z",
       "baseBranch": "main",
       "headBranch": "add-diktator-direct",
       "headRepository": "energissimo-mg/Installomator",
@@ -34,7 +34,7 @@
       "checksState": "SUCCESS",
       "headCommit": "edf3ccdc960d518a4303b59e8a1d0b5a1ad08f05",
       "commitCount": 2,
-      "commentCount": 2,
+      "commentCount": 3,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "ADDED",
