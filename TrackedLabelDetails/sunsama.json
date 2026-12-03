@@ -93,12 +93,22 @@
     "appName": "",
     "appNewVersion": "3.5.9",
     "blockingProcesses": [],
+    "expectedTeamID": "SDWNXU94HZ",
+    "label": "sunsama",
+    "name": "Sunsama",
+    "timeStamp": "2026-12-03T01:20:42Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.5.10",
+    "blockingProcesses": [],
     "downloadURL": "https://desktop.sunsama.com/mac/dmg/arm64",
     "downloadURLi386": "https://desktop.sunsama.com/mac/dmg/x64",
     "expectedTeamID": "SDWNXU94HZ",
     "label": "sunsama",
     "name": "Sunsama",
-    "timeStamp": "2026-12-03T01:20:42Z",
+    "timeStamp": "2026-12-03T02:00:58Z",
     "type": "dmg"
   }
 ]
