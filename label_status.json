@@ -2771,8 +2771,8 @@
     "label": "clickup",
     "name": "ClickUp",
     "appName": "",
-    "appNewVersion": "3.5.402",
-    "timeStamp": "2026-10-29T06:13:26Z",
+    "appNewVersion": "3.5.452",
+    "timeStamp": "2026-12-03T04:31:26Z",
     "status": "success",
     "downloadURL": "https://desktop.clickup.com/mac/dmg/arm64",
     "downloadURLi386": "https://desktop.clickup.com/mac",
@@ -4269,7 +4269,7 @@
     "appName": "",
     "appNewVersion": "20.3.11",
     "timeStamp": "2026-12-02T14:37:28Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://epicgames-download1.akamaized.net/Builds/UnrealEngineLauncher/Installers/Mac/EpicInstaller-20.3.3.dmg?launcherfilename=EpicInstaller-20.3.3.dmg",
     "expectedTeamID": "96DBZ92D3Y",
     "type": "dmg"
@@ -4358,7 +4358,7 @@
     "appName": "",
     "appNewVersion": "1.6.2",
     "timeStamp": "2026-07-03T15:45:39Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://github.com/gao-sun/eul/releases/download/v1.6.2/eul.app.zip",
     "expectedTeamID": "M8G2RFZVFV",
     "type": "zip"
@@ -4631,6 +4631,17 @@
     "downloadURL": "https://downloads.claris.com/esd/fmp_26.0.1.51.dmg",
     "expectedTeamID": "J6K4T76U7W",
     "type": "dmg"
+  },
+  {
+    "label": "fileopen",
+    "name": "FileOpen",
+    "appName": "",
+    "appNewVersion": "",
+    "timeStamp": "",
+    "status": "label does not set appNewVersion",
+    "downloadURL": "",
+    "expectedTeamID": "U89NDV68NZ",
+    "type": "pkgInDmg"
   },
   {
     "label": "filmlab",
@@ -8142,7 +8153,7 @@
     "appName": "",
     "appNewVersion": "17.0.1",
     "timeStamp": "2026-07-13T07:22:43Z",
-    "status": "downloadURL not found (HTTP 404)",
+    "status": "success",
     "downloadURL": "https://mestrelab.com/downloads/mnova/mac/MestReNova-17.0.1-41952.dmg",
     "expectedTeamID": "DH5EKRR34H",
     "type": "dmg"
@@ -8795,7 +8806,7 @@
     "appName": "",
     "appNewVersion": "2026.9.11-1",
     "timeStamp": "2026-09-24T06:36:20Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://github.com/freegeek-pdx/mkuser/releases/download/2026.9.11-1/mkuser-2026.9.11-1.pkg",
     "expectedTeamID": "YRW6NUGA63",
     "type": "pkg"
@@ -14177,7 +14188,7 @@
     "appName": "",
     "appNewVersion": "4.2.1.12",
     "timeStamp": "2026-11-26T12:49:55Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.12_270604.dmg?t=1795687923",
     "expectedTeamID": "5A4RE8SF68",
     "type": "dmg"
