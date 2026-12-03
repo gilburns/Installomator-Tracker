@@ -251,5 +251,16 @@
     "name": "Arc",
     "timeStamp": "2026-11-30T18:23:06Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.176.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://releases.arc.net/release/Arc-1.176.1-92241.dmg",
+    "expectedTeamID": "S6N382Y83G",
+    "label": "arcbrowser",
+    "name": "Arc",
+    "timeStamp": "2026-12-03T22:22:37Z",
+    "type": "dmg"
   }
 ]
