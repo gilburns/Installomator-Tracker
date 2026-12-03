@@ -405,5 +405,16 @@
     "name": "Microsoft Edge",
     "timeStamp": "2026-11-25T21:33:10Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "158.0.4370.61",
+    "blockingProcesses": [],
+    "downloadURL": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/055d4b52-0a26-424a-bd8c-e1a26c5072bf/MicrosoftEdge-158.0.4370.61.pkg",
+    "expectedTeamID": "UBF8T346G9",
+    "label": "microsoftedge",
+    "name": "Microsoft Edge",
+    "timeStamp": "2026-12-03T21:38:34Z",
+    "type": "pkg"
   }
 ]
