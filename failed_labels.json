@@ -835,6 +835,11 @@
       "lastSeen": "2026-12-03T20:48:41Z",
       "reason": "label does not set appNewVersion"
     },
+    "sketch": {
+      "firstSeen": "2026-12-03T23:50:08Z",
+      "lastSeen": "2026-12-03T23:50:08Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "sketchup2024": {
       "firstSeen": "2026-11-26T22:42:13Z",
       "lastSeen": "2026-12-03T20:48:43Z",
