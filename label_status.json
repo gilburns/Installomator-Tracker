@@ -1519,7 +1519,7 @@
     "appName": "",
     "appNewVersion": "5.1.3",
     "timeStamp": "2026-11-12T22:17:14Z",
-    "status": "success",
+    "status": "missing appNewVersion and downloadURL",
     "downloadURL": "https://cf-pub.bitfocus.io/companion/companion/companion-mac-arm64-5.1.3-10036-stable-93ea3fa61c.dmg",
     "downloadURLi386": "https://cf-pub.bitfocus.io/companion/companion/companion-mac-x64-5.1.3-10036-stable-93ea3fa61c.dmg",
     "expectedTeamID": "FGQ2G3HYBT",
@@ -4749,7 +4749,7 @@
     "appName": "",
     "appNewVersion": "161.0.1",
     "timeStamp": "2026-12-02T14:38:48Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/mac/en-US/Firefox%20161.0.1.dmg",
     "expectedTeamID": "43AQ936H96",
     "type": "dmg"
@@ -4760,7 +4760,7 @@
     "appName": "",
     "appNewVersion": "161.0.1",
     "timeStamp": "2026-12-02T14:38:49Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/mac/en-US/Firefox%20161.0.1.dmg",
     "expectedTeamID": "43AQ936H96",
     "type": "dmg"
@@ -4771,7 +4771,7 @@
     "appName": "",
     "appNewVersion": "162.0b5",
     "timeStamp": "2026-12-02T16:35:28Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/162.0b5/mac/en-US/Firefox%20162.0b5.dmg",
     "expectedTeamID": "43AQ936H96",
     "type": "dmg"
@@ -4782,7 +4782,7 @@
     "appName": "",
     "appNewVersion": "153.8.0",
     "timeStamp": "2026-11-24T14:29:34Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/153.8.0esr/mac/en-US/Firefox%20153.8.0esr.pkg",
     "expectedTeamID": "43AQ936H96",
     "type": "pkg"
@@ -4804,7 +4804,7 @@
     "appName": "",
     "appNewVersion": "161.0.1",
     "timeStamp": "2026-12-02T14:38:52Z",
-    "status": "success",
+    "status": "timed out after 60s",
     "downloadURL": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/mac/en-US/Firefox%20161.0.1.pkg",
     "expectedTeamID": "43AQ936H96",
     "type": "pkg"
@@ -4815,7 +4815,7 @@
     "appName": "",
     "appNewVersion": "161.0.1",
     "timeStamp": "2026-12-02T14:38:53Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://download-installer.cdn.mozilla.net/pub/firefox/releases/161.0.1/mac/en-US/Firefox%20161.0.1.pkg",
     "expectedTeamID": "43AQ936H96",
     "type": "pkg"
@@ -4850,7 +4850,7 @@
     "appName": "FL Studio 2026.app",
     "appNewVersion": "26.2.0.5708",
     "timeStamp": "2026-12-01T11:33:35Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://install.image-line.com/flstudio/flstudio_mac_26.2.0.5708.dmg",
     "expectedTeamID": "N68WEP5ZZZ",
     "type": "pkgInDmg"
@@ -10921,10 +10921,10 @@
     "label": "redcanarymacmonitor",
     "name": "Red Canary Mac Monitor",
     "appName": "",
-    "appNewVersion": "3.2.0",
-    "timeStamp": "2026-11-24T15:38:25Z",
+    "appNewVersion": "3.3.0",
+    "timeStamp": "2026-12-03T06:00:24Z",
     "status": "success",
-    "downloadURL": "https://github.com/Brandon7CC/mac-monitor/releases/download/v3.2.0/Mac-Monitor.pkg",
+    "downloadURL": "https://github.com/Brandon7CC/mac-monitor/releases/download/v3.3.0/Mac-Monitor.pkg",
     "expectedTeamID": "UA6JCQGF3F",
     "type": "pkg"
   },
@@ -13038,7 +13038,7 @@
     "appName": "",
     "appNewVersion": "8.6",
     "timeStamp": "2026-11-12T14:45:39Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://cdn.textexpander.com/electron-mac/908.6.999/TextExpander_8.6.dmg",
     "expectedTeamID": "7PKJ6G4DXL",
     "type": "dmg"

@@ -135,6 +135,11 @@
       "lastSeen": "2026-12-03T04:27:51Z",
       "reason": "label does not set appNewVersion"
     },
+    "bitfocuscompanion": {
+      "firstSeen": "2026-12-03T05:26:57Z",
+      "lastSeen": "2026-12-03T05:26:57Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "blackhole64": {
       "firstSeen": "2026-11-26T22:18:38Z",
       "lastSeen": "2026-12-03T04:28:25Z",
@@ -319,6 +324,41 @@
       "firstSeen": "2026-11-26T22:28:39Z",
       "lastSeen": "2026-12-03T04:37:40Z",
       "reason": "label does not set appNewVersion"
+    },
+    "firefox": {
+      "firstSeen": "2026-12-03T05:39:16Z",
+      "lastSeen": "2026-12-03T05:39:16Z",
+      "reason": "missing appNewVersion"
+    },
+    "firefox_intl": {
+      "firstSeen": "2026-12-03T05:38:55Z",
+      "lastSeen": "2026-12-03T05:38:55Z",
+      "reason": "missing appNewVersion"
+    },
+    "firefoxdeveloperedition": {
+      "firstSeen": "2026-12-03T05:39:36Z",
+      "lastSeen": "2026-12-03T05:39:36Z",
+      "reason": "missing appNewVersion"
+    },
+    "firefoxesr": {
+      "firstSeen": "2026-12-03T05:39:53Z",
+      "lastSeen": "2026-12-03T05:39:53Z",
+      "reason": "missing appNewVersion"
+    },
+    "firefoxpkg": {
+      "firstSeen": "2026-12-03T05:41:54Z",
+      "lastSeen": "2026-12-03T05:41:54Z",
+      "reason": "missing appNewVersion"
+    },
+    "firefoxpkg_intl": {
+      "firstSeen": "2026-12-03T05:41:39Z",
+      "lastSeen": "2026-12-03T05:41:39Z",
+      "reason": "timed out after 60s"
+    },
+    "flstudiomac": {
+      "firstSeen": "2026-12-03T05:43:34Z",
+      "lastSeen": "2026-12-03T05:43:34Z",
+      "reason": "missing appNewVersion"
     },
     "fontexplorer": {
       "firstSeen": "2026-11-26T22:29:13Z",
@@ -929,6 +969,11 @@
       "firstSeen": "2026-11-26T22:44:44Z",
       "lastSeen": "2026-12-03T04:55:03Z",
       "reason": "missing appNewVersion and downloadURL"
+    },
+    "textexpander": {
+      "firstSeen": "2026-12-03T06:09:42Z",
+      "lastSeen": "2026-12-03T06:09:42Z",
+      "reason": "missing appNewVersion"
     },
     "thunderbird_intl": {
       "firstSeen": "2026-11-26T22:45:55Z",
