@@ -23,11 +23,21 @@
     "appName": "logioptionsplus_installer.app",
     "appNewVersion": "2.9.1013853",
     "blockingProcesses": [],
-    "downloadURL": "https://download01.logi.com/web/ftp/pub/techsupport/optionsplus/logioptionsplus_installer.zip",
     "expectedTeamID": "QED4VVPZWA",
     "label": "logitechoptionsplus",
     "name": "Logi Options+",
     "timeStamp": "2026-11-06T16:33:00Z",
+    "type": "zip"
+  },
+  {
+    "appName": "logioptionsplus_installer.app",
+    "appNewVersion": "3.0.1033036",
+    "blockingProcesses": [],
+    "downloadURL": "https://download01.logi.com/web/ftp/pub/techsupport/optionsplus/logioptionsplus_installer.zip",
+    "expectedTeamID": "QED4VVPZWA",
+    "label": "logitechoptionsplus",
+    "name": "Logi Options+",
+    "timeStamp": "2026-12-03T16:44:10Z",
     "type": "zip"
   }
 ]
