@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-02T07:02:17Z",
-      "updatedAt": "2026-12-03T03:48:15Z",
+      "updatedAt": "2026-12-03T04:18:14Z",
       "baseBranch": "main",
       "headBranch": "surfstage-label",
       "headRepository": "surfstage/Installomator",
@@ -24,7 +24,7 @@
       "checksState": "SUCCESS",
       "headCommit": "ae9fa68eaeefa1e17ddcbc35ea6705fbcd17bbaf",
       "commitCount": 2,
-      "commentCount": 2,
+      "commentCount": 3,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "ADDED",
