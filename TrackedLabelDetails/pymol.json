@@ -20,5 +20,16 @@
     "name": "PyMOL",
     "timeStamp": "2026-10-08T18:27:51Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.2.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://storage.googleapis.com/pymol-storage/installers/PyMOL-3.2.0_0-MacOS-arm64-py314.dmg",
+    "expectedTeamID": "26SDDJ756N",
+    "label": "pymol",
+    "name": "PyMOL",
+    "timeStamp": "2026-12-03T17:52:03Z",
+    "type": "dmg"
   }
 ]
