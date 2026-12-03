@@ -42,5 +42,16 @@
     "name": "krita",
     "timeStamp": "2026-10-13T06:31:18Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "5.3.5",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.kde.org/stable/krita/5.3.5/krita-5.3.5-signed.dmg",
+    "expectedTeamID": "DL93766A3G",
+    "label": "krita",
+    "name": "krita",
+    "timeStamp": "2026-12-03T13:42:27Z",
+    "type": "dmg"
   }
 ]

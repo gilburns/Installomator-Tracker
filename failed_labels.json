@@ -1040,6 +1040,11 @@
       "lastSeen": "2026-12-03T09:56:32Z",
       "reason": "label does not set appNewVersion"
     },
+    "wavescentral": {
+      "firstSeen": "2026-12-03T13:56:45Z",
+      "lastSeen": "2026-12-03T13:56:45Z",
+      "reason": "missing appNewVersion"
+    },
     "webexmeetings": {
       "firstSeen": "2026-11-26T22:48:42Z",
       "lastSeen": "2026-12-03T09:56:40Z",
