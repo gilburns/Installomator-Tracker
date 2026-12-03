@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-19T01:52:53Z",
-      "updatedAt": "2026-11-19T15:30:54Z",
+      "updatedAt": "2026-12-03T18:16:49Z",
       "baseBranch": "main",
       "headBranch": "FixDevin",
       "headRepository": "gilburns/Installomator",
@@ -28,7 +28,8 @@
         }
       ],
       "requestedReviewers": [
-        "acodega"
+        "acodega",
+        "uurazzle"
       ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
