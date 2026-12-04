@@ -53,5 +53,16 @@
     "name": "Rive",
     "timeStamp": "2026-12-01T19:46:36Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.9.1010",
+    "blockingProcesses": [],
+    "downloadURL": "https://releases.rive.app/macos/0.9.1010/Rive.dmg",
+    "expectedTeamID": "NJ3JMFUNS9",
+    "label": "rive",
+    "name": "Rive",
+    "timeStamp": "2026-12-04T06:54:03Z",
+    "type": "dmg"
   }
 ]
