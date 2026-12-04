@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-03T12:23:23Z",
-      "updatedAt": "2026-12-03T17:42:22Z",
+      "updatedAt": "2026-12-04T00:09:00Z",
       "baseBranch": "main",
       "headBranch": "leexi",
       "headRepository": "Allingtonbe/Installomator",
@@ -34,7 +34,7 @@
       "checksState": "SUCCESS",
       "headCommit": "5c223455dd4f17285a8e28c265016af2a8314792",
       "commitCount": 1,
-      "commentCount": 0,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "ADDED",
