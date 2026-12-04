@@ -140,5 +140,17 @@
     "name": "GitHub Desktop",
     "timeStamp": "2026-11-26T17:27:15Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.7.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://desktop.githubusercontent.com/releases/3.7.2-c8f8c5f2/GitHubDesktop-arm64.zip",
+    "downloadURLi386": "https://desktop.githubusercontent.com/releases/3.7.2-c8f8c5f2/GitHubDesktop-x64.zip",
+    "expectedTeamID": "VEKTX9H2N7",
+    "label": "githubdesktop",
+    "name": "GitHub Desktop",
+    "timeStamp": "2026-12-04T09:39:04Z",
+    "type": "zip"
   }
 ]

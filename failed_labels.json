@@ -25,10 +25,75 @@
       "lastSeen": "2026-12-04T05:18:45Z",
       "reason": "missing appNewVersion"
     },
+    "affinityapp": {
+      "firstSeen": "2026-12-04T09:22:58Z",
+      "lastSeen": "2026-12-04T09:22:58Z",
+      "reason": "missing appNewVersion"
+    },
+    "affinitydesigner2": {
+      "firstSeen": "2026-12-04T09:23:18Z",
+      "lastSeen": "2026-12-04T09:23:18Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
+    "affinityphoto2": {
+      "firstSeen": "2026-12-04T09:23:38Z",
+      "lastSeen": "2026-12-04T09:23:38Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
+    "affinitypublisher2": {
+      "firstSeen": "2026-12-04T09:23:59Z",
+      "lastSeen": "2026-12-04T09:23:59Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
+    "aftermath": {
+      "firstSeen": "2026-12-04T09:24:29Z",
+      "lastSeen": "2026-12-04T09:24:29Z",
+      "reason": "missing appNewVersion"
+    },
+    "aircall": {
+      "firstSeen": "2026-12-04T09:24:49Z",
+      "lastSeen": "2026-12-04T09:24:49Z",
+      "reason": "missing appNewVersion"
+    },
+    "airflow": {
+      "firstSeen": "2026-12-04T09:25:19Z",
+      "lastSeen": "2026-12-04T09:25:19Z",
+      "reason": "missing appNewVersion"
+    },
+    "airserver": {
+      "firstSeen": "2026-12-04T09:25:39Z",
+      "lastSeen": "2026-12-04T09:25:39Z",
+      "reason": "missing appNewVersion"
+    },
+    "airstats": {
+      "firstSeen": "2026-12-04T09:26:09Z",
+      "lastSeen": "2026-12-04T09:26:09Z",
+      "reason": "missing appNewVersion"
+    },
     "airtable": {
       "firstSeen": "2026-11-26T22:16:28Z",
       "lastSeen": "2026-12-04T05:19:09Z",
       "reason": "label does not set appNewVersion"
+    },
+    "airtame": {
+      "firstSeen": "2026-12-04T09:26:30Z",
+      "lastSeen": "2026-12-04T09:26:30Z",
+      "reason": "missing appNewVersion"
+    },
+    "airtamepkg": {
+      "firstSeen": "2026-12-04T09:26:50Z",
+      "lastSeen": "2026-12-04T09:26:50Z",
+      "reason": "missing appNewVersion"
+    },
+    "aldente": {
+      "firstSeen": "2026-12-04T09:27:20Z",
+      "lastSeen": "2026-12-04T09:27:20Z",
+      "reason": "missing appNewVersion"
+    },
+    "alephone": {
+      "firstSeen": "2026-12-04T09:27:50Z",
+      "lastSeen": "2026-12-04T09:27:50Z",
+      "reason": "missing appNewVersion"
     },
     "altserver": {
       "firstSeen": "2026-11-26T22:16:35Z",
