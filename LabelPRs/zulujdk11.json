@@ -12,24 +12,24 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-30T06:03:39Z",
-      "updatedAt": "2026-12-04T00:16:00Z",
+      "updatedAt": "2026-12-04T23:44:47Z",
       "baseBranch": "main",
       "headBranch": "zulu-jdk-azul-api",
       "headRepository": "perkolatte/Installomator",
       "prLabels": [
         "application"
       ],
-      "reviewDecision": "CHANGES_REQUESTED",
+      "reviewDecision": "APPROVED",
       "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-04T23:44:47Z"
+        },
         {
           "reviewer": "gilburns",
           "state": "APPROVED",
           "submittedAt": "2026-12-04T00:16:00Z"
-        },
-        {
-          "reviewer": "uurazzle",
-          "state": "CHANGES_REQUESTED",
-          "submittedAt": "2026-12-02T20:47:07Z"
         }
       ],
       "requestedReviewers": [],

@@ -12,28 +12,33 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-04T18:40:26Z",
-      "updatedAt": "2026-12-04T22:40:55Z",
+      "updatedAt": "2026-12-04T23:37:00Z",
       "baseBranch": "main",
       "headBranch": "patch-2",
       "headRepository": "theCaravan/Installomator",
       "prLabels": [
         "application"
       ],
-      "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviewDecision": "CHANGES_REQUESTED",
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "CHANGES_REQUESTED",
+          "submittedAt": "2026-12-04T23:15:13Z"
+        }
+      ],
       "requestedReviewers": [
-        "gilburns",
-        "uurazzle"
+        "gilburns"
       ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "3128b386870ec6dfda1a701f7647e7b1171f0671",
-      "commitCount": 1,
+      "headCommit": "94dcea19215591a18ed42bf46e468cb32e4c42ff",
+      "commitCount": 2,
       "commentCount": 0,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
-        "additions": 5,
+        "additions": 7,
         "deletions": 6
       },
       "labelsInPR": [

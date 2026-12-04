@@ -12,14 +12,24 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-26T07:48:23Z",
-      "updatedAt": "2026-11-30T13:44:06Z",
+      "updatedAt": "2026-12-04T23:41:30Z",
       "baseBranch": "main",
       "headBranch": "fix/lsagent",
       "headRepository": "sjurlohne/Installomator",
-      "prLabels": [],
-      "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [],
+      "prLabels": [
+        "application"
+      ],
+      "reviewDecision": "CHANGES_REQUESTED",
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "CHANGES_REQUESTED",
+          "submittedAt": "2026-12-04T23:41:29Z"
+        }
+      ],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "6cfaa1c4c47849a381036c7915480d3d14673f5b",
