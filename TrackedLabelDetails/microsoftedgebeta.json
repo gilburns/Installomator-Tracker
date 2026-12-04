@@ -427,5 +427,16 @@
     "name": "Microsoft Edge Beta",
     "timeStamp": "2026-12-01T20:43:07Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "159.0.4402.43",
+    "blockingProcesses": [],
+    "downloadURL": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/ac99e15d-4d6a-4dd3-bcae-bacf3d42374b/MicrosoftEdgeBeta-159.0.4402.43.pkg",
+    "expectedTeamID": "UBF8T346G9",
+    "label": "microsoftedgebeta",
+    "name": "Microsoft Edge Beta",
+    "timeStamp": "2026-12-04T18:37:34Z",
+    "type": "pkg"
   }
 ]
