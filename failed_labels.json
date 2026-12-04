@@ -500,6 +500,11 @@
       "lastSeen": "2026-12-04T10:34:08Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "macvector": {
+      "firstSeen": "2026-12-04T12:39:59Z",
+      "lastSeen": "2026-12-04T12:39:59Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "mailtooutlook": {
       "firstSeen": "2026-11-26T22:35:50Z",
       "lastSeen": "2026-12-04T10:34:30Z",
