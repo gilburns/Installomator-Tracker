@@ -22,5 +22,17 @@
     "name": "Comet",
     "timeStamp": "2026-12-03T10:29:54Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "158.0.8127.331",
+    "blockingProcesses": [],
+    "downloadURL": "https://pplx-browser-binaries.a0adf9b772aecba4fa8883581f3c9180.r2.cloudflarestorage.com/158.0.8127.331/comet_latest.dmg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Checksum-Mode=ENABLED&X-Amz-Credential=e9bc7b1db0e6db5ae3d345b6e585cbea%2F20261204%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261204T202341Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&x-id=GetObject&X-Amz-Signature=cca90715ec7cd1da6b304177883a7ebfd1d67081c9e0212cbb08774eb6df1f33",
+    "downloadURLi386": "https://pplx-browser-binaries.a0adf9b772aecba4fa8883581f3c9180.r2.cloudflarestorage.com/158.0.8127.331/comet_latest.dmg?X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Checksum-Mode=ENABLED&X-Amz-Credential=e9bc7b1db0e6db5ae3d345b6e585cbea%2F20261204%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261204T202343Z&X-Amz-Expires=3600&X-Amz-SignedHeaders=host&x-id=GetObject&X-Amz-Signature=6ece7e89be5157540c8f4c594957907be43e9441e9b8f774e128070663daeba5",
+    "expectedTeamID": "7S8W4W365S",
+    "label": "comet",
+    "name": "Comet",
+    "timeStamp": "2026-12-04T20:23:42Z",
+    "type": "dmg"
   }
 ]
