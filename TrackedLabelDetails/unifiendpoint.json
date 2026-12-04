@@ -24,5 +24,18 @@
     "name": "UniFi Endpoint",
     "timeStamp": "2026-11-20T10:40:19Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.3.1",
+    "blockingProcesses": [
+      "NONE"
+    ],
+    "downloadURL": "https://fw-download.ubnt.com/data/uid-identity-standard-desktop-app/7b02-macOS-4.3.1-e865b05d-36eb-5c7c-9f76-a9499f19b3fe.pkg",
+    "expectedTeamID": "4P645293E8",
+    "label": "unifiendpoint",
+    "name": "UniFi Endpoint",
+    "timeStamp": "2026-12-04T14:45:36Z",
+    "type": "pkg"
   }
 ]
