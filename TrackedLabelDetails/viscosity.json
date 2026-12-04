@@ -42,5 +42,16 @@
     "name": "Viscosity",
     "timeStamp": "2026-10-01T18:40:59Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.13.3",
+    "blockingProcesses": [],
+    "downloadURL": "https://swupdate.sparklabs.com/download/mac/release/viscosity/Viscosity%201.13.3.dmg",
+    "expectedTeamID": "34XR7GXFPX",
+    "label": "viscosity",
+    "name": "Viscosity",
+    "timeStamp": "2026-12-04T05:51:24Z",
+    "type": "dmg"
   }
 ]
