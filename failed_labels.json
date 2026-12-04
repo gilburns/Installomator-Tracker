@@ -140,6 +140,11 @@
       "lastSeen": "2026-12-04T15:20:13Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blackmagicvideohub": {
+      "firstSeen": "2026-12-04T17:18:33Z",
+      "lastSeen": "2026-12-04T17:18:33Z",
+      "reason": "missing appNewVersion"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2026-12-04T15:20:33Z",
@@ -374,6 +379,11 @@
       "firstSeen": "2026-11-26T22:30:34Z",
       "lastSeen": "2026-12-04T15:31:01Z",
       "reason": "missing appNewVersion and downloadURL"
+    },
+    "gram": {
+      "firstSeen": "2026-12-04T17:30:33Z",
+      "lastSeen": "2026-12-04T17:30:33Z",
+      "reason": "missing appNewVersion"
     },
     "grasshopper": {
       "firstSeen": "2026-11-26T22:30:46Z",
