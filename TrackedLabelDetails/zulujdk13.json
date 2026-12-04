@@ -10,5 +10,19 @@
     "name": "Zulu JDK 13",
     "timeStamp": "2026-07-03T16:09:39Z",
     "type": "pkgInDmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "13.54+17",
+    "blockingProcesses": [
+      "NONE"
+    ],
+    "downloadURL": "https://cdn.azul.com/zulu/bin/zulu13.54.17-ca-jdk13.0.14-macosx_aarch64.dmg",
+    "downloadURLi386": "https://cdn.azul.com/zulu/bin/zulu13.54.17-ca-jdk13.0.14-macosx_x64.dmg",
+    "expectedTeamID": "TDTHCUPYFR",
+    "label": "zulujdk13",
+    "name": "Zulu JDK 13",
+    "timeStamp": "2026-12-04T01:36:40Z",
+    "type": "pkgInDmg"
   }
 ]

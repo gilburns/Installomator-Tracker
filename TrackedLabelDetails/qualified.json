@@ -20,5 +20,16 @@
     "name": "Qualified",
     "timeStamp": "2026-10-28T18:34:49Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.5.5",
+    "blockingProcesses": [],
+    "downloadURL": "https://qf-prod-desktop.s3.amazonaws.com/releases/Qualified-1.5.5-universal.dmg",
+    "expectedTeamID": "X4K33UUA44",
+    "label": "qualified",
+    "name": "Qualified",
+    "timeStamp": "2026-12-04T01:26:32Z",
+    "type": "dmg"
   }
 ]

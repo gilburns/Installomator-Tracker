@@ -10,5 +10,19 @@
     "name": "Zulu JDK 15",
     "timeStamp": "2026-07-03T16:09:42Z",
     "type": "pkgInDmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "15.46+17",
+    "blockingProcesses": [
+      "NONE"
+    ],
+    "downloadURL": "https://cdn.azul.com/zulu/bin/zulu15.46.17-ca-jdk15.0.10-macosx_aarch64.dmg",
+    "downloadURLi386": "https://cdn.azul.com/zulu/bin/zulu15.46.17-ca-jdk15.0.10-macosx_x64.dmg",
+    "expectedTeamID": "TDTHCUPYFR",
+    "label": "zulujdk15",
+    "name": "Zulu JDK 15",
+    "timeStamp": "2026-12-04T01:36:43Z",
+    "type": "pkgInDmg"
   }
 ]
