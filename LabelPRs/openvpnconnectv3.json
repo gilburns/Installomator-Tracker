@@ -12,14 +12,19 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-04T18:40:26Z",
-      "updatedAt": "2026-12-04T18:40:26Z",
+      "updatedAt": "2026-12-04T22:40:55Z",
       "baseBranch": "main",
       "headBranch": "patch-2",
       "headRepository": "theCaravan/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "gilburns",
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "3128b386870ec6dfda1a701f7647e7b1171f0671",
