@@ -9,5 +9,16 @@
     "name": "Topaz Video AI",
     "timeStamp": "2026-07-03T16:06:17Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.7.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.topazlabs.com/deploy/TopazVideoStudio/1.7.2/TopazVideo-1.7.2.pkg",
+    "expectedTeamID": "3G3JE37ZHF",
+    "label": "topazvideo",
+    "name": "Topaz Video",
+    "timeStamp": "2026-12-04T04:20:38Z",
+    "type": "pkg"
   }
 ]

@@ -9,5 +9,17 @@
     "name": "Topaz Photo AI",
     "timeStamp": "2026-07-03T16:06:17Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.8.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.topazlabs.com/deploy/TopazPhoto/1.8.2/TopazPhoto-1.8.2-arm64.pkg",
+    "downloadURLi386": "https://downloads.topazlabs.com/deploy/TopazPhoto/1.8.2/TopazPhoto-1.8.2-x86_64.pkg",
+    "expectedTeamID": "3G3JE37ZHF",
+    "label": "topazphoto",
+    "name": "Topaz Photo",
+    "timeStamp": "2026-12-04T04:20:32Z",
+    "type": "pkg"
   }
 ]
