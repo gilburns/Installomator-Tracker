@@ -295,7 +295,7 @@
     "appName": "Affinity.app",
     "appNewVersion": "3.3.3",
     "timeStamp": "2026-11-02T12:14:44Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://downloads.affinity.studio/Affinity.dmg",
     "expectedTeamID": "5HD2ARTBFS",
     "type": "dmg"
@@ -306,7 +306,7 @@
     "appName": "",
     "appNewVersion": "2.6.5",
     "timeStamp": "2026-07-03T15:36:35Z",
-    "status": "missing appNewVersion and downloadURL",
+    "status": "success",
     "downloadURL": "https://d1gl0nrskhax8d.cloudfront.net/macos/designer2/2.6.5/affinity-designer-2.6.5.dmg?Expires=1783096594&Signature=kv0ZSq5~gxdaduMWWDLUGdJHqVstHgYzdfcymrFmwudrmf~BARyCiguI4ywLQtWvnnz5JU9I1aqc0hQFocqJbS8SiLrJDPOVDRvgK~9vl3fimaN6glXH4BffxmCFJVy47uj9oT~ECnYtoW~FNas6DFQF5Xq6FZt4Yu8YzEMz3AMlBGXSprJoQUBXHN4BFTgs1RnnZ1YmZ5dAhKBKNsu9F2Q-HSMfKN7WDaZ6iPVVmgHr0N8UZqQKzYJ8AsZW40Ce-RLOdm-Mz7Eqot9r-heNMJdacO8J2rDO9mzkhx9-QyBJIKkWnkmHYQRAKyDQdPszdBH3jBxCU5YECc2w8yu5Og__&Key-Pair-Id=APKAIMMPYSI7GSVTEAAQ",
     "expectedTeamID": "6LVTQB9699",
     "type": "dmg"
@@ -317,7 +317,7 @@
     "appName": "",
     "appNewVersion": "2.6.5",
     "timeStamp": "2026-07-03T15:36:36Z",
-    "status": "missing appNewVersion and downloadURL",
+    "status": "success",
     "downloadURL": "https://d1gl0nrskhax8d.cloudfront.net/macos/photo2/2.6.5/affinity-photo-2.6.5.dmg?Expires=1783096595&Signature=kC8yb6j1Ftz59XhvAdR6jQ4wps-y05rxFKlvjE82-iXK9vLunYsuhvWLWolwNTumL-Z6chjobAnH9NNXEv3inEx264p1PBvwdSoiWg1lhat-aHPX7UYWIbw-DpGjE9Trnr8SWRo1Qh-FwkF4bJwJB2~RgIjj6PZQsfeW7m4~Xpy7KXIUOPBZsUS8ZdW9P95R22FNOAqOe~bX3mwxAsm42eTFpM7WXQE8Z7xCnYozc1~siDJUTahGrmNO2LnBNOWfkfYgxDLLPftORmPHd0sbzGPXduR-oUl4DuLjy8u07QJkuneGkBy1vcumuTdn4GT~XDq8I0w0baH2E0Lr7I7Ezg__&Key-Pair-Id=APKAIMMPYSI7GSVTEAAQ",
     "expectedTeamID": "6LVTQB9699",
     "type": "dmg"
@@ -328,7 +328,7 @@
     "appName": "",
     "appNewVersion": "2.6.5",
     "timeStamp": "2026-07-03T15:36:37Z",
-    "status": "missing appNewVersion and downloadURL",
+    "status": "success",
     "downloadURL": "https://d1gl0nrskhax8d.cloudfront.net/macos/publisher2/2.6.5/affinity-publisher-2.6.5.dmg?Expires=1783096596&Signature=cvDkYzyuccAhwp5yDmrrJTHOnLT~U1MdcQSUYZ7p0-6klgBsB4UkE~WAu~wqiYgvhk834MtdZ3DYxLCLHib9orEo1xDAnvAoBs1B37-zbAbZOJJigDF8q3KMbBC2mj7iy8QRjRYtcaPn4Fpq~ccRIPrdWJ~PETQj0KAM6j1ZTuJVU2mn2GMy25QB0lpyOgzxojn~B7MX23wf7HSwDXNmfMqvbvk~A53UPelvmEBw9b9nqhDcgZjTxaQGXTjpAnngL0uwirbIMEGo8JiK4wPyWt7jylmg2aD1jozAZP22HueTq7zJ5NWg2zyjbxAKLzkJIld6aCywHhqHF4sbCUgXGQ__&Key-Pair-Id=APKAIMMPYSI7GSVTEAAQ",
     "expectedTeamID": "6LVTQB9699",
     "type": "dmg"
@@ -339,7 +339,7 @@
     "appName": "",
     "appNewVersion": "2.3.0",
     "timeStamp": "2026-07-03T15:36:40Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://github.com/jamf/aftermath/releases/download/v2.3.0/aftermath-2.3.0.pkg",
     "expectedTeamID": "483DWKW443",
     "type": "pkg"
@@ -350,7 +350,7 @@
     "appName": "",
     "appNewVersion": "1.19.10",
     "timeStamp": "2026-12-01T10:23:39Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://download-electron.aircall.io/aircall-workspace/Aircall-Workspace-1.19.10-arm64.pkg",
     "downloadURLi386": "https://download-electron.aircall.io/aircall-workspace/Aircall-Workspace-1.19.10-x64.pkg",
     "expectedTeamID": "3ML357Q795",
@@ -362,7 +362,7 @@
     "appName": "",
     "appNewVersion": "4.1.65",
     "timeStamp": "2026-10-28T06:10:08Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://github.com/AirLabsTeam/airflow-releases/releases/download/v4.1.65/Air-arm64.dmg",
     "downloadURLi386": "https://github.com/AirLabsTeam/airflow-releases/releases/download/v4.1.65/Air-x64.dmg",
     "expectedTeamID": "8RBYE8TY7T",
@@ -374,7 +374,7 @@
     "appName": "",
     "appNewVersion": "7.3.3",
     "timeStamp": "2026-07-03T15:36:46Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://dl.airserver.com/mac/AirServer-7.3.3.dmg",
     "expectedTeamID": "6C755KS5W3",
     "type": "dmg"
@@ -385,7 +385,7 @@
     "appName": "",
     "appNewVersion": "1.7",
     "timeStamp": "2026-11-19T00:38:16Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://github.com/byrencheema/airstats/releases/download/v1.7/AirStats.dmg",
     "expectedTeamID": "L77LA4GLFN",
     "type": "dmg"
@@ -407,7 +407,7 @@
     "appName": "",
     "appNewVersion": "4.16.1",
     "timeStamp": "2026-10-29T18:07:56Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://airtame-app.b-cdn.net/app/latest/mac/Airtame-4.16.1.dmg",
     "expectedTeamID": "4TPSP88HN2",
     "type": "dmg"
@@ -418,7 +418,7 @@
     "appName": "",
     "appNewVersion": "4.16.1",
     "timeStamp": "2026-10-29T18:07:57Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://airtame-app.b-cdn.net/app/latest/mac/Airtame-4.16.1.pkg",
     "expectedTeamID": "4TPSP88HN2",
     "type": "pkg"
@@ -429,7 +429,7 @@
     "appName": "",
     "appNewVersion": "1.40.3",
     "timeStamp": "2026-11-25T10:18:35Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://github.com/AppHouseKitchen/AlDente-Battery_Care_and_Monitoring/releases/download/1.40.3/AlDente.dmg",
     "expectedTeamID": "3WVC84GB99",
     "type": "dmg"
@@ -440,7 +440,7 @@
     "appName": "",
     "appNewVersion": "20260930",
     "timeStamp": "2026-10-01T06:13:47Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://github.com/Aleph-One-Marathon/alephone/releases/download/release-20260930/AlephOne-20260930-Mac.dmg",
     "expectedTeamID": "E8K89CXZE7",
     "type": "dmg"
@@ -1932,9 +1932,9 @@
     "label": "calibre",
     "name": "calibre",
     "appName": "",
-    "appNewVersion": "9.19.0",
-    "timeStamp": "2026-12-01T23:22:56Z",
-    "status": "missing appNewVersion",
+    "appNewVersion": "9.20.0",
+    "timeStamp": "2026-12-04T10:20:55Z",
+    "status": "success",
     "downloadURL": "https://calibre-ebook.com/dist/osx",
     "expectedTeamID": "NTY7FVCEKP",
     "type": "dmg"
@@ -7909,7 +7909,7 @@
     "appName": "MacVector/MacVector.app",
     "appNewVersion": "26.1.1",
     "timeStamp": "2026-10-21T18:22:16Z",
-    "status": "missing appNewVersion and downloadURL",
+    "status": "success",
     "downloadURL": "https://macvector.net/MacVector26.1.1(64).dmg",
     "expectedTeamID": "BK85R8X44N",
     "type": "dmg"
@@ -8175,7 +8175,7 @@
     "appName": "",
     "appNewVersion": "17.0.1",
     "timeStamp": "2026-07-13T07:22:43Z",
-    "status": "invalid JSON output",
+    "status": "success",
     "downloadURL": "https://mestrelab.com/downloads/mnova/mac/MestReNova-17.0.1-41952.dmg",
     "expectedTeamID": "DH5EKRR34H",
     "type": "dmg"

@@ -88,11 +88,21 @@
     "appName": "",
     "appNewVersion": "9.19.0",
     "blockingProcesses": [],
-    "downloadURL": "https://calibre-ebook.com/dist/osx",
     "expectedTeamID": "NTY7FVCEKP",
     "label": "calibre",
     "name": "calibre",
     "timeStamp": "2026-12-01T23:22:56Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "9.20.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://calibre-ebook.com/dist/osx",
+    "expectedTeamID": "NTY7FVCEKP",
+    "label": "calibre",
+    "name": "calibre",
+    "timeStamp": "2026-12-04T10:20:55Z",
     "type": "dmg"
   }
 ]
