@@ -34,5 +34,17 @@
     "name": "ChemDoodle",
     "timeStamp": "2026-09-19T18:13:19Z",
     "type": "dmg"
+  },
+  {
+    "appName": "ChemDoodle/ChemDoodle.app",
+    "appNewVersion": "13.0.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://www.ichemlabs.com/downloads/ChemDoodle-macos-aarch64-13.0.0.dmg",
+    "downloadURLi386": "https://www.ichemlabs.com/downloads/ChemDoodle-macos-x64-13.0.0.dmg",
+    "expectedTeamID": "9XP397UW95",
+    "label": "chemdoodle",
+    "name": "ChemDoodle",
+    "timeStamp": "2026-12-04T02:28:38Z",
+    "type": "dmg"
   }
 ]
