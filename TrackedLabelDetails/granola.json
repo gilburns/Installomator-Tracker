@@ -614,5 +614,16 @@
     "name": "Granola",
     "timeStamp": "2026-12-02T21:37:07Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "7.907.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://dr2v7l5emb758.cloudfront.net/7.907.0/Granola-7.907.0-mac-universal.dmg",
+    "expectedTeamID": "QZ7DHHLN25",
+    "label": "granola",
+    "name": "Granola",
+    "timeStamp": "2026-12-04T15:31:11Z",
+    "type": "dmg"
   }
 ]
