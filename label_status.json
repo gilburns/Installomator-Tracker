@@ -7909,7 +7909,7 @@
     "appName": "MacVector/MacVector.app",
     "appNewVersion": "26.1.1",
     "timeStamp": "2026-10-21T18:22:16Z",
-    "status": "success",
+    "status": "missing appNewVersion and downloadURL",
     "downloadURL": "https://macvector.net/MacVector26.1.1(64).dmg",
     "expectedTeamID": "BK85R8X44N",
     "type": "dmg"
