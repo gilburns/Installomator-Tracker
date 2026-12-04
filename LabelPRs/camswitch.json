@@ -1,0 +1,39 @@
+{
+  "label": "camswitch",
+  "labelFile": "fragments/labels/camswitch.sh",
+  "pullRequests": [
+    {
+      "number": 3716,
+      "title": "Add CamSwitch deployment label",
+      "url": "https://github.com/Installomator/Installomator/pull/3716",
+      "author": {
+        "login": "savanvyas",
+        "url": "https://github.com/savanvyas"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-04T09:22:14Z",
+      "updatedAt": "2026-12-04T09:22:14Z",
+      "baseBranch": "main",
+      "headBranch": "codex/camswitch-label",
+      "headRepository": "savanvyas/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "2ec4f688c0b95170daa3e5676bad040207080fdf",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 12,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "camswitch"
+      ]
+    }
+  ]
+}
