@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-03T12:23:23Z",
-      "updatedAt": "2026-12-04T00:09:00Z",
+      "updatedAt": "2026-12-04T08:09:22Z",
       "baseBranch": "main",
       "headBranch": "leexi",
       "headRepository": "Allingtonbe/Installomator",
@@ -20,25 +20,19 @@
         "application"
       ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [
-        {
-          "reviewer": "uurazzle",
-          "state": "APPROVED",
-          "submittedAt": "2026-12-03T17:42:22Z"
-        }
-      ],
+      "reviews": [],
       "requestedReviewers": [
         "gilburns"
       ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "5c223455dd4f17285a8e28c265016af2a8314792",
-      "commitCount": 1,
-      "commentCount": 1,
+      "headCommit": "0b647c2324b9aec7fee94dd5bbd63486a57b2b49",
+      "commitCount": 2,
+      "commentCount": 2,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "ADDED",
-        "additions": 7,
+        "additions": 8,
         "deletions": 0
       },
       "labelsInPR": [
