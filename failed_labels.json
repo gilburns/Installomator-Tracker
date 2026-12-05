@@ -35,6 +35,11 @@
       "lastSeen": "2026-12-05T07:17:16Z",
       "reason": "missing appNewVersion"
     },
+    "amadeuspro2": {
+      "firstSeen": "2026-12-05T11:15:42Z",
+      "lastSeen": "2026-12-05T11:15:42Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "amazonredshiftodbc": {
       "firstSeen": "2026-11-26T22:16:51Z",
       "lastSeen": "2026-12-05T07:17:32Z",
