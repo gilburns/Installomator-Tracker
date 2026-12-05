@@ -7123,10 +7123,10 @@
     "label": "kilobat",
     "name": "Kilobat",
     "appName": "",
-    "appNewVersion": "1.55.5",
-    "timeStamp": "2026-12-05T15:30:47Z",
+    "appNewVersion": "1.55.6",
+    "timeStamp": "2026-12-05T16:32:34Z",
     "status": "success",
-    "downloadURL": "https://github.com/seifip/kilobat-releases/releases/download/v1.55.5/Kilobat-1.55.5.dmg",
+    "downloadURL": "https://github.com/seifip/kilobat-releases/releases/download/v1.55.6/Kilobat-1.55.6.dmg",
     "expectedTeamID": "HAR874R67J",
     "type": "dmg"
   },
@@ -14244,7 +14244,7 @@
     "appName": "",
     "appNewVersion": "4.2.1.12",
     "timeStamp": "2026-11-26T12:49:55Z",
-    "status": "success",
+    "status": "missing downloadURL",
     "downloadURL": "https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.12_270604.dmg?t=1795687923",
     "expectedTeamID": "5A4RE8SF68",
     "type": "dmg"
