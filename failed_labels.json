@@ -1045,6 +1045,11 @@
       "lastSeen": "2026-12-05T22:47:31Z",
       "reason": "label does not set appNewVersion"
     },
+    "webexvdiplugin": {
+      "firstSeen": "2026-12-05T23:45:03Z",
+      "lastSeen": "2026-12-05T23:45:03Z",
+      "reason": "missing appNewVersion"
+    },
     "weprint": {
       "firstSeen": "2026-11-26T22:48:49Z",
       "lastSeen": "2026-12-05T22:47:38Z",
