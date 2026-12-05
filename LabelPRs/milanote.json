@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-26T14:10:07Z",
-      "updatedAt": "2026-12-01T22:52:13Z",
+      "updatedAt": "2026-12-05T02:03:44Z",
       "baseBranch": "main",
       "headBranch": "new-label/milanote",
       "headRepository": "it-mofakult/Installomator",
@@ -34,7 +34,7 @@
       "checksState": "SUCCESS",
       "headCommit": "a0f6163bfb34b4f28adef58efbc8fc6a8ed3b27b",
       "commitCount": 2,
-      "commentCount": 1,
+      "commentCount": 2,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "ADDED",
