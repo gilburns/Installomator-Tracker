@@ -12,19 +12,19 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-30T06:57:32Z",
-      "updatedAt": "2026-12-02T21:47:22Z",
+      "updatedAt": "2026-12-04T23:56:21Z",
       "baseBranch": "main",
       "headBranch": "onedrive-production-feed",
       "headRepository": "perkolatte/Installomator",
       "prLabels": [
         "application"
       ],
-      "reviewDecision": "CHANGES_REQUESTED",
+      "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [
         {
           "reviewer": "uurazzle",
-          "state": "CHANGES_REQUESTED",
-          "submittedAt": "2026-12-02T21:09:06Z"
+          "state": "APPROVED",
+          "submittedAt": "2026-12-04T23:56:00Z"
         }
       ],
       "requestedReviewers": [
@@ -34,7 +34,7 @@
       "checksState": "SUCCESS",
       "headCommit": "bdb60c5956480e76692e0c0dd8e78278178b427c",
       "commitCount": 2,
-      "commentCount": 1,
+      "commentCount": 2,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
