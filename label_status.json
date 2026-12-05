@@ -484,7 +484,7 @@
     "appName": "",
     "appNewVersion": "2.8.14",
     "timeStamp": "2026-11-08T18:49:53Z",
-    "status": "missing appNewVersion and downloadURL",
+    "status": "success",
     "downloadURL": "https://s3.amazonaws.com/AmadeusPro2/AmadeusPro_2.8.14.zip",
     "expectedTeamID": "FWDH9W45C2",
     "type": "zip"
@@ -1609,7 +1609,7 @@
     "appName": "Blackmagic Cameras/Blackmagic Camera Setup.app",
     "appNewVersion": "10.3.4",
     "timeStamp": "2026-11-10T05:19:50Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://sw.blackmagicdesign.com/CinemaCamera/v10.3.4/Blackmagic_Camera_Setup_Macintosh_10.3.4.zip?Key-Pair-Id=APKAJTKA3ZJMJRQITVEA&Signature=Cz0ygHbs7BN5sG6tiIq/EHCaaZoo7m4hBccVknnlWRy8BF20sRHHQFRRAeFzJ2RgYeELFLsShpOHjCOGE7ElFOYb2sGruJWG0GuUGMzbLq4NIJhCBCHmO1r0Okuvoyzzp2AV82bFk+ao/cl/TcoK24Q+os9uC9DtVOiBB88j6ISU1mrv+KgKeswFfqK5p7f/otJTS4GAHADT8qyWVR5ErbmGjzZaX4u0Pi1Nc1WuZcitLj4Rieoq+9zN1qtgyi7aZwjuN0PjzMoFFzmXL6zJLEuZNUCQVoJHHx2gMWDJV5DcWdn5zE6MT7NNwZci17zpc5TYEf8qO5ucTkDESvHmRg==&Expires=1794298790",
     "expectedTeamID": "9ZGFBWLSYP",
     "type": "pkgInDmgInZip"
@@ -1934,7 +1934,7 @@
     "appName": "",
     "appNewVersion": "9.20.0",
     "timeStamp": "2026-12-04T10:20:55Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://calibre-ebook.com/dist/osx",
     "expectedTeamID": "NTY7FVCEKP",
     "type": "dmg"
@@ -9136,7 +9136,7 @@
     "appName": "",
     "appNewVersion": "26.10.0.1",
     "timeStamp": "2026-11-26T05:35:00Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://dev.mysql.com/get/Downloads/MySQLGUITools/mysql-workbench-26.10.0.1-macos-arm64.dmg",
     "expectedTeamID": "VB5E2TV963",
     "type": "dmg"
@@ -14244,7 +14244,7 @@
     "appName": "",
     "appNewVersion": "4.2.1.12",
     "timeStamp": "2026-11-26T12:49:55Z",
-    "status": "missing downloadURL",
+    "status": "success",
     "downloadURL": "https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.12_270604.dmg?t=1795687923",
     "expectedTeamID": "5A4RE8SF68",
     "type": "dmg"
