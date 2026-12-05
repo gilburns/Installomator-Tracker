@@ -7908,7 +7908,7 @@
     "appName": "MacVector/MacVector.app",
     "appNewVersion": "26.1.1",
     "timeStamp": "2026-10-21T18:22:16Z",
-    "status": "missing appNewVersion and downloadURL",
+    "status": "success",
     "downloadURL": "https://macvector.net/MacVector26.1.1(64).dmg",
     "expectedTeamID": "BK85R8X44N",
     "type": "dmg"
@@ -14244,7 +14244,7 @@
     "appName": "",
     "appNewVersion": "4.2.1.12",
     "timeStamp": "2026-11-26T12:49:55Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.1.12_270604.dmg?t=1795687923",
     "expectedTeamID": "5A4RE8SF68",
     "type": "dmg"
