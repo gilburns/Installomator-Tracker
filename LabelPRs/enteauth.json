@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-10-30T20:20:49Z",
-      "updatedAt": "2026-11-12T15:15:34Z",
+      "updatedAt": "2026-12-05T13:45:02Z",
       "baseBranch": "main",
       "headBranch": "main",
       "headRepository": "fleish/Installomator",
@@ -27,7 +27,9 @@
           "submittedAt": "2026-10-31T16:18:49Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "cde71097ecf9a036340c39a6987ecac972919e00",
