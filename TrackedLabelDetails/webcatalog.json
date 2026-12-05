@@ -75,5 +75,16 @@
     "name": "WebCatalog",
     "timeStamp": "2026-11-26T05:43:09Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "83.2.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://cdn-2.webcatalog.io/webcatalog/WebCatalog-83.2.0-universal.dmg",
+    "expectedTeamID": "36UJGA8U65",
+    "label": "webcatalog",
+    "name": "WebCatalog",
+    "timeStamp": "2026-12-05T09:44:56Z",
+    "type": "dmg"
   }
 ]
