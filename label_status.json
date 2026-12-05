@@ -2089,7 +2089,7 @@
     "appName": "",
     "appNewVersion": "9.9.0",
     "timeStamp": "2026-11-25T09:22:55Z",
-    "status": "missing appNewVersion and downloadURL",
+    "status": "success",
     "downloadURL": "https://sf16-web-tos-buz.capcutstatic.com/obj/capcut-web-buz-sg/packages/CapCut_9_9_0_4841_capcutpc_0_creatortool_nosandbox.dmg",
     "expectedTeamID": "22MMUN2RN5",
     "type": "dmg"
@@ -6364,7 +6364,7 @@
     "appName": "",
     "appNewVersion": "2026.9.11-1",
     "timeStamp": "2026-09-12T06:22:06Z",
-    "status": "success",
+    "status": "missing appNewVersion and downloadURL",
     "downloadURL": "https://ipsw.app/download/IPSWUpdater-v202609111.zip",
     "expectedTeamID": "YRW6NUGA63",
     "type": "zip"
