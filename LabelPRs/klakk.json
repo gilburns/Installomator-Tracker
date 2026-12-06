@@ -1,0 +1,39 @@
+{
+  "label": "klakk",
+  "labelFile": "fragments/labels/klakk.sh",
+  "pullRequests": [
+    {
+      "number": 3719,
+      "title": "Add Klakk installation label",
+      "url": "https://github.com/Installomator/Installomator/pull/3719",
+      "author": {
+        "login": "levindong2026",
+        "url": "https://github.com/levindong2026"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-06T05:10:25Z",
+      "updatedAt": "2026-12-06T05:10:25Z",
+      "baseBranch": "main",
+      "headBranch": "codex/klakk-installomator-label",
+      "headRepository": "levindong2026/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "7c903ee95cda0223ed4297a3b2b9e7f8d20b9c38",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 28,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "klakk"
+      ]
+    }
+  ]
+}
