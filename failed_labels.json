@@ -160,6 +160,11 @@
       "lastSeen": "2026-12-06T08:22:29Z",
       "reason": "missing appNewVersion"
     },
+    "capcut": {
+      "firstSeen": "2026-12-06T11:18:25Z",
+      "lastSeen": "2026-12-06T11:18:25Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "cardpresso": {
       "firstSeen": "2026-11-26T22:19:53Z",
       "lastSeen": "2026-12-06T08:22:49Z",
@@ -1039,6 +1044,11 @@
       "firstSeen": "2026-11-26T22:48:42Z",
       "lastSeen": "2026-12-06T08:49:02Z",
       "reason": "label does not set appNewVersion"
+    },
+    "wechat": {
+      "firstSeen": "2026-12-06T11:45:33Z",
+      "lastSeen": "2026-12-06T11:45:33Z",
+      "reason": "missing appNewVersion and downloadURL"
     },
     "weprint": {
       "firstSeen": "2026-11-26T22:48:49Z",
