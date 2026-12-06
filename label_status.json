@@ -1519,7 +1519,7 @@
     "appName": "",
     "appNewVersion": "5.1.3",
     "timeStamp": "2026-11-12T22:17:14Z",
-    "status": "success",
+    "status": "missing appNewVersion and downloadURL",
     "downloadURL": "https://cf-pub.bitfocus.io/companion/companion/companion-mac-arm64-5.1.3-10036-stable-93ea3fa61c.dmg",
     "downloadURLi386": "https://cf-pub.bitfocus.io/companion/companion/companion-mac-x64-5.1.3-10036-stable-93ea3fa61c.dmg",
     "expectedTeamID": "FGQ2G3HYBT",
