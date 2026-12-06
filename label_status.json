@@ -1934,7 +1934,7 @@
     "appName": "",
     "appNewVersion": "9.20.0",
     "timeStamp": "2026-12-04T10:20:55Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://calibre-ebook.com/dist/osx",
     "expectedTeamID": "NTY7FVCEKP",
     "type": "dmg"
@@ -3591,10 +3591,10 @@
     "label": "discordcanary",
     "name": "Discord Canary",
     "appName": "",
-    "appNewVersion": "0.0.1626",
-    "timeStamp": "2026-12-06T16:24:40Z",
+    "appNewVersion": "0.0.1627",
+    "timeStamp": "2026-12-06T23:23:00Z",
     "status": "success",
-    "downloadURL": "https://canary.dl2.discordapp.net/distro/app/canary/osx/universal/0.0.1626/DiscordCanary.dmg",
+    "downloadURL": "https://canary.dl2.discordapp.net/distro/app/canary/osx/universal/0.0.1627/DiscordCanary.dmg",
     "expectedTeamID": "53Q6R32WPB",
     "type": "dmg"
   },
@@ -3963,7 +3963,7 @@
     "appName": "",
     "appNewVersion": "6.0",
     "timeStamp": "2026-11-25T09:29:02Z",
-    "status": "missing appNewVersion and downloadURL",
+    "status": "success",
     "downloadURL": "https://download.devontechnologies.com/download/freeware/easyfind/6.0/EasyFind.app.zip",
     "expectedTeamID": "679S2QUWR8",
     "type": "zip"
@@ -10309,7 +10309,7 @@
     "appName": "",
     "appNewVersion": "4.0.4",
     "timeStamp": "2026-11-04T22:35:33Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://polleverywhere-app.s3.amazonaws.com/mac-stable/4.0.4/pollev.dmg",
     "expectedTeamID": "W48F3X5M8W",
     "type": "dmg"
