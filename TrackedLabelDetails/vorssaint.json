@@ -53,5 +53,16 @@
     "name": "Vorssaint",
     "timeStamp": "2026-11-25T06:58:44Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.4.6",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/vorssaint/vorssaint-utils/releases/download/v3.4.6/Vorssaint-3.4.6.dmg",
+    "expectedTeamID": "3D485NHW29",
+    "label": "vorssaint",
+    "name": "Vorssaint",
+    "timeStamp": "2026-12-06T03:52:05Z",
+    "type": "dmg"
   }
 ]
