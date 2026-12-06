@@ -10309,7 +10309,7 @@
     "appName": "",
     "appNewVersion": "4.0.4",
     "timeStamp": "2026-11-04T22:35:33Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://polleverywhere-app.s3.amazonaws.com/mac-stable/4.0.4/pollev.dmg",
     "expectedTeamID": "W48F3X5M8W",
     "type": "dmg"
