@@ -3,11 +3,21 @@
     "appName": "",
     "appNewVersion": "3.8.1",
     "blockingProcesses": [],
-    "downloadURL": "https://sourceforge.net/projects/grandperspectiv/files/latest/download",
     "expectedTeamID": "3Z75QZGN66",
     "label": "grandperspective",
     "name": "GrandPerspective",
     "timeStamp": "2026-09-13T18:18:30Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.8.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://sourceforge.net/projects/grandperspectiv/files/latest/download",
+    "expectedTeamID": "3Z75QZGN66",
+    "label": "grandperspective",
+    "name": "GrandPerspective",
+    "timeStamp": "2026-12-06T18:30:25Z",
     "type": "dmg"
   }
 ]
