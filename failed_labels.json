@@ -1040,6 +1040,11 @@
       "lastSeen": "2026-12-06T03:52:25Z",
       "reason": "label does not set appNewVersion"
     },
+    "wechat": {
+      "firstSeen": "2026-12-06T06:52:40Z",
+      "lastSeen": "2026-12-06T06:52:40Z",
+      "reason": "missing downloadURL"
+    },
     "weprint": {
       "firstSeen": "2026-11-26T22:48:49Z",
       "lastSeen": "2026-12-06T03:52:33Z",
@@ -1059,6 +1064,11 @@
       "firstSeen": "2026-11-26T22:49:41Z",
       "lastSeen": "2026-12-06T03:53:11Z",
       "reason": "label does not set appNewVersion"
+    },
+    "xeroxworkcentre7800": {
+      "firstSeen": "2026-12-06T06:53:15Z",
+      "lastSeen": "2026-12-06T06:53:15Z",
+      "reason": "missing appNewVersion and downloadURL"
     },
     "zappy": {
       "firstSeen": "2026-11-26T22:49:52Z",
