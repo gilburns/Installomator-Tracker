@@ -3591,10 +3591,10 @@
     "label": "discordcanary",
     "name": "Discord Canary",
     "appName": "",
-    "appNewVersion": "0.0.1625",
-    "timeStamp": "2026-12-05T15:23:25Z",
+    "appNewVersion": "0.0.1626",
+    "timeStamp": "2026-12-06T16:24:40Z",
     "status": "success",
-    "downloadURL": "https://canary.dl2.discordapp.net/distro/app/canary/osx/universal/0.0.1625/DiscordCanary.dmg",
+    "downloadURL": "https://canary.dl2.discordapp.net/distro/app/canary/osx/universal/0.0.1626/DiscordCanary.dmg",
     "expectedTeamID": "53Q6R32WPB",
     "type": "dmg"
   },
@@ -3963,7 +3963,7 @@
     "appName": "",
     "appNewVersion": "6.0",
     "timeStamp": "2026-11-25T09:29:02Z",
-    "status": "success",
+    "status": "missing appNewVersion and downloadURL",
     "downloadURL": "https://download.devontechnologies.com/download/freeware/easyfind/6.0/EasyFind.app.zip",
     "expectedTeamID": "679S2QUWR8",
     "type": "zip"
