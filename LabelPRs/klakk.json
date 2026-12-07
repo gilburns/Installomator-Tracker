@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-06T05:10:25Z",
-      "updatedAt": "2026-12-06T16:52:28Z",
+      "updatedAt": "2026-12-07T18:44:49Z",
       "baseBranch": "main",
       "headBranch": "codex/klakk-installomator-label",
       "headRepository": "levindong2026/Installomator",
@@ -27,7 +27,9 @@
           "submittedAt": "2026-12-06T16:50:17Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "7c903ee95cda0223ed4297a3b2b9e7f8d20b9c38",
