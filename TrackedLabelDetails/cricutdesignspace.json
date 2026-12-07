@@ -170,5 +170,17 @@
     "name": "Cricut Design Space",
     "timeStamp": "2026-12-01T21:28:07Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "10.15.111",
+    "blockingProcesses": [],
+    "downloadURL": "https://software.cricut.com/prod/osx-arm64/CricutDesignSpace-Install-v10.15.111.dmg",
+    "downloadURLi386": "https://software.cricut.com/prod/osx-x64/CricutDesignSpace-Install-v10.15.111.dmg",
+    "expectedTeamID": "25627ZFVT7",
+    "label": "cricutdesignspace",
+    "name": "Cricut Design Space",
+    "timeStamp": "2026-12-07T21:23:07Z",
+    "type": "dmg"
   }
 ]
