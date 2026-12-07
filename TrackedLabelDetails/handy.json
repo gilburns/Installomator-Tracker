@@ -142,5 +142,17 @@
     "name": "Handy",
     "timeStamp": "2026-11-24T06:38:02Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.10.3",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_aarch64.dmg",
+    "downloadURLi386": "https://github.com/cjpais/Handy/releases/download/v0.10.3/Handy_0.10.3_x64.dmg",
+    "expectedTeamID": "UWFLB4GC25",
+    "label": "handy",
+    "name": "Handy",
+    "timeStamp": "2026-12-07T16:37:39Z",
+    "type": "dmg"
   }
 ]

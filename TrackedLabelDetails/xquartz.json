@@ -20,5 +20,16 @@
     "name": "XQuartz",
     "timeStamp": "2026-07-15T07:16:37Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.8.7",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/XQuartz/XQuartz/releases/download/XQuartz-2.8.7/XQuartz-2.8.7.pkg",
+    "expectedTeamID": "NA574AWV7E",
+    "label": "xquartz",
+    "name": "XQuartz",
+    "timeStamp": "2026-12-07T16:58:43Z",
+    "type": "pkg"
   }
 ]

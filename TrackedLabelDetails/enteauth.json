@@ -42,5 +42,16 @@
     "name": "Ente Auth",
     "timeStamp": "2026-10-19T18:19:37Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.4.27",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/ente/ente/releases/download/auth-v4.4.27/ente-auth-v4.4.27.dmg",
+    "expectedTeamID": "6Z68YJY9Q2",
+    "label": "enteauth",
+    "name": "Ente Auth",
+    "timeStamp": "2026-12-07T16:33:22Z",
+    "type": "dmg"
   }
 ]
