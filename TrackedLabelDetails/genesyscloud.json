@@ -9,5 +9,16 @@
     "name": "Genesys Cloud",
     "timeStamp": "2026-12-01T18:40:35Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.58.68",
+    "blockingProcesses": [],
+    "downloadURL": "https://app.mypurecloud.com/directory-mac/build-assets/2.58.68-223/genesys-cloud-mac-2.58.68.dmg",
+    "expectedTeamID": "9U57N843V9",
+    "label": "genesyscloud",
+    "name": "Genesys Cloud",
+    "timeStamp": "2026-12-07T18:34:20Z",
+    "type": "dmg"
   }
 ]
