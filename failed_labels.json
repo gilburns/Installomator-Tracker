@@ -525,6 +525,11 @@
       "lastSeen": "2026-12-07T09:40:30Z",
       "reason": "missing appNewVersion"
     },
+    "mestrenova": {
+      "firstSeen": "2026-12-07T11:42:46Z",
+      "lastSeen": "2026-12-07T11:42:46Z",
+      "reason": "downloadURL not found (HTTP 404)"
+    },
     "microsoftexcelreset": {
       "firstSeen": "2026-11-26T22:36:38Z",
       "lastSeen": "2026-12-07T09:40:47Z",
