@@ -1934,7 +1934,7 @@
     "appName": "",
     "appNewVersion": "9.20.0",
     "timeStamp": "2026-12-04T10:20:55Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://calibre-ebook.com/dist/osx",
     "expectedTeamID": "NTY7FVCEKP",
     "type": "dmg"
