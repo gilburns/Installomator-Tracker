@@ -31,5 +31,16 @@
     "name": "IBM Aspera",
     "timeStamp": "2026-09-24T06:15:42Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.1.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.ibmaspera.com/downloads/desktop/macos/1.1.2/stable/universal/ibm-aspera-desktop-1.1.2.pkg",
+    "expectedTeamID": "PETKK2G752",
+    "label": "aspera",
+    "name": "IBM Aspera",
+    "timeStamp": "2026-12-07T22:18:45Z",
+    "type": "pkg"
   }
 ]

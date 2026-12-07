@@ -520,6 +520,11 @@
       "lastSeen": "2026-12-07T20:40:01Z",
       "reason": "label does not set appNewVersion"
     },
+    "microsoftonedrivesuinsiders": {
+      "firstSeen": "2026-12-07T22:47:36Z",
+      "lastSeen": "2026-12-07T22:47:36Z",
+      "reason": "missing appNewVersion"
+    },
     "microsoftonenotereset": {
       "firstSeen": "2026-11-26T22:36:47Z",
       "lastSeen": "2026-12-07T20:40:03Z",
@@ -1024,6 +1029,11 @@
       "firstSeen": "2026-11-26T22:48:42Z",
       "lastSeen": "2026-12-07T20:52:51Z",
       "reason": "label does not set appNewVersion"
+    },
+    "webexvdiplugin": {
+      "firstSeen": "2026-12-07T23:00:49Z",
+      "lastSeen": "2026-12-07T23:00:49Z",
+      "reason": "missing downloadURL"
     },
     "weprint": {
       "firstSeen": "2026-11-26T22:48:49Z",
