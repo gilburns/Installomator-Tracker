@@ -31,5 +31,16 @@
     "name": "Citrix Workspace",
     "timeStamp": "2026-09-17T18:13:06Z",
     "type": "pkgInDmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "26.11.0.27",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.citrix.com/27532/CitrixWorkspaceApp.dmg?__gda__=exp=1796629185~acl=/*~hmac=8584191f6253845acbf2f59bc2359617c3e9edb159879b7ea3c4302fac7e3a6a",
+    "expectedTeamID": "S272Y5R93J",
+    "label": "citrixworkspace",
+    "name": "Citrix Workspace",
+    "timeStamp": "2026-12-07T06:39:46Z",
+    "type": "pkgInDmg"
   }
 ]

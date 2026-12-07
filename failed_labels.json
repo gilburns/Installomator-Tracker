@@ -140,6 +140,11 @@
       "lastSeen": "2026-12-07T04:23:48Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blackmagicconverters": {
+      "firstSeen": "2026-12-07T06:37:27Z",
+      "lastSeen": "2026-12-07T06:37:27Z",
+      "reason": "missing appNewVersion"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2026-12-07T04:24:07Z",
@@ -153,6 +158,11 @@
     "brosix": {
       "firstSeen": "2026-11-26T22:19:11Z",
       "lastSeen": "2026-12-07T04:24:11Z",
+      "reason": "missing appNewVersion"
+    },
+    "calibre": {
+      "firstSeen": "2026-12-07T06:38:07Z",
+      "lastSeen": "2026-12-07T06:38:07Z",
       "reason": "missing appNewVersion"
     },
     "cardpresso": {
