@@ -53,5 +53,16 @@
     "name": "RustDesk",
     "timeStamp": "2026-11-11T09:39:54Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.5.4",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/rustdesk/rustdesk/releases/download/1.5.4/rustdesk-1.5.4-aarch64.dmg",
+    "expectedTeamID": "HZF9JMC8YN",
+    "label": "rustdesk",
+    "name": "RustDesk",
+    "timeStamp": "2026-12-07T03:44:57Z",
+    "type": "dmg"
   }
 ]
