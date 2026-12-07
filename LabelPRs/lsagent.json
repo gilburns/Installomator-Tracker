@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-26T07:48:23Z",
-      "updatedAt": "2026-12-04T23:41:30Z",
+      "updatedAt": "2026-12-07T07:57:57Z",
       "baseBranch": "main",
       "headBranch": "fix/lsagent",
       "headRepository": "sjurlohne/Installomator",
@@ -32,14 +32,14 @@
       ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "6cfaa1c4c47849a381036c7915480d3d14673f5b",
-      "commitCount": 1,
-      "commentCount": 0,
+      "headCommit": "3ec1e1d80ee6b0b75a0776de16ef7356eb3bb7ce",
+      "commitCount": 2,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
-        "additions": 9,
-        "deletions": 4
+        "additions": 13,
+        "deletions": 17
       },
       "labelsInPR": [
         "lsagent"
