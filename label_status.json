@@ -1934,7 +1934,7 @@
     "appName": "",
     "appNewVersion": "9.20.0",
     "timeStamp": "2026-12-04T10:20:55Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://calibre-ebook.com/dist/osx",
     "expectedTeamID": "NTY7FVCEKP",
     "type": "dmg"
@@ -3963,7 +3963,7 @@
     "appName": "",
     "appNewVersion": "6.0",
     "timeStamp": "2026-11-25T09:29:02Z",
-    "status": "success",
+    "status": "missing appNewVersion and downloadURL",
     "downloadURL": "https://download.devontechnologies.com/download/freeware/easyfind/6.0/EasyFind.app.zip",
     "expectedTeamID": "679S2QUWR8",
     "type": "zip"
@@ -8727,7 +8727,7 @@
     "appName": "",
     "appNewVersion": "26.0.111",
     "timeStamp": "2026-10-14T18:31:27Z",
-    "status": "missing appNewVersion",
+    "status": "success",
     "downloadURL": "https://download.mindjet.com/MindManager_Mac_26.0.111.dmg",
     "expectedTeamID": "ZF6ZZ779N5",
     "type": "dmg"
