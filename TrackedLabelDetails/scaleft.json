@@ -141,5 +141,18 @@
     "name": "ScaleFT",
     "timeStamp": "2026-12-01T01:19:37Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.118.1",
+    "blockingProcesses": [
+      "ScaleFT"
+    ],
+    "downloadURL": "https://dist.scaleft.com/repos/macos/stable/all/macos-client/v1.118.1/ScaleFT-1.118.1.pkg",
+    "expectedTeamID": "B7F62B65BN",
+    "label": "scaleft",
+    "name": "ScaleFT",
+    "timeStamp": "2026-12-07T20:45:38Z",
+    "type": "pkg"
   }
 ]

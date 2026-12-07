@@ -614,5 +614,16 @@
     "name": "Firefox Developer Edition",
     "timeStamp": "2026-12-02T16:35:28Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "163.0b1",
+    "blockingProcesses": [],
+    "downloadURL": "https://download-installer.cdn.mozilla.net/pub/devedition/releases/163.0b1/mac/en-US/Firefox%20163.0b1.dmg",
+    "expectedTeamID": "43AQ936H96",
+    "label": "firefoxdeveloperedition",
+    "name": "Firefox Developer Edition",
+    "timeStamp": "2026-12-07T20:31:33Z",
+    "type": "dmg"
   }
 ]

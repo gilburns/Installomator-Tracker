@@ -64,5 +64,16 @@
     "name": "GatherV2",
     "timeStamp": "2026-11-25T23:26:48Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.71.3",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.gather.town/desktop-v2/GatherV2-0.71.3-universal.dmg",
+    "expectedTeamID": "W28UKP642P",
+    "label": "gather2",
+    "name": "GatherV2",
+    "timeStamp": "2026-12-07T20:32:21Z",
+    "type": "dmg"
   }
 ]

@@ -152,5 +152,16 @@
     "name": "Slack",
     "timeStamp": "2026-11-16T17:48:35Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.53.304",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.slack-edge.com/desktop-releases/mac/universal/4.53.304/Slack-4.53.304-macOS.pkg",
+    "expectedTeamID": "BQR82RBBHL",
+    "label": "slack",
+    "name": "Slack",
+    "timeStamp": "2026-12-07T20:46:26Z",
+    "type": "pkg"
   }
 ]

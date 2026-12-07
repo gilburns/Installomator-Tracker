@@ -154,5 +154,17 @@
     "name": "Air",
     "timeStamp": "2026-10-28T06:10:08Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.1.67",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/AirLabsTeam/airflow-releases/releases/download/v4.1.67/Air-arm64.dmg",
+    "downloadURLi386": "https://github.com/AirLabsTeam/airflow-releases/releases/download/v4.1.67/Air-x64.dmg",
+    "expectedTeamID": "8RBYE8TY7T",
+    "label": "airflow",
+    "name": "Air",
+    "timeStamp": "2026-12-07T20:17:06Z",
+    "type": "dmg"
   }
 ]
