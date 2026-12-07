@@ -178,5 +178,19 @@
     "name": "Android Studio",
     "timeStamp": "2026-11-25T16:22:39Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "AI-262.10968.63.2623.17128235",
+    "blockingProcesses": [
+      "studio"
+    ],
+    "downloadURL": "https://edgedl.me.gvt1.com/android/studio/install/2026.2.3.6/android-studio-rabbit3-mac_arm.dmg",
+    "downloadURLi386": "https://edgedl.me.gvt1.com/android/studio/install/2026.2.3.6/android-studio-rabbit3-mac.dmg",
+    "expectedTeamID": "EQHXZ8M8AV",
+    "label": "androidstudio",
+    "name": "Android Studio",
+    "timeStamp": "2026-12-07T15:21:02Z",
+    "type": "dmg"
   }
 ]

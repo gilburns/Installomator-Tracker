@@ -690,6 +690,11 @@
       "lastSeen": "2026-12-07T14:45:23Z",
       "reason": "missing appNewVersion"
     },
+    "passwordutility": {
+      "firstSeen": "2026-12-07T15:48:04Z",
+      "lastSeen": "2026-12-07T15:48:04Z",
+      "reason": "missing appNewVersion"
+    },
     "pingplotter": {
       "firstSeen": "2026-11-26T22:39:37Z",
       "lastSeen": "2026-12-07T14:45:59Z",
