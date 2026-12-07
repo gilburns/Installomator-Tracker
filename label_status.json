@@ -3624,10 +3624,10 @@
     "label": "displaylinkmanager",
     "name": "DisplayLink Manager",
     "appName": "",
-    "appNewVersion": "17.1.56",
-    "timeStamp": "2026-11-13T08:28:21Z",
+    "appNewVersion": "18.0.13",
+    "timeStamp": "2026-12-07T13:29:33Z",
     "status": "success",
-    "downloadURL": "https://www.synaptics.com/sites/default/files/exe_files/2026-11/DisplayLink%20Manager%20Graphics%20Connectivity17.1-EXE.pkg",
+    "downloadURL": "https://www.synaptics.com/sites/default/files/exe_files/2026-12/DisplayLink%20Manager%20Graphics%20Connectivity18-EXE.pkg",
     "expectedTeamID": "73YQY62QM3",
     "type": "pkg"
   },
@@ -10309,7 +10309,7 @@
     "appName": "",
     "appNewVersion": "4.0.4",
     "timeStamp": "2026-11-04T22:35:33Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://polleverywhere-app.s3.amazonaws.com/mac-stable/4.0.4/pollev.dmg",
     "expectedTeamID": "W48F3X5M8W",
     "type": "dmg"
