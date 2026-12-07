@@ -340,6 +340,16 @@
       "lastSeen": "2026-12-07T09:33:12Z",
       "reason": "missing appNewVersion"
     },
+    "googlechrome": {
+      "firstSeen": "2026-12-07T10:31:17Z",
+      "lastSeen": "2026-12-07T10:31:17Z",
+      "reason": "missing appNewVersion"
+    },
+    "googlechromepkg": {
+      "firstSeen": "2026-12-07T10:31:48Z",
+      "lastSeen": "2026-12-07T10:31:48Z",
+      "reason": "missing appNewVersion"
+    },
     "googledrivebackupandsync": {
       "firstSeen": "2026-11-26T22:30:26Z",
       "lastSeen": "2026-12-07T09:34:21Z",
