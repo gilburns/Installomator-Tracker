@@ -13,12 +13,22 @@
     "appName": "",
     "appNewVersion": "3.27.0",
     "blockingProcesses": [],
+    "expectedTeamID": "83K5EG6Z9V",
+    "label": "nativeaccess",
+    "name": "Native Access",
+    "timeStamp": "2026-12-03T10:45:25Z",
+    "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.27.1",
+    "blockingProcesses": [],
     "downloadURL": "https://na-update.native-instruments.com/arm64/Native-Access-arm64-mac-latest.zip",
     "downloadURLi386": "https://na-update.native-instruments.com/Native-Access-x64-mac-latest.zip",
     "expectedTeamID": "83K5EG6Z9V",
     "label": "nativeaccess",
     "name": "Native Access",
-    "timeStamp": "2026-12-03T10:45:25Z",
+    "timeStamp": "2026-12-07T14:43:31Z",
     "type": "zip"
   }
 ]

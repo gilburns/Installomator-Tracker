@@ -46,5 +46,16 @@
     "name": "balenaEtcher",
     "timeStamp": "2026-10-23T06:14:37Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.1.12",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com",
+    "expectedTeamID": "66H43P8FRG",
+    "label": "balenaetcher",
+    "name": "balenaEtcher",
+    "timeStamp": "2026-12-07T14:21:05Z",
+    "type": "dmg"
   }
 ]

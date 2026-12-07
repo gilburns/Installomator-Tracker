@@ -46,5 +46,17 @@
     "name": "Doctolib",
     "timeStamp": "2026-11-30T13:27:24Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.133.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://ddv-install.doctolib.fr/latest/DoctolibProDesktop-2.133.0-mac-arm64.dmg",
+    "downloadURLi386": "https://ddv-install.doctolib.fr/latest/DoctolibProDesktop-2.133.0-mac-x64.dmg",
+    "expectedTeamID": "84K7XVJ72Q",
+    "label": "doctolib",
+    "name": "Doctolib",
+    "timeStamp": "2026-12-07T14:28:57Z",
+    "type": "dmg"
   }
 ]
