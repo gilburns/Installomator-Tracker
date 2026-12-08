@@ -9,5 +9,16 @@
     "name": "Leexi",
     "timeStamp": "2026-12-07T16:41:30Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.3.28",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.leexi.ai/desktop-releases/Leexi-Mac-0.3.28-Installer.dmg",
+    "expectedTeamID": "STC2S2H6T4",
+    "label": "leexi",
+    "name": "Leexi",
+    "timeStamp": "2026-12-08T12:40:53Z",
+    "type": "dmg"
   }
 ]
