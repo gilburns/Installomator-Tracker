@@ -145,6 +145,11 @@
       "lastSeen": "2026-12-08T06:28:53Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blackmagicdesktopvideo": {
+      "firstSeen": "2026-12-08T10:20:27Z",
+      "lastSeen": "2026-12-08T10:20:27Z",
+      "reason": "missing appNewVersion"
+    },
     "blackmagicvideohub": {
       "firstSeen": "2026-12-08T04:22:13Z",
       "lastSeen": "2026-12-08T06:29:04Z",
@@ -645,6 +650,11 @@
       "lastSeen": "2026-12-08T06:51:49Z",
       "reason": "label does not set appNewVersion"
     },
+    "nordvpn": {
+      "firstSeen": "2026-12-08T10:40:31Z",
+      "lastSeen": "2026-12-08T10:40:31Z",
+      "reason": "missing appNewVersion"
+    },
     "nweasecuretestingbrowser": {
       "firstSeen": "2026-11-26T22:38:16Z",
       "lastSeen": "2026-12-08T06:52:05Z",
@@ -1039,6 +1049,11 @@
       "firstSeen": "2026-11-26T22:48:42Z",
       "lastSeen": "2026-12-08T07:04:01Z",
       "reason": "label does not set appNewVersion"
+    },
+    "wechat": {
+      "firstSeen": "2026-12-08T10:51:55Z",
+      "lastSeen": "2026-12-08T10:51:55Z",
+      "reason": "missing appNewVersion and downloadURL"
     },
     "weprint": {
       "firstSeen": "2026-11-26T22:48:49Z",
