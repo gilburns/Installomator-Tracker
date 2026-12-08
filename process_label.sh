@@ -6,6 +6,9 @@ export LANG="en_US.UTF-8"
 # Installomator autoloads this zsh helper, and labels use it for OS version checks
 autoload -Uz is-at-least
 
+#Installomator uses the currentUser value in various labels
+currentUser=$(scutil <<< "show State:/Users/ConsoleUser" | awk '/Name :/ { print $3 }')
+
 ################################
 # FUNCTIONS FUNCTIONS FUNCTIONS
 ################################
@@ -240,6 +243,15 @@ labelFile=$(/bin/cat "${fullPathToLabel}")
 # Load all values in label into respective variables
 eval 'case "$label" in '"$labelFile"'; esac' >/dev/null 2>&1
 
+# Labels define appCustomVersion as a function rather than a variable. Record
+# the commands inside the function's braces, not what it would return on this
+# machine, so a client can run them later with `zsh -c`. Variables such as
+# ${name} are left unexpanded. Functions and parameters are separate
+# namespaces in zsh, so this doesn't clobber the function.
+if (( $+functions[appCustomVersion] )); then
+    appCustomVersion="$functions[appCustomVersion]"
+fi
+
 userAgent="Mozilla/5.0 (Macintosh; Intel Mac OS X 10_15_7) AppleWebKit/605.1.15 (KHTML, like Gecko) Version/26.0 Safari/605.1.15"
 
 # Try to resolve the final URL. Labels using downloadURLFromGit already have a
@@ -270,28 +282,61 @@ fi
 blockingProcessesSerialized="${(j:
 :)blockingProcesses}"
 
+# CLIArguments is an array too, and Installomator passes each element as its
+# own argument ("${CLIArguments[@]}"), so keep the boundaries the same way. A
+# label that sets it as a plain string becomes a one-element array, matching
+# how Installomator would pass it.
+CLIArgumentsSerialized="${(j:
+:)CLIArguments}"
+
 # Build the JSON output with jq instead of osascript/JXA so this also runs
 # on a GitHub Actions macOS runner without relying on JXA quirks.
 json_output=$(/usr/bin/jq -n \
+    --arg appCustomVersion "$appCustomVersion" \
     --arg appName "$appName" \
     --arg appNewVersion "$appNewVersion" \
+    --arg archiveName "$archiveName" \
     --arg blockingProcessesSerialized "$blockingProcessesSerialized" \
+    --arg CLIInstaller "$CLIInstaller" \
+    --arg CLIArgumentsSerialized "$CLIArgumentsSerialized" \
+    --arg curlOptions "$curlOptions" \
     --arg downloadURL "$downloadURL" \
     --arg expectedTeamID "$expectedTeamID" \
+    --arg installerTool "$installerTool" \
     --arg label "$label" \
     --arg name "$name" \
+    --arg packageID "$packageID" \
+    --arg pkgName "$pkgName" \
+    --arg targetDir "$targetDir" \
     --arg timeStamp "$timeStamp" \
     --arg type "$type" \
+    --arg updateTool "$updateTool" \
+    --arg updateToolArguments "$updateToolArguments" \
+    --arg updateToolRunAsCurrentUser "$updateToolRunAsCurrentUser" \
+    --arg versionKey "$versionKey" \
     '{
+        appCustomVersion: $appCustomVersion,
         appName: $appName,
         appNewVersion: $appNewVersion,
+        archiveName: $archiveName,
         blockingProcesses: ($blockingProcessesSerialized | split("\n") | map(select(length > 0))),
+        CLIInstaller: $CLIInstaller,
+        CLIArguments: ($CLIArgumentsSerialized | split("\n") | map(select(length > 0))),
+        curlOptions: $curlOptions,
         downloadURL: $downloadURL,
         expectedTeamID: $expectedTeamID,
+        installerTool: $installerTool,
         label: $label,
         name: $name,
+        packageID: $packageID,
+        pkgName: $pkgName,
+        targetDir: $targetDir,
         timeStamp: $timeStamp,
-        type: $type
+        type: $type,
+        updateTool: $updateTool,
+        updateToolArguments: $updateToolArguments,
+        updateToolRunAsCurrentUser: $updateToolRunAsCurrentUser,
+        versionKey: $versionKey
     }')
 
 if [[ -z "$json_output" ]]; then
