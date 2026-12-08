@@ -207,5 +207,16 @@
     "name": "Thunderbird",
     "timeStamp": "2026-11-24T15:41:55Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "153.9.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://download-installer.cdn.mozilla.net/pub/thunderbird/releases/153.9.0esr/mac/en-US/Thunderbird%20153.9.0esr.dmg",
+    "expectedTeamID": "43AQ936H96",
+    "label": "thunderbirdesr",
+    "name": "Thunderbird",
+    "timeStamp": "2026-12-08T19:47:58Z",
+    "type": "dmg"
   }
 ]

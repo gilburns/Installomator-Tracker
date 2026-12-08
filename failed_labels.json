@@ -415,6 +415,11 @@
       "lastSeen": "2026-12-08T16:34:29Z",
       "reason": "missing appNewVersion"
     },
+    "huddly": {
+      "firstSeen": "2026-12-08T19:32:03Z",
+      "lastSeen": "2026-12-08T19:32:03Z",
+      "reason": "missing appNewVersion"
+    },
     "i1Profiler": {
       "firstSeen": "2026-11-26T22:31:23Z",
       "lastSeen": "2026-12-08T16:34:40Z",
@@ -599,6 +604,11 @@
       "firstSeen": "2026-11-26T22:37:04Z",
       "lastSeen": "2026-12-08T16:40:57Z",
       "reason": "label does not set appNewVersion"
+    },
+    "mkuser": {
+      "firstSeen": "2026-12-08T19:38:27Z",
+      "lastSeen": "2026-12-08T19:38:27Z",
+      "reason": "missing appNewVersion"
     },
     "mmhmm": {
       "firstSeen": "2026-11-26T22:37:11Z",

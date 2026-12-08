@@ -97,5 +97,16 @@
     "name": "Alfred",
     "timeStamp": "2026-12-03T13:24:28Z",
     "type": "dmg"
+  },
+  {
+    "appName": "Alfred 6.app",
+    "appNewVersion": "6.0.6",
+    "blockingProcesses": [],
+    "downloadURL": "https://cachefly.alfredapp.com/Alfred_6.0.6_3247.dmg",
+    "expectedTeamID": "XZZXE9SED4",
+    "label": "alfred",
+    "name": "Alfred",
+    "timeStamp": "2026-12-08T19:15:48Z",
+    "type": "dmg"
   }
 ]
