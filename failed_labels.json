@@ -145,6 +145,11 @@
       "lastSeen": "2026-12-08T01:20:56Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blackmagicvideohub": {
+      "firstSeen": "2026-12-08T04:22:13Z",
+      "lastSeen": "2026-12-08T04:22:13Z",
+      "reason": "missing appNewVersion"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2026-12-08T01:21:19Z",
@@ -449,6 +454,21 @@
       "firstSeen": "2026-11-26T22:32:40Z",
       "lastSeen": "2026-12-08T01:36:18Z",
       "reason": "label does not set appNewVersion"
+    },
+    "jetbrainsrubymine": {
+      "firstSeen": "2026-12-08T04:40:47Z",
+      "lastSeen": "2026-12-08T04:40:47Z",
+      "reason": "missing appNewVersion"
+    },
+    "jetbrainstoolbox": {
+      "firstSeen": "2026-12-08T04:41:07Z",
+      "lastSeen": "2026-12-08T04:41:07Z",
+      "reason": "missing appNewVersion"
+    },
+    "jetbrainswebstorm": {
+      "firstSeen": "2026-12-08T04:41:30Z",
+      "lastSeen": "2026-12-08T04:41:30Z",
+      "reason": "missing appNewVersion"
     },
     "jumpcloudpasswordmanager": {
       "firstSeen": "2026-11-26T22:33:17Z",
