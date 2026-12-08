@@ -50,5 +50,18 @@
     "name": "Elgato Stream Deck",
     "timeStamp": "2026-11-03T10:25:04Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "8.0.0",
+    "blockingProcesses": [
+      "Stream Deck"
+    ],
+    "downloadURL": "https://edge.elgato.com/egc/macos/sd/Stream_Deck_8.0.0.24582.pkg",
+    "expectedTeamID": "Y93VXCB8Q5",
+    "label": "elgatostreamdeck",
+    "name": "Elgato Stream Deck",
+    "timeStamp": "2026-12-08T11:32:44Z",
+    "type": "pkg"
   }
 ]
