@@ -1,0 +1,39 @@
+{
+  "label": "garminaviationdatabasemanager",
+  "labelFile": "fragments/labels/garminaviationdatabasemanager.sh",
+  "pullRequests": [
+    {
+      "number": 3728,
+      "title": "fix(lable): garminaviationdatabasemanager",
+      "url": "https://github.com/Installomator/Installomator/pull/3728",
+      "author": {
+        "login": "Nilon123456789",
+        "url": "https://github.com/Nilon123456789"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-08T20:53:21Z",
+      "updatedAt": "2026-12-08T20:54:49Z",
+      "baseBranch": "main",
+      "headBranch": "fix/garminaviationdatabasemanager",
+      "headRepository": "Nilon123456789/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "2471e6057eff69970b237259f9650bf800b8f0fc",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 6,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "garminaviationdatabasemanager"
+      ]
+    }
+  ]
+}
