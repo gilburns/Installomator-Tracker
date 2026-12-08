@@ -160,6 +160,11 @@
       "lastSeen": "2026-12-08T11:22:50Z",
       "reason": "missing appNewVersion"
     },
+    "capcut": {
+      "firstSeen": "2026-12-08T14:21:42Z",
+      "lastSeen": "2026-12-08T14:21:42Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "cardpresso": {
       "firstSeen": "2026-11-26T22:19:53Z",
       "lastSeen": "2026-12-08T11:25:21Z",
@@ -464,6 +469,11 @@
       "firstSeen": "2026-11-26T22:33:58Z",
       "lastSeen": "2026-12-08T11:40:11Z",
       "reason": "label does not set appNewVersion"
+    },
+    "latexit": {
+      "firstSeen": "2026-12-08T14:38:09Z",
+      "lastSeen": "2026-12-08T14:38:09Z",
+      "reason": "missing appNewVersion and downloadURL"
     },
     "libreofficelanguagepackintl": {
       "firstSeen": "2026-11-26T22:34:54Z",
@@ -958,6 +968,11 @@
     "torbrowser": {
       "firstSeen": "2026-11-26T22:46:18Z",
       "lastSeen": "2026-12-08T11:53:37Z",
+      "reason": "missing appNewVersion"
+    },
+    "touchdesigner": {
+      "firstSeen": "2026-12-08T14:52:05Z",
+      "lastSeen": "2026-12-08T14:52:05Z",
       "reason": "missing appNewVersion"
     },
     "trapcode": {

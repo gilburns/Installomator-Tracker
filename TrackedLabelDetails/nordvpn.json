@@ -63,11 +63,21 @@
     "appName": "",
     "appNewVersion": "10.17.0",
     "blockingProcesses": [],
-    "downloadURL": "https://downloads.nordcdn.com/apps/macos/generic/NordVPN-OpenVPN/latest/NordVPN.pkg",
     "expectedTeamID": "W5W395V82Y",
     "label": "nordvpn",
     "name": "NordVPN",
     "timeStamp": "2026-12-03T18:46:33Z",
+    "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "10.17.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.nordcdn.com/apps/macos/generic/NordVPN-OpenVPN/latest/NordVPN.pkg",
+    "expectedTeamID": "W5W395V82Y",
+    "label": "nordvpn",
+    "name": "NordVPN",
+    "timeStamp": "2026-12-08T14:42:21Z",
     "type": "pkg"
   }
 ]

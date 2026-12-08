@@ -12,5 +12,19 @@
     "name": "OffShoot",
     "timeStamp": "2026-11-26T01:36:21Z",
     "type": "pkgInDmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "26.4",
+    "blockingProcesses": [
+      "OffShoot",
+      "Hedge"
+    ],
+    "downloadURL": "https://updates.hedge.video/hedge/macos/updates/production/OffShoot_20261208114317_v26.4b2117/OffShoot_20261208114317_v26.4b2117.dmg",
+    "expectedTeamID": "A43D9X8EYU",
+    "label": "offshoot",
+    "name": "OffShoot",
+    "timeStamp": "2026-12-08T14:42:41Z",
+    "type": "pkgInDmg"
   }
 ]
