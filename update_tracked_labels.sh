@@ -37,6 +37,11 @@ STATUS_JSON_FILE="$SCRIPT_DIR/label_status.json"
 TIMEOUT_SECS=60
 FORCE_RETRY_INTERVAL_SECS=$((1 * 4 * 60 * 60))
 
+# The fields kept in each TrackedLabelDetails/<label>.json entry. Everything
+# else process_label.sh outputs (appCustomVersion, CLIArguments, ...) only
+# goes into label_status.json.
+TRACKED_KEYS='["appName", "appNewVersion", "blockingProcesses", "downloadURL", "downloadURLi386", "expectedTeamID", "label", "name", "timeStamp", "type"]'
+
 verbose=0
 dry_run=0
 only_label=""
@@ -70,6 +75,11 @@ if [[ ! -d "$LABELS_DIR" ]]; then
 fi
 
 mkdir -p "$TRACKED_DIR"
+
+# Full process_label.sh output for every label resolved this run, one JSON
+# object per line, for generateStatusFiles.
+RUN_DETAILS_FILE=$(mktemp)
+trap 'rm -f "$RUN_DETAILS_FILE"' EXIT
 
 typeset -a labelFiles
 if [[ -n "$only_label" ]]; then
@@ -191,7 +201,12 @@ computeLabelsHash() {
 # Labels/ with its most recent tracked name/appName/appNewVersion/timeStamp,
 # and a status holding either "success" or the failed_labels.json reason.
 # The JSON additionally carries the latest entry's downloadURL,
-# downloadURLi386 (only when the label sets one), expectedTeamID and type.
+# downloadURLi386 (only when the label sets one), expectedTeamID and type,
+# followed by the label's other settings (appCustomVersion, CLIArguments,
+# blockingProcesses, ...). Those aren't kept in TrackedLabelDetails, so they
+# come from this run's output when the label resolved, otherwise from the
+# previous label_status.json, so skipped or failing labels keep their last
+# known values.
 # Built from what's on disk rather than from this run's loop, since skipped
 # (known-broken) labels are never resolved in a run but still belong in the
 # snapshot - and so a --label run leaves it consistent with
@@ -227,8 +242,15 @@ generateStatusFiles() {
     [[ -f "$FAILED_LABELS_FILE" ]] && failedJSON=$(jq -c '.failed // {}' "$FAILED_LABELS_FILE")
 
     local jqStatus=0
-    jq -n --rawfile meta "$metaFile" --argjson failed "$failedJSON" '
+    local prevStatusFile=/dev/null
+    [[ -f "$STATUS_JSON_FILE" ]] && prevStatusFile="$STATUS_JSON_FILE"
+
+    jq -n --rawfile meta "$metaFile" --argjson failed "$failedJSON" \
+        --slurpfile run "$RUN_DETAILS_FILE" --slurpfile prev "$prevStatusFile" '
         def pick($tv; $fallback): if ($tv // "") != "" then $tv else $fallback end;
+        ($run | map({(.label): .}) | add // {}) as $runDetails
+        | (($prev[0] // []) | map({(.label): .}) | add // {}) as $prevDetails
+        |
         (reduce inputs as $t ({};
             . + {(input_filename | sub(".*/"; "") | sub("\\.json$"; "")): ($t | sort_by(.timeStamp) | last)}
         )) as $tracked
@@ -250,6 +272,11 @@ generateStatusFiles() {
                 expectedTeamID: pick($t.expectedTeamID; $teamID),
                 type: pick($t.type; $type)
               }
+            # The other label settings, after the fields above so their
+            # order stays the same.
+            + (($runDetails[$label] // $prevDetails[$label] // $t)
+               | del(.label, .name, .appName, .appNewVersion, .timeStamp, .status,
+                     .downloadURL, .downloadURLi386, .expectedTeamID, .type))
           ]
     ' "$TRACKED_DIR"/*.json(N) > "$tmpJSON" || jqStatus=$?
     rm -f "$metaFile"
@@ -296,8 +323,8 @@ else
 fi
 
 currentLabelsHash=$(computeLabelsHash)
-storedHash=$(echo "$failedState" | jq -r '.labelsHash // ""')
-lastFullRetry=$(echo "$failedState" | jq -r '.lastFullRetry // "1970-01-01T00:00:00Z"')
+storedHash=$(printf '%s\n' "$failedState" | jq -r '.labelsHash // ""')
+lastFullRetry=$(printf '%s\n' "$failedState" | jq -r '.lastFullRetry // "1970-01-01T00:00:00Z"')
 
 forceFullRetry=0
 if [[ $isFullRun -eq 1 ]]; then
@@ -317,7 +344,7 @@ fi
 # A full retry starts the failed map over, so labels that now resolve (or
 # were removed from Labels/) drop out of it. previousFailed keeps the old
 # entries so a label that's still failing keeps its original firstSeen.
-previousFailed=$(echo "$failedState" | jq -c '.failed // {}')
+previousFailed=$(printf '%s\n' "$failedState" | jq -c '.failed // {}')
 if [[ $forceFullRetry -eq 1 ]]; then
     skipSet='{}'
     newFailedMap='{}'
@@ -329,7 +356,7 @@ fi
 # Records $1 as failed with reason $2, keeping firstSeen from this run's map
 # or, after a full-retry reset, from the map as it was before this run.
 recordFailure() { # $1 label, $2 reason
-    newFailedMap=$(echo "$newFailedMap" | jq -c --argjson prev "$previousFailed" --arg l "$1" --arg reason "$2" --arg now "$(/bin/date -u +"%Y-%m-%dT%H:%M:%SZ")" '
+    newFailedMap=$(printf '%s\n' "$newFailedMap" | jq -c --argjson prev "$previousFailed" --arg l "$1" --arg reason "$2" --arg now "$(/bin/date -u +"%Y-%m-%dT%H:%M:%SZ")" '
         .[$l] = {reason: $reason, firstSeen: (.[$l].firstSeen // $prev[$l].firstSeen // $now), lastSeen: $now}
     ')
 }
@@ -344,12 +371,12 @@ totalCount=${#labelFiles[@]}
 for labelFile in "${labelFiles[@]}"; do
     label="${labelFile:t:r}"
 
-    if [[ $bypassBlacklist -eq 0 ]] && echo "$skipSet" | jq -e --arg l "$label" 'has($l)' >/dev/null 2>&1; then
+    if [[ $bypassBlacklist -eq 0 ]] && printf '%s\n' "$skipSet" | jq -e --arg l "$label" 'has($l)' >/dev/null 2>&1; then
         log "[$label] skipping (previously failed, no upstream changes)"
         # Entries recorded before the appNewVersion pre-check existed carry a
         # generic "missing appNewVersion" reason - correct it while skipping.
         if ! labelSetsAppNewVersion "$labelFile"; then
-            newFailedMap=$(echo "$newFailedMap" | jq --arg l "$label" --arg reason "label does not set appNewVersion" --arg now "$(/bin/date -u +"%Y-%m-%dT%H:%M:%SZ")" '
+            newFailedMap=$(printf '%s\n' "$newFailedMap" | jq --arg l "$label" --arg reason "label does not set appNewVersion" --arg now "$(/bin/date -u +"%Y-%m-%dT%H:%M:%SZ")" '
                 if .[$l].reason == $reason then . else .[$l] = {reason: $reason, firstSeen: (.[$l].firstSeen // $now), lastSeen: $now} end
             ')
         fi
@@ -388,15 +415,15 @@ for labelFile in "${labelFiles[@]}"; do
         continue
     fi
 
-    if ! echo "$jsonOutput" | jq empty >/dev/null 2>&1; then
+    if ! printf '%s\n' "$jsonOutput" | jq empty >/dev/null 2>&1; then
         echo "[$label] FAILED: invalid JSON output" >&2
         recordFailure "$label" "invalid JSON output"
         failCount=$((failCount + 1))
         continue
     fi
 
-    appNewVersion=$(echo "$jsonOutput" | jq -r '.appNewVersion // empty')
-    downloadURL=$(echo "$jsonOutput" | jq -r '.downloadURL // empty')
+    appNewVersion=$(printf '%s\n' "$jsonOutput" | jq -r '.appNewVersion // empty')
+    downloadURL=$(printf '%s\n' "$jsonOutput" | jq -r '.downloadURL // empty')
 
     if [[ -z "$appNewVersion" || -z "$downloadURL" ]]; then
         if [[ -z "$appNewVersion" && -z "$downloadURL" ]]; then
@@ -432,7 +459,7 @@ for labelFile in "${labelFiles[@]}"; do
 
     # Resolved successfully - make sure it's not lingering in the failed map
     # (e.g. a --label run retrying something the bulk run had blacklisted).
-    newFailedMap=$(echo "$newFailedMap" | jq --arg l "$label" 'del(.[$l])')
+    newFailedMap=$(printf '%s\n' "$newFailedMap" | jq --arg l "$label" 'del(.[$l])')
 
     # This run resolved the label natively (arm64 on the Apple Silicon hosts
     # this is expected to run on). If the label also branches on arch, do a
@@ -445,8 +472,8 @@ for labelFile in "${labelFiles[@]}"; do
         i386JsonOutput=$(<"$i386OutFile")
         rm -f "$i386OutFile"
 
-        if [[ $i386ExitStatus -eq 0 && -n "$i386JsonOutput" ]] && echo "$i386JsonOutput" | jq empty >/dev/null 2>&1; then
-            downloadURLi386=$(echo "$i386JsonOutput" | jq -r '.downloadURL // empty')
+        if [[ $i386ExitStatus -eq 0 && -n "$i386JsonOutput" ]] && printf '%s\n' "$i386JsonOutput" | jq empty >/dev/null 2>&1; then
+            downloadURLi386=$(printf '%s\n' "$i386JsonOutput" | jq -r '.downloadURL // empty')
             i386Status=""
             if [[ -n "$downloadURLi386" && "$downloadURLi386" != "$downloadURL" ]] && isValidDownloadURL "$downloadURLi386"; then
                 i386Status=$(downloadURLStatus "$downloadURLi386")
@@ -458,7 +485,7 @@ for labelFile in "${labelFiles[@]}"; do
                 # without recording a dead Intel link.
                 echo "[$label] WARN: ignoring downloadURLi386, not found (HTTP $i386Status) '$downloadURLi386'" >&2
             elif [[ -n "$downloadURLi386" && "$downloadURLi386" != "$downloadURL" ]]; then
-                jsonOutput=$(echo "$jsonOutput" | jq --arg u "$downloadURLi386" '. + {downloadURLi386: $u}')
+                jsonOutput=$(printf '%s\n' "$jsonOutput" | jq --arg u "$downloadURLi386" '. + {downloadURLi386: $u}')
                 log "[$label] captured downloadURLi386: $downloadURLi386"
             else
                 log "[$label] x86_64 pass produced no distinct downloadURL, skipping downloadURLi386"
@@ -467,6 +494,11 @@ for labelFile in "${labelFiles[@]}"; do
             echo "[$label] WARN: failed to resolve x86_64/i386 variant (exit $i386ExitStatus)" >&2
         fi
     fi
+
+    # Keep the full output for label_status.json, and only the tracked
+    # fields for TrackedLabelDetails.
+    printf '%s\n' "$jsonOutput" | jq -c . >> "$RUN_DETAILS_FILE"
+    jsonOutput=$(printf '%s\n' "$jsonOutput" | jq --argjson keys "$TRACKED_KEYS" 'with_entries(select(.key as $k | $keys | index($k)))')
 
     # Read current tracked content without touching disk, so --dry-run never
     # creates a file (not even an empty [] placeholder) for a label that
@@ -485,14 +517,14 @@ for labelFile in "${labelFiles[@]}"; do
     # whose versions really are whole numbers are unaffected. The signature
     # changes from request to request, so just skip this run rather than
     # adding the label to failed_labels.json.
-    lastVersion=$(echo "$currentTracked" | jq -r 'if length > 0 then (sort_by(.timeStamp) | last | .appNewVersion // empty) else empty end')
+    lastVersion=$(printf '%s\n' "$currentTracked" | jq -r 'if length > 0 then (sort_by(.timeStamp) | last | .appNewVersion // empty) else empty end')
     if [[ "$appNewVersion" != *.* && "$lastVersion" == *.* ]]; then
         echo "[$label] WARN: ignoring appNewVersion '$appNewVersion' (no dot, previous was '$lastVersion'), likely mis-parsed" >&2
         failCount=$((failCount + 1))
         continue
     fi
 
-    alreadyTracked=$(echo "$currentTracked" | jq --arg v "$appNewVersion" 'any(.[]; .appNewVersion == $v)')
+    alreadyTracked=$(printf '%s\n' "$currentTracked" | jq --arg v "$appNewVersion" 'any(.[]; .appNewVersion == $v)')
 
     tmpFile=$(mktemp)
     if [[ "$alreadyTracked" == "true" ]]; then
@@ -506,7 +538,7 @@ for labelFile in "${labelFiles[@]}"; do
         # only ever discoverable while that version is still current, so
         # this is the one field worth patching onto an existing record.
         jqStatus=0
-        echo "$currentTracked" | jq -S --argjson entry "$jsonOutput" --arg v "$appNewVersion" '
+        printf '%s\n' "$currentTracked" | jq -S --argjson entry "$jsonOutput" --arg v "$appNewVersion" '
             map(
                 if .appNewVersion == $v
                     and ($entry | has("downloadURLi386"))
@@ -528,13 +560,13 @@ for labelFile in "${labelFiles[@]}"; do
         # from the previous entry, so only the newest entry ever carries a
         # download link. A label that does produce version-pinned URLs will
         # never match here, so this only ever affects the static-URL pattern.
-        lastDownloadURL=$(echo "$currentTracked" | jq -r 'if length > 0 then (sort_by(.timeStamp) | last | .downloadURL // empty) else empty end')
+        lastDownloadURL=$(printf '%s\n' "$currentTracked" | jq -r 'if length > 0 then (sort_by(.timeStamp) | last | .downloadURL // empty) else empty end')
 
         if [[ -n "$lastDownloadURL" && "$lastDownloadURL" == "$downloadURL" ]]; then
             echo "[$label] new version: $appNewVersion (static downloadURL unchanged, stripping URLs from previous entry)"
             staticCount=$((staticCount + 1))
             jqStatus=0
-            echo "$currentTracked" | jq -S --argjson entry "$jsonOutput" '
+            printf '%s\n' "$currentTracked" | jq -S --argjson entry "$jsonOutput" '
                 (sort_by(.timeStamp)) as $sorted
                 | ($sorted[:-1] + [$sorted[-1] | del(.downloadURL, .downloadURLi386)] + [$entry])
                 | sort_by(.timeStamp)
@@ -543,7 +575,7 @@ for labelFile in "${labelFiles[@]}"; do
             echo "[$label] new version: $appNewVersion"
             newCount=$((newCount + 1))
             jqStatus=0
-            echo "$currentTracked" | jq -S --argjson entry "$jsonOutput" '. + [$entry] | sort_by(.timeStamp)' > "$tmpFile" || jqStatus=$?
+            printf '%s\n' "$currentTracked" | jq -S --argjson entry "$jsonOutput" '. + [$entry] | sort_by(.timeStamp)' > "$tmpFile" || jqStatus=$?
         fi
     fi
 
@@ -581,7 +613,7 @@ if [[ $dry_run -eq 0 ]]; then
         '{labelsHash: $hash, lastFullRetry: $lastFullRetry, failed: $failed}')
 
     tmpStateFile=$(mktemp)
-    echo "$newState" > "$tmpStateFile"
+    printf '%s\n' "$newState" > "$tmpStateFile"
     if [[ -f "$FAILED_LABELS_FILE" ]] && cmp -s "$tmpStateFile" "$FAILED_LABELS_FILE"; then
         rm -f "$tmpStateFile"
     else
