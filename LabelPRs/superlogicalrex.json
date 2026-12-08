@@ -4,7 +4,7 @@
   "pullRequests": [
     {
       "number": 3723,
-      "title": "New label: superlogicalrex",
+      "title": "New label: Rex by Superlogical",
       "url": "https://github.com/Installomator/Installomator/pull/3723",
       "author": {
         "login": "0xroko",
@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-08T10:31:37Z",
-      "updatedAt": "2026-12-08T10:32:57Z",
+      "updatedAt": "2026-12-08T11:10:02Z",
       "baseBranch": "main",
       "headBranch": "superlogicalrex-label",
       "headRepository": "0xroko/Installomator",
