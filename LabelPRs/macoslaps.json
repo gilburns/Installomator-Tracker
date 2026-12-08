@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-08T02:09:32Z",
-      "updatedAt": "2026-12-08T02:09:42Z",
+      "updatedAt": "2026-12-08T13:10:57Z",
       "baseBranch": "main",
       "headBranch": "FixMacOSLAPSVersionDetection",
       "headRepository": "gilburns/Installomator",
@@ -20,7 +20,13 @@
         "application"
       ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "acodega",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-08T13:10:57Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",

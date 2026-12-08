@@ -1,0 +1,39 @@
+{
+  "label": "teamviewerqs",
+  "labelFile": "fragments/labels/teamviewerqs.sh",
+  "pullRequests": [
+    {
+      "number": 3725,
+      "title": "Fix teamviewerqs appNewVersion",
+      "url": "https://github.com/Installomator/Installomator/pull/3725",
+      "author": {
+        "login": "pmex",
+        "url": "https://github.com/pmex"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-08T13:52:43Z",
+      "updatedAt": "2026-12-08T13:52:43Z",
+      "baseBranch": "main",
+      "headBranch": "fix_teamviewerqs_appNewVersion",
+      "headRepository": "BonnierNews/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "a5e8935049429abef4cf0be1dfd57aa9238dfb53",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 1,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "teamviewerqs"
+      ]
+    }
+  ]
+}
