@@ -53,5 +53,16 @@
     "name": "UA Connect",
     "timeStamp": "2026-11-05T23:39:49Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.11.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://builds.uaudio.com/apps/UA_Connect/UA_Connect_1_11_2_3961_Mac.dmg",
+    "expectedTeamID": "4KAC9AX6CG",
+    "label": "uaconnect",
+    "name": "UA Connect",
+    "timeStamp": "2026-12-08T01:09:13Z",
+    "type": "dmg"
   }
 ]

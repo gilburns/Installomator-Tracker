@@ -670,6 +670,11 @@
       "lastSeen": "2026-12-07T20:41:53Z",
       "reason": "label does not set appNewVersion"
     },
+    "omnigent": {
+      "firstSeen": "2026-12-08T00:59:55Z",
+      "lastSeen": "2026-12-08T00:59:55Z",
+      "reason": "missing appNewVersion"
+    },
     "onionshare": {
       "firstSeen": "2026-11-26T22:38:36Z",
       "lastSeen": "2026-12-07T20:42:07Z",
