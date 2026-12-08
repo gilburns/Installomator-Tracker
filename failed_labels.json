@@ -1099,6 +1099,11 @@
       "firstSeen": "2026-11-26T22:50:06Z",
       "lastSeen": "2026-12-08T21:58:35Z",
       "reason": "label does not set appNewVersion"
+    },
+    "zulip": {
+      "firstSeen": "2026-12-08T22:54:45Z",
+      "lastSeen": "2026-12-08T22:54:45Z",
+      "reason": "missing appNewVersion"
     }
   },
   "labelsHash": "649345d07193195b0e2a6348c226efceb40a8ec2e515119b48ca18ca3d1dc182",
