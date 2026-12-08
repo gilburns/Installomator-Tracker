@@ -730,6 +730,11 @@
       "lastSeen": "2026-12-08T11:47:09Z",
       "reason": "label does not set appNewVersion"
     },
+    "python": {
+      "firstSeen": "2026-12-08T15:42:00Z",
+      "lastSeen": "2026-12-08T15:42:00Z",
+      "reason": "downloadURL not found (HTTP 404)"
+    },
     "quickbooksonline": {
       "firstSeen": "2026-11-26T22:40:39Z",
       "lastSeen": "2026-12-08T11:47:35Z",
