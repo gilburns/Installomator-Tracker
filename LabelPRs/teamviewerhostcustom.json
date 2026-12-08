@@ -1,0 +1,39 @@
+{
+  "label": "teamviewerhostcustom",
+  "labelFile": "fragments/labels/teamviewerhostcustom.sh",
+  "pullRequests": [
+    {
+      "number": 3727,
+      "title": "fix(label): teamviewerhostcustom downloadURL",
+      "url": "https://github.com/Installomator/Installomator/pull/3727",
+      "author": {
+        "login": "Nilon123456789",
+        "url": "https://github.com/Nilon123456789"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-08T20:26:31Z",
+      "updatedAt": "2026-12-08T20:26:39Z",
+      "baseBranch": "main",
+      "headBranch": "fix/teamviwerhostcustom",
+      "headRepository": "Nilon123456789/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "bbba7621aa2d0a571fd0468a7ad4715d92e5a609",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 5,
+        "deletions": 5
+      },
+      "labelsInPR": [
+        "teamviewerhostcustom"
+      ]
+    }
+  ]
+}
