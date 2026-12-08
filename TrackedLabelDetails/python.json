@@ -82,5 +82,19 @@
     "name": "Python",
     "timeStamp": "2026-10-26T06:36:52Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.15.3",
+    "blockingProcesses": [
+      "IDLE",
+      "Python Launcher"
+    ],
+    "downloadURL": "https://www.python.org/ftp/python/3.15.3/python-3.15.3-macos11.pkg",
+    "expectedTeamID": "BMM5U3QVKW",
+    "label": "python",
+    "name": "Python",
+    "timeStamp": "2026-12-08T16:45:00Z",
+    "type": "pkg"
   }
 ]
