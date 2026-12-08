@@ -768,5 +768,16 @@
     "name": "Grok Build",
     "timeStamp": "2026-12-04T15:24:11Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.33.34",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.cursor.com/production/da7d658efea8dca5259143d66fbb2bbf4d289fc2/darwin/universal/GrokBuild-darwin-universal.dmg",
+    "expectedTeamID": "VDXQ22DGB9",
+    "label": "cursorai",
+    "name": "Grok Build",
+    "timeStamp": "2026-12-08T01:26:19Z",
+    "type": "dmg"
   }
 ]
