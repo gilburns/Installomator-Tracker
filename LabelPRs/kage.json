@@ -1,0 +1,39 @@
+{
+  "label": "kage",
+  "labelFile": "fragments/labels/kage.sh",
+  "pullRequests": [
+    {
+      "number": 3726,
+      "title": "Add kage label",
+      "url": "https://github.com/Installomator/Installomator/pull/3726",
+      "author": {
+        "login": "YaroslavKupriyanov",
+        "url": "https://github.com/YaroslavKupriyanov"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-08T14:02:18Z",
+      "updatedAt": "2026-12-08T14:02:18Z",
+      "baseBranch": "main",
+      "headBranch": "add-kage",
+      "headRepository": "YaroslavKupriyanov/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "283cd2ada79b89b96192524e50af09e53ebd4e17",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 7,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "kage"
+      ]
+    }
+  ]
+}
