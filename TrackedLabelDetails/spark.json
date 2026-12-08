@@ -394,5 +394,16 @@
     "name": "Spark",
     "timeStamp": "2026-12-03T21:45:18Z",
     "type": "dmg"
+  },
+  {
+    "appName": "Spark Desktop.app",
+    "appNewVersion": "3.33.3.141967",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.sparkmailapp.com/s/Spark3/mac/dist/3.33.3.141967/Spark.dmg",
+    "expectedTeamID": "3L68KQB4HG",
+    "label": "spark",
+    "name": "Spark",
+    "timeStamp": "2026-12-08T17:42:34Z",
+    "type": "dmg"
   }
 ]

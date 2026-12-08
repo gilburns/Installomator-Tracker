@@ -175,6 +175,11 @@
       "lastSeen": "2026-12-08T16:23:59Z",
       "reason": "missing appNewVersion"
     },
+    "cinema4d": {
+      "firstSeen": "2026-12-08T17:20:56Z",
+      "lastSeen": "2026-12-08T17:20:56Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "cinema4d2023": {
       "firstSeen": "2026-11-26T22:21:08Z",
       "lastSeen": "2026-12-08T16:24:03Z",
@@ -508,6 +513,11 @@
     "meistertask": {
       "firstSeen": "2026-11-26T22:36:21Z",
       "lastSeen": "2026-12-08T16:40:11Z",
+      "reason": "missing appNewVersion"
+    },
+    "merlinproject": {
+      "firstSeen": "2026-12-08T17:35:43Z",
+      "lastSeen": "2026-12-08T17:35:43Z",
       "reason": "missing appNewVersion"
     },
     "microsoftexcelreset": {

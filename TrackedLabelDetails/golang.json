@@ -110,5 +110,19 @@
     "name": "GoLang",
     "timeStamp": "2026-11-10T17:27:26Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.27.5",
+    "blockingProcesses": [
+      "NONE"
+    ],
+    "downloadURL": "https://dl.google.com/go/go1.27.5.darwin-arm64.pkg",
+    "downloadURLi386": "https://dl.google.com/go/go1.27.5.darwin-amd64.pkg",
+    "expectedTeamID": "EQHXZ8M8AV",
+    "label": "golang",
+    "name": "GoLang",
+    "timeStamp": "2026-12-08T17:29:17Z",
+    "type": "pkg"
   }
 ]
