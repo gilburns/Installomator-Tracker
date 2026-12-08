@@ -113,11 +113,21 @@
     "appName": "",
     "appNewVersion": "158.0.8127.108",
     "blockingProcesses": [],
-    "downloadURL": "https://dl.google.com/dl/chrome/mac/universal/stable/gcem/GoogleChrome.pkg",
     "expectedTeamID": "EQHXZ8M8AV",
     "label": "googlechromeenterprise",
     "name": "Google Chrome",
     "timeStamp": "2026-12-01T20:35:50Z",
+    "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "159.0.8154.59",
+    "blockingProcesses": [],
+    "downloadURL": "https://dl.google.com/dl/chrome/mac/universal/stable/gcem/GoogleChrome.pkg",
+    "expectedTeamID": "EQHXZ8M8AV",
+    "label": "googlechromeenterprise",
+    "name": "Google Chrome",
+    "timeStamp": "2026-12-08T20:31:27Z",
     "type": "pkg"
   }
 ]
