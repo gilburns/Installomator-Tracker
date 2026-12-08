@@ -75,5 +75,16 @@
     "name": "Dockside",
     "timeStamp": "2026-12-07T02:31:19Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.9.44",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/PrajwalSD/Dockside/releases/download/v2.9.44/Dockside.dmg",
+    "expectedTeamID": "8T2DC9NRXS",
+    "label": "dockside",
+    "name": "Dockside",
+    "timeStamp": "2026-12-08T23:25:47Z",
+    "type": "dmg"
   }
 ]
