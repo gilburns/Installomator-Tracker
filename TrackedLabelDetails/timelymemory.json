@@ -20,5 +20,16 @@
     "name": "Memory",
     "timeStamp": "2026-10-19T18:40:08Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "26.12.196",
+    "blockingProcesses": [],
+    "downloadURL": "https://memory.timelyapp.com/download/mac/26.12.196",
+    "expectedTeamID": "NGR7G7F269",
+    "label": "timelymemory",
+    "name": "Memory",
+    "timeStamp": "2026-12-08T13:48:39Z",
+    "type": "zip"
   }
 ]
