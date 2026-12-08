@@ -1,0 +1,39 @@
+{
+  "label": "superlogicalrex",
+  "labelFile": "fragments/labels/superlogicalrex.sh",
+  "pullRequests": [
+    {
+      "number": 3723,
+      "title": "New label: superlogicalrex",
+      "url": "https://github.com/Installomator/Installomator/pull/3723",
+      "author": {
+        "login": "0xroko",
+        "url": "https://github.com/0xroko"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-08T10:31:37Z",
+      "updatedAt": "2026-12-08T10:32:57Z",
+      "baseBranch": "main",
+      "headBranch": "superlogicalrex-label",
+      "headRepository": "0xroko/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "b9c3130d9fb4174ad2cd6d00f8f58e81b152a5c1",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 12,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "superlogicalrex"
+      ]
+    }
+  ]
+}

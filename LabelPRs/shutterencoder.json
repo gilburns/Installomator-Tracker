@@ -1,0 +1,39 @@
+{
+  "label": "shutterencoder",
+  "labelFile": "fragments/labels/shutterencoder.sh",
+  "pullRequests": [
+    {
+      "number": 3724,
+      "title": "Add shutterencoder",
+      "url": "https://github.com/Installomator/Installomator/pull/3724",
+      "author": {
+        "login": "pmex",
+        "url": "https://github.com/pmex"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-08T10:49:27Z",
+      "updatedAt": "2026-12-08T10:49:27Z",
+      "baseBranch": "main",
+      "headBranch": "add_shutterencoder",
+      "headRepository": "BonnierNews/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "01ec514fe8c3b5e9af993abedea0e534b88487f0",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 15,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "shutterencoder"
+      ]
+    }
+  ]
+}
