@@ -286,5 +286,17 @@
     "name": "Antigravity",
     "timeStamp": "2026-12-04T01:01:11Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.39.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.39.0-6460267027103744/darwin-arm/Antigravity.dmg",
+    "downloadURLi386": "https://storage.googleapis.com/antigravity-public/antigravity-hub/2.39.0-6460267027103744/darwin-x64/Antigravity.dmg",
+    "expectedTeamID": "EQHXZ8M8AV",
+    "label": "antigravity",
+    "name": "Antigravity",
+    "timeStamp": "2026-12-08T03:20:43Z",
+    "type": "dmg"
   }
 ]

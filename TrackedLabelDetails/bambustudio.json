@@ -64,5 +64,16 @@
     "name": "BambuStudio",
     "timeStamp": "2026-12-07T12:25:32Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "02.09.02.65",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/bambulab/BambuStudio/releases/download/v02.09.02.65/Bambu_Studio_v02.09.02.65-20261207204539.dmg",
+    "expectedTeamID": "T3UBR9Y3B2",
+    "label": "bambustudio",
+    "name": "BambuStudio",
+    "timeStamp": "2026-12-08T03:21:38Z",
+    "type": "dmg"
   }
 ]
