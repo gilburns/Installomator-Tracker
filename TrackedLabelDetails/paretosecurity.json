@@ -218,5 +218,16 @@
     "name": "Pareto Security",
     "timeStamp": "2026-11-29T15:38:56Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.52.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/ParetoSecurity/pareto-mac/releases/download/1.52.0/ParetoSecurity.dmg",
+    "expectedTeamID": "PM784W7B8X",
+    "label": "paretosecurity",
+    "name": "Pareto Security",
+    "timeStamp": "2026-12-09T09:47:12Z",
+    "type": "dmg"
   }
 ]

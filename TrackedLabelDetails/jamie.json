@@ -31,5 +31,16 @@
     "name": "Jamie",
     "timeStamp": "2026-11-18T14:35:01Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "5.8.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/meetjamie/releases/releases/download/app-v5.8.2/Jamie.5.8.2.dmg",
+    "expectedTeamID": "88YHHX72GQ",
+    "label": "jamie",
+    "name": "Jamie",
+    "timeStamp": "2026-12-09T09:39:28Z",
+    "type": "dmg"
   }
 ]
