@@ -86,5 +86,16 @@
     "name": "Grammarly Desktop",
     "timeStamp": "2026-12-07T16:37:24Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.217.0.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://download-mac.grammarly.com/versions/1.217.0.0/Grammarly.dmg",
+    "expectedTeamID": "W8F64X92K3",
+    "label": "grammarly",
+    "name": "Grammarly Desktop",
+    "timeStamp": "2026-12-09T13:35:54Z",
+    "type": "dmg"
   }
 ]

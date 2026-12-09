@@ -372,5 +372,16 @@
     "name": "Vivaldi",
     "timeStamp": "2026-12-02T09:54:20Z",
     "type": "tbz"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "8.3.4191.55",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.vivaldi.com/stable-auto/Vivaldi.8.3.4191.55.universal.tar.xz",
+    "expectedTeamID": "4XF3XNRN6Y",
+    "label": "vivaldi",
+    "name": "Vivaldi",
+    "timeStamp": "2026-12-09T13:53:32Z",
+    "type": "tbz"
   }
 ]
