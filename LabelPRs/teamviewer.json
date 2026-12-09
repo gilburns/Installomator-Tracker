@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-07T23:02:45Z",
-      "updatedAt": "2026-12-09T05:11:36Z",
+      "updatedAt": "2026-12-09T08:51:43Z",
       "baseBranch": "main",
       "headBranch": "UpdateTeamViewer",
       "headRepository": "gilburns/Installomator",
@@ -28,7 +28,7 @@
       "checksState": "SUCCESS",
       "headCommit": "c818ae232078ff8b86367d89680985b2974aef4c",
       "commitCount": 2,
-      "commentCount": 4,
+      "commentCount": 5,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
