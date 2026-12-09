@@ -196,5 +196,16 @@
     "name": "Strongsync",
     "timeStamp": "2026-12-03T14:54:02Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2026.12.8",
+    "blockingProcesses": [],
+    "downloadURL": "https://s3.amazonaws.com/files-com-public-builds/builds/ExpanDrive/2026.12.08.931/mac/ExpanDrive_2026.12.08.zip?X-Amz-Algorithm=AWS4-HMAC-SHA256&amp;X-Amz-Credential=AKIAU5E2BGFBKFOVPYNZ%2F20261209%2Fus-east-1%2Fs3%2Faws4_request&amp;X-Amz-Date=20261209T214637Z&amp;X-Amz-Expires=604800&amp;X-Amz-SignedHeaders=host&amp;response-content-disposition=inline%3B%20filename%2A%3DUTF-8%27%27ExpanDrive%2520v2026.12.8.zip&amp;response-content-type=application%2Fzip&amp;X-Amz-Signature=1c76fb32f2847acc21e0763cc6a82887b2d3fdf5befe9a6ae958851c45cef216",
+    "expectedTeamID": "CH86M498V4",
+    "label": "strongsync",
+    "name": "Strongsync",
+    "timeStamp": "2026-12-09T21:46:37Z",
+    "type": "dmg"
   }
 ]
