@@ -140,6 +140,11 @@
       "lastSeen": "2026-12-09T12:30:14Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blackmagicatemswitchers": {
+      "firstSeen": "2026-12-09T16:24:38Z",
+      "lastSeen": "2026-12-09T16:24:38Z",
+      "reason": "missing appNewVersion"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2026-12-09T12:30:38Z",
@@ -679,6 +684,11 @@
       "firstSeen": "2026-12-08T00:59:55Z",
       "lastSeen": "2026-12-09T12:53:14Z",
       "reason": "missing appNewVersion"
+    },
+    "omnissahorizonclient": {
+      "firstSeen": "2026-12-09T16:46:42Z",
+      "lastSeen": "2026-12-09T16:46:42Z",
+      "reason": "missing appNewVersion and downloadURL"
     },
     "onionshare": {
       "firstSeen": "2026-11-26T22:38:36Z",

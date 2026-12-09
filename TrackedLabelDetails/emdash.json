@@ -250,5 +250,17 @@
     "name": "Emdash",
     "timeStamp": "2026-12-08T06:38:05Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.2.18",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/generalaction/emdash/releases/download/v1.2.18/emdash-arm64.dmg",
+    "downloadURLi386": "https://github.com/generalaction/emdash/releases/download/v1.2.18/emdash-x64.dmg",
+    "expectedTeamID": "2AZ6648627",
+    "label": "emdash",
+    "name": "Emdash",
+    "timeStamp": "2026-12-09T16:32:40Z",
+    "type": "dmg"
   }
 ]

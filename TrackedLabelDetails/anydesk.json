@@ -13,11 +13,21 @@
     "appName": "",
     "appNewVersion": "9.8.1",
     "blockingProcesses": [],
-    "downloadURL": "https://download.anydesk.com/anydesk.dmg",
     "expectedTeamID": "KHRWM533LU",
     "label": "anydesk",
     "name": "AnyDesk",
     "timeStamp": "2026-10-08T18:09:59Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "9.8.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.anydesk.com/anydesk.dmg",
+    "expectedTeamID": "KHRWM533LU",
+    "label": "anydesk",
+    "name": "AnyDesk",
+    "timeStamp": "2026-12-09T16:22:51Z",
     "type": "dmg"
   }
 ]
