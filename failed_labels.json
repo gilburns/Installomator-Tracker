@@ -265,6 +265,11 @@
       "lastSeen": "2026-12-09T02:34:04Z",
       "reason": "label does not set appNewVersion"
     },
+    "emacs": {
+      "firstSeen": "2026-12-09T04:34:23Z",
+      "lastSeen": "2026-12-09T04:34:23Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "enpass": {
       "firstSeen": "2026-11-26T22:26:51Z",
       "lastSeen": "2026-12-09T02:34:24Z",
