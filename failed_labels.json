@@ -495,6 +495,11 @@
       "lastSeen": "2026-12-09T02:45:07Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "macvector": {
+      "firstSeen": "2026-12-09T03:44:54Z",
+      "lastSeen": "2026-12-09T03:44:54Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "mailtooutlook": {
       "firstSeen": "2026-11-26T22:35:50Z",
       "lastSeen": "2026-12-09T02:45:32Z",
@@ -835,6 +840,11 @@
       "lastSeen": "2026-12-09T02:53:35Z",
       "reason": "label does not set appNewVersion"
     },
+    "sizeup": {
+      "firstSeen": "2026-12-09T03:52:08Z",
+      "lastSeen": "2026-12-09T03:52:08Z",
+      "reason": "missing appNewVersion"
+    },
     "smartsvn": {
       "firstSeen": "2026-11-27T12:53:49Z",
       "lastSeen": "2026-12-09T02:53:52Z",
@@ -1013,6 +1023,11 @@
     "vernierspectralanalysis": {
       "firstSeen": "2026-11-26T22:47:57Z",
       "lastSeen": "2026-12-09T02:59:55Z",
+      "reason": "missing appNewVersion"
+    },
+    "vocevistapro": {
+      "firstSeen": "2026-12-09T03:58:27Z",
+      "lastSeen": "2026-12-09T03:58:27Z",
       "reason": "missing appNewVersion"
     },
     "vpntracker365": {
