@@ -20,5 +20,16 @@
     "name": "Pacifist",
     "timeStamp": "2026-10-03T18:57:08Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.1.6",
+    "blockingProcesses": [],
+    "downloadURL": "https://www.charlessoft.com/pacifist_download/Pacifist_4.1.6.dmg",
+    "expectedTeamID": "HRLUCP7QP4",
+    "label": "pacifist",
+    "name": "Pacifist",
+    "timeStamp": "2026-12-09T01:43:07Z",
+    "type": "dmg"
   }
 ]
