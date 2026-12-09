@@ -410,6 +410,11 @@
       "lastSeen": "2026-12-09T02:39:18Z",
       "reason": "missing appNewVersion"
     },
+    "huddly": {
+      "firstSeen": "2026-12-09T05:35:41Z",
+      "lastSeen": "2026-12-09T05:35:41Z",
+      "reason": "missing appNewVersion"
+    },
     "i1Profiler": {
       "firstSeen": "2026-11-26T22:31:23Z",
       "lastSeen": "2026-12-09T02:39:33Z",
@@ -423,6 +428,11 @@
     "inetclearreportsdesigner": {
       "firstSeen": "2026-11-26T22:31:39Z",
       "lastSeen": "2026-12-09T02:39:53Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
+    "ipswupdater": {
+      "firstSeen": "2026-12-09T05:36:38Z",
+      "lastSeen": "2026-12-09T05:36:38Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "ipvisionconnect": {
@@ -498,6 +508,11 @@
     "mackiemasterfader": {
       "firstSeen": "2026-11-26T22:35:31Z",
       "lastSeen": "2026-12-09T02:45:07Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
+    "mactracker": {
+      "firstSeen": "2026-12-09T05:40:50Z",
+      "lastSeen": "2026-12-09T05:40:50Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "macvector": {
@@ -594,6 +609,11 @@
       "firstSeen": "2026-11-26T22:37:04Z",
       "lastSeen": "2026-12-09T02:47:06Z",
       "reason": "label does not set appNewVersion"
+    },
+    "mkuser": {
+      "firstSeen": "2026-12-09T05:42:25Z",
+      "lastSeen": "2026-12-09T05:42:25Z",
+      "reason": "missing appNewVersion"
     },
     "mmhmm": {
       "firstSeen": "2026-11-26T22:37:11Z",
