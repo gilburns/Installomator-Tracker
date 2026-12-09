@@ -284,5 +284,16 @@
     "name": "Discord",
     "timeStamp": "2026-12-04T01:09:16Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.0.426",
+    "blockingProcesses": [],
+    "downloadURL": "https://stable.dl2.discordapp.net/distro/app/stable/osx/universal/0.0.426/Discord.dmg",
+    "expectedTeamID": "53Q6R32WPB",
+    "label": "discord",
+    "name": "Discord",
+    "timeStamp": "2026-12-09T22:27:20Z",
+    "type": "dmg"
   }
 ]
