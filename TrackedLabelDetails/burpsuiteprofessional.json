@@ -178,5 +178,17 @@
     "name": "Burp Suite Professional",
     "timeStamp": "2026-11-25T19:16:55Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2026.12",
+    "blockingProcesses": [],
+    "downloadURL": "https://portswigger.net/burp/releases/download?product=pro&version&=2026.12&type=macosarm64",
+    "downloadURLi386": "https://portswigger.net/burp/releases/download?product=pro&version&=2026.12&type=macosx",
+    "expectedTeamID": "N82YM748DZ",
+    "label": "burpsuiteprofessional",
+    "name": "Burp Suite Professional",
+    "timeStamp": "2026-12-09T10:24:03Z",
+    "type": "dmg"
   }
 ]
