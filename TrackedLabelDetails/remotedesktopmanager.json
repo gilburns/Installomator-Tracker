@@ -130,5 +130,16 @@
     "name": "Remote Desktop Manager",
     "timeStamp": "2026-11-10T15:36:58Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2027.1.0.3",
+    "blockingProcesses": [],
+    "downloadURL": "https://cdn.devolutions.net/download/Mac/Devolutions.RemoteDesktopManager.Mac.2027.1.0.3.dmg",
+    "expectedTeamID": "N592S9ASDB",
+    "label": "remotedesktopmanager",
+    "name": "Remote Desktop Manager",
+    "timeStamp": "2026-12-09T19:40:53Z",
+    "type": "dmg"
   }
 ]
