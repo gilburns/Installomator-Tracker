@@ -42,5 +42,16 @@
     "name": "DEVONthink",
     "timeStamp": "2026-10-15T18:19:02Z",
     "type": "appInDmgInZip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.5",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.devontechnologies.com/download/devonthink/4.5/DEVONthink.dmg.zip",
+    "expectedTeamID": "679S2QUWR8",
+    "label": "devonthink",
+    "name": "DEVONthink",
+    "timeStamp": "2026-12-09T11:27:55Z",
+    "type": "appInDmgInZip"
   }
 ]

@@ -140,6 +140,11 @@
       "lastSeen": "2026-12-09T07:25:13Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blackmagicatemswitchers": {
+      "firstSeen": "2026-12-09T11:22:21Z",
+      "lastSeen": "2026-12-09T11:22:21Z",
+      "reason": "missing appNewVersion"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2026-12-09T07:25:37Z",
@@ -425,6 +430,11 @@
       "lastSeen": "2026-12-09T07:39:01Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "inkscape": {
+      "firstSeen": "2026-12-09T11:35:44Z",
+      "lastSeen": "2026-12-09T11:35:44Z",
+      "reason": "missing appNewVersion"
+    },
     "ipvisionconnect": {
       "firstSeen": "2026-11-26T22:32:01Z",
       "lastSeen": "2026-12-09T07:39:24Z",
@@ -508,6 +518,11 @@
     "meistertask": {
       "firstSeen": "2026-11-26T22:36:21Z",
       "lastSeen": "2026-12-09T07:44:10Z",
+      "reason": "missing appNewVersion"
+    },
+    "mestrenova": {
+      "firstSeen": "2026-12-09T11:40:22Z",
+      "lastSeen": "2026-12-09T11:40:22Z",
       "reason": "missing appNewVersion"
     },
     "microsoftexcelreset": {
