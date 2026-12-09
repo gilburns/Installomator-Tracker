@@ -20,5 +20,16 @@
     "name": "Dangerzone",
     "timeStamp": "2026-10-23T06:18:12Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.11.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/freedomofpress/dangerzone/releases/download/v0.11.2/Dangerzone-0.11.2-arm64.dmg",
+    "expectedTeamID": "94ZZGGGJ3W",
+    "label": "dangerzone",
+    "name": "Dangerzone",
+    "timeStamp": "2026-12-09T14:29:33Z",
+    "type": "dmg"
   }
 ]

@@ -102,5 +102,18 @@
     "name": "redshift",
     "timeStamp": "2026-11-10T15:36:57Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2027.1.0",
+    "blockingProcesses": [
+      "Cinema 4D"
+    ],
+    "downloadURL": "https://installer.maxon.net/installer/rs/redshift_2027.1.0_3148732841_macos_min.dmg",
+    "expectedTeamID": "4ZY22YGXQG",
+    "label": "redshiftlite",
+    "name": "redshift",
+    "timeStamp": "2026-12-09T14:49:07Z",
+    "type": "dmg"
   }
 ]

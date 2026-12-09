@@ -9,5 +9,16 @@
     "name": "Sonic Visualiser",
     "timeStamp": "2026-07-03T16:04:35Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "5.2.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/sonic-visualiser/sonic-visualiser/releases/download/sv_v5.2.2/Sonic.Visualiser.5.2.2.dmg",
+    "expectedTeamID": "73F996B92S",
+    "label": "sonicvisualiser",
+    "name": "Sonic Visualiser",
+    "timeStamp": "2026-12-09T14:51:07Z",
+    "type": "dmg"
   }
 ]

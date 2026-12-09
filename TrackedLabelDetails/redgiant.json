@@ -42,5 +42,16 @@
     "name": "Red Giant",
     "timeStamp": "2026-10-14T18:36:10Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2027.1.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://mx-app-blob-prod.maxon.net/mx-package-production/installer/macos/maxon/redgiant/releases/2027.1.0/RedGiant-2027.1.0_Mac.dmg",
+    "expectedTeamID": "4ZY22YGXQG",
+    "label": "redgiant",
+    "name": "Red Giant",
+    "timeStamp": "2026-12-09T14:49:01Z",
+    "type": "dmg"
   }
 ]
