@@ -1,0 +1,39 @@
+{
+  "label": "qubaviewer",
+  "labelFile": "fragments/labels/qubaviewer.sh",
+  "pullRequests": [
+    {
+      "number": 3732,
+      "title": "Add Label Quba Viewer",
+      "url": "https://github.com/Installomator/Installomator/pull/3732",
+      "author": {
+        "login": "RozenixVR",
+        "url": "https://github.com/RozenixVR"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-10T11:05:07Z",
+      "updatedAt": "2026-12-10T11:05:07Z",
+      "baseBranch": "main",
+      "headBranch": "qubaviewer",
+      "headRepository": "RozenixVR/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "68f3c3629bf8a7823fdb71c9d3aafe07dd1e0a6e",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 8,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "qubaviewer"
+      ]
+    }
+  ]
+}
