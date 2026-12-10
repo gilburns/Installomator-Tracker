@@ -1,0 +1,39 @@
+{
+  "label": "dfublasterpro",
+  "labelFile": "fragments/labels/dfublasterpro.sh",
+  "pullRequests": [
+    {
+      "number": 3730,
+      "title": "Fix label: dfublasterpro - download is now a pkg",
+      "url": "https://github.com/Installomator/Installomator/pull/3730",
+      "author": {
+        "login": "rquigley-sk",
+        "url": "https://github.com/rquigley-sk"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-10T02:56:35Z",
+      "updatedAt": "2026-12-10T02:56:35Z",
+      "baseBranch": "main",
+      "headBranch": "dfublasterpro-pkg",
+      "headRepository": "rquigley-sk/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "37eedb501d65d186bb9c7669ff4f46232c3fec91",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 2,
+        "deletions": 2
+      },
+      "labelsInPR": [
+        "dfublasterpro"
+      ]
+    }
+  ]
+}
