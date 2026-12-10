@@ -31,5 +31,16 @@
     "name": "Setup Manager",
     "timeStamp": "2026-11-17T10:33:45Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.5",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/jamf/Setup-Manager/releases/download/v1.5/Setup.Manager-1.5-666.pkg",
+    "expectedTeamID": "483DWKW443",
+    "label": "jamfsetupmanager",
+    "name": "Setup Manager",
+    "timeStamp": "2026-12-10T16:37:13Z",
+    "type": "pkg"
   }
 ]

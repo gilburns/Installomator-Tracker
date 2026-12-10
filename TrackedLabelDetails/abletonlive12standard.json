@@ -89,5 +89,18 @@
     "name": "Ableton Live 12 Standard",
     "timeStamp": "2026-10-30T18:06:41Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "12.4.17",
+    "blockingProcesses": [
+      "Live"
+    ],
+    "downloadURL": "https://cdn-downloads.ableton.com/channels/12.4.17/ableton_live_standard_12.4.17_universal.dmg",
+    "expectedTeamID": "MWR434WD94",
+    "label": "abletonlive12standard",
+    "name": "Ableton Live 12 Standard",
+    "timeStamp": "2026-12-10T16:19:54Z",
+    "type": "dmg"
   }
 ]
