@@ -12,14 +12,24 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-08T10:31:37Z",
-      "updatedAt": "2026-12-08T11:10:02Z",
+      "updatedAt": "2026-12-10T19:39:38Z",
       "baseBranch": "main",
       "headBranch": "superlogicalrex-label",
       "headRepository": "0xroko/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [],
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-10T19:39:37Z"
+        }
+      ],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "b9c3130d9fb4174ad2cd6d00f8f58e81b152a5c1",
