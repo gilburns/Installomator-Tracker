@@ -655,9 +655,19 @@
       "lastSeen": "2026-12-10T20:41:57Z",
       "reason": "label does not set appNewVersion"
     },
+    "numi": {
+      "firstSeen": "2026-12-10T22:42:27Z",
+      "lastSeen": "2026-12-10T22:42:27Z",
+      "reason": "missing appNewVersion"
+    },
     "nweasecuretestingbrowser": {
       "firstSeen": "2026-11-26T22:38:16Z",
       "lastSeen": "2026-12-10T20:42:11Z",
+      "reason": "missing appNewVersion"
+    },
+    "obs": {
+      "firstSeen": "2026-12-10T22:42:44Z",
+      "lastSeen": "2026-12-10T22:42:44Z",
       "reason": "missing appNewVersion"
     },
     "obsbotwebcam": {
