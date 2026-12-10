@@ -485,6 +485,11 @@
       "lastSeen": "2026-12-09T22:38:46Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "macvector": {
+      "firstSeen": "2026-12-10T01:04:13Z",
+      "lastSeen": "2026-12-10T01:04:13Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "mailtooutlook": {
       "firstSeen": "2026-11-26T22:35:50Z",
       "lastSeen": "2026-12-09T22:39:09Z",
