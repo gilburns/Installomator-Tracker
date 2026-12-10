@@ -142,5 +142,17 @@
     "name": "Beeper Desktop",
     "timeStamp": "2026-12-09T08:28:04Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.3.418",
+    "blockingProcesses": [],
+    "downloadURL": "https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.418-arm64.dmg",
+    "downloadURLi386": "https://beeper-desktop.download.beeper.com/builds/Beeper-4.3.418.dmg",
+    "expectedTeamID": "PZYM8XX95Q",
+    "label": "beeperdesktop",
+    "name": "Beeper Desktop",
+    "timeStamp": "2026-12-10T03:26:12Z",
+    "type": "dmg"
   }
 ]
