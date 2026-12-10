@@ -12,14 +12,19 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-10T16:25:45Z",
-      "updatedAt": "2026-12-10T16:25:45Z",
+      "updatedAt": "2026-12-10T22:06:21Z",
       "baseBranch": "main",
       "headBranch": "placetelsoftphone",
       "headRepository": "PaulFSchaffrath/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "gilburns",
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "1e014cc67ee6d36b6cd51f84bf1facfd4cfad473",

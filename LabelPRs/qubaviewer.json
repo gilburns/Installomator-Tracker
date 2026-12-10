@@ -12,18 +12,23 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-10T11:05:07Z",
-      "updatedAt": "2026-12-10T21:53:25Z",
+      "updatedAt": "2026-12-10T22:05:40Z",
       "baseBranch": "main",
       "headBranch": "qubaviewer",
       "headRepository": "RozenixVR/Installomator",
       "prLabels": [
         "application"
       ],
-      "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviewDecision": "CHANGES_REQUESTED",
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "CHANGES_REQUESTED",
+          "submittedAt": "2026-12-10T22:05:40Z"
+        }
+      ],
       "requestedReviewers": [
-        "gilburns",
-        "uurazzle"
+        "gilburns"
       ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
