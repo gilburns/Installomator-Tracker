@@ -12,23 +12,34 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-08T14:02:18Z",
-      "updatedAt": "2026-12-08T14:02:18Z",
+      "updatedAt": "2026-12-10T20:56:16Z",
       "baseBranch": "main",
       "headBranch": "add-kage",
       "headRepository": "YaroslavKupriyanov/Installomator",
-      "prLabels": [],
-      "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [],
+      "prLabels": [
+        "application"
+      ],
+      "reviewDecision": "CHANGES_REQUESTED",
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "CHANGES_REQUESTED",
+          "submittedAt": "2026-12-10T20:30:25Z"
+        }
+      ],
+      "requestedReviewers": [
+        "uurazzle",
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "283cd2ada79b89b96192524e50af09e53ebd4e17",
-      "commitCount": 1,
-      "commentCount": 0,
+      "headCommit": "95a4cd9ec52f56cdf744ce76badfe1218271eb06",
+      "commitCount": 2,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "ADDED",
-        "additions": 7,
+        "additions": 8,
         "deletions": 0
       },
       "labelsInPR": [

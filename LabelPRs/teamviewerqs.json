@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-08T13:52:43Z",
-      "updatedAt": "2026-12-10T19:40:14Z",
+      "updatedAt": "2026-12-10T19:58:33Z",
       "baseBranch": "main",
       "headBranch": "fix_teamviewerqs_appNewVersion",
       "headRepository": "BonnierNews/Installomator",
@@ -20,10 +20,15 @@
         "application"
       ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-10T19:58:33Z"
+        }
+      ],
       "requestedReviewers": [
-        "gilburns",
-        "uurazzle"
+        "gilburns"
       ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
