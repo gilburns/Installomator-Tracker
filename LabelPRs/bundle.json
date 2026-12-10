@@ -1,0 +1,39 @@
+{
+  "label": "bundle",
+  "labelFile": "fragments/labels/bundle.sh",
+  "pullRequests": [
+    {
+      "number": 3734,
+      "title": "Add label: bundle (Bundle by BigSmall)",
+      "url": "https://github.com/Installomator/Installomator/pull/3734",
+      "author": {
+        "login": "anderson-cubo",
+        "url": "https://github.com/anderson-cubo"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-10T16:41:38Z",
+      "updatedAt": "2026-12-10T16:42:30Z",
+      "baseBranch": "main",
+      "headBranch": "bundle-label",
+      "headRepository": "anderson-cubo/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "3b92d51ecbbb549517c4a0763a60751d95ab8b62",
+      "commitCount": 2,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 8,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "bundle"
+      ]
+    }
+  ]
+}
