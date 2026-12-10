@@ -9,5 +9,16 @@
     "name": "Magic Toolbox",
     "timeStamp": "2026-11-16T16:41:16Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.2.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com",
+    "expectedTeamID": "HFUN8K236G",
+    "label": "magictoolbox",
+    "name": "Magic Toolbox",
+    "timeStamp": "2026-12-10T15:39:16Z",
+    "type": "pkg"
   }
 ]

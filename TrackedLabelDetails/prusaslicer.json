@@ -30,5 +30,16 @@
     "name": "PrusaSlicer",
     "timeStamp": "2026-11-02T16:35:27Z",
     "type": "dmg"
+  },
+  {
+    "appName": "Original Prusa Drivers/PrusaSlicer.app",
+    "appNewVersion": "PrusaSlicer-2.9.8",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/prusa3d/PrusaSlicer/releases/download/version_2.9.8/PrusaSlicer-2.9.8.dmg",
+    "expectedTeamID": "DKPB65N43Z",
+    "label": "prusaslicer",
+    "name": "PrusaSlicer",
+    "timeStamp": "2026-12-10T15:44:25Z",
+    "type": "dmg"
   }
 ]
