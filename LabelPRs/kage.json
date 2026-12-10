@@ -12,23 +12,22 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-08T14:02:18Z",
-      "updatedAt": "2026-12-10T20:56:16Z",
+      "updatedAt": "2026-12-10T21:50:26Z",
       "baseBranch": "main",
       "headBranch": "add-kage",
       "headRepository": "YaroslavKupriyanov/Installomator",
       "prLabels": [
         "application"
       ],
-      "reviewDecision": "CHANGES_REQUESTED",
+      "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [
         {
           "reviewer": "uurazzle",
-          "state": "CHANGES_REQUESTED",
-          "submittedAt": "2026-12-10T20:30:25Z"
+          "state": "APPROVED",
+          "submittedAt": "2026-12-10T21:50:26Z"
         }
       ],
       "requestedReviewers": [
-        "uurazzle",
         "gilburns"
       ],
       "mergeable": "MERGEABLE",

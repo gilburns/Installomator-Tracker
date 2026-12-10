@@ -12,14 +12,19 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-08T20:26:31Z",
-      "updatedAt": "2026-12-08T20:26:39Z",
+      "updatedAt": "2026-12-10T21:14:25Z",
       "baseBranch": "main",
       "headBranch": "fix/teamviwerhostcustom",
       "headRepository": "Nilon123456789/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "gilburns",
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "bbba7621aa2d0a571fd0468a7ad4715d92e5a609",

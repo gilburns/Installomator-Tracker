@@ -12,14 +12,19 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-08T20:53:21Z",
-      "updatedAt": "2026-12-08T20:54:49Z",
+      "updatedAt": "2026-12-10T21:16:53Z",
       "baseBranch": "main",
       "headBranch": "fix/garminaviationdatabasemanager",
       "headRepository": "Nilon123456789/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "gilburns",
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "2471e6057eff69970b237259f9650bf800b8f0fc",
