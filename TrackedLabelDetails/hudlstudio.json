@@ -42,5 +42,16 @@
     "name": "Studio",
     "timeStamp": "2026-10-26T19:12:55Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.5.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://studio-releases.s3.amazonaws.com/Studio-2.5.0.dmg",
+    "expectedTeamID": "2YLQ7PASUE",
+    "label": "hudlstudio",
+    "name": "Studio",
+    "timeStamp": "2026-12-10T11:35:00Z",
+    "type": "dmg"
   }
 ]
