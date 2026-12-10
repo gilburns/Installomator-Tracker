@@ -28,5 +28,20 @@
     "name": "GitHub Copilot for Xcode",
     "timeStamp": "2026-08-12T06:38:06Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.52.0",
+    "blockingProcesses": [
+      "GitHub Copilot for Xcode",
+      "GitHub Copilot for Xcode Extension",
+      "Copilot"
+    ],
+    "downloadURL": "https://github.com/github/CopilotForXcode/releases/download/0.52.0/GitHubCopilotForXcode.dmg",
+    "expectedTeamID": "VEKTX9H2N7",
+    "label": "githubcopilotforxcode",
+    "name": "GitHub Copilot for Xcode",
+    "timeStamp": "2026-12-10T13:35:44Z",
+    "type": "dmg"
   }
 ]

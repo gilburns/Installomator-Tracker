@@ -226,5 +226,17 @@
     "name": "Kommodo Screen Recorder",
     "timeStamp": "2026-12-03T23:40:39Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.4.4",
+    "blockingProcesses": [],
+    "downloadURL": "https://releases.komododecks.com/prod/electron/3.4.4/kommodo-screen-recorder-3.4.4-arm.pkg",
+    "downloadURLi386": "https://releases.komododecks.com/prod/electron/3.4.4/kommodo-screen-recorder-3.4.4-intel.pkg",
+    "expectedTeamID": "3M6U87VP9P",
+    "label": "kommodoscreenrecorder",
+    "name": "Kommodo Screen Recorder",
+    "timeStamp": "2026-12-10T13:40:11Z",
+    "type": "pkg"
   }
 ]
