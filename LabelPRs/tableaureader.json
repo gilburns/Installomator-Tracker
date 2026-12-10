@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-08T01:14:03Z",
-      "updatedAt": "2026-12-08T01:14:13Z",
+      "updatedAt": "2026-12-10T18:59:15Z",
       "baseBranch": "main",
       "headBranch": "FixTableuReader",
       "headRepository": "gilburns/Installomator",
@@ -21,7 +21,10 @@
       ],
       "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "uurazzle",
+        "acodega"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "6f6e3acf7d15ebe74ba7172025aafb57d137aca8",
