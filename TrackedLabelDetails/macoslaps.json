@@ -3,11 +3,21 @@
     "appName": "",
     "appNewVersion": "3.0.4781",
     "blockingProcesses": [],
-    "downloadURL": "https://github.com/joshua-d-miller/macOSLAPS/releases/download/3.0.4%28781%29/macOSLAPS-3.0.4.781.pkg",
     "expectedTeamID": "9UYK4F9BSM",
     "label": "macoslaps",
     "name": "macOSLAPS",
     "timeStamp": "2026-07-03T15:53:50Z",
+    "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.0.4",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/joshua-d-miller/macOSLAPS/releases/download/3.0.4%28781%29/macOSLAPS-3.0.4.781.pkg",
+    "expectedTeamID": "9UYK4F9BSM",
+    "label": "macoslaps",
+    "name": "macOSLAPS",
+    "timeStamp": "2026-12-10T20:39:06Z",
     "type": "pkg"
   }
 ]
