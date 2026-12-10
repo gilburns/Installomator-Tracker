@@ -330,6 +330,11 @@
       "lastSeen": "2026-12-10T20:32:06Z",
       "reason": "missing appNewVersion"
     },
+    "godot": {
+      "firstSeen": "2026-12-10T21:34:35Z",
+      "lastSeen": "2026-12-10T21:34:35Z",
+      "reason": "downloadURL not found (HTTP 404)"
+    },
     "googledrivebackupandsync": {
       "firstSeen": "2026-11-26T22:30:26Z",
       "lastSeen": "2026-12-10T20:33:19Z",

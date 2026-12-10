@@ -163,5 +163,16 @@
     "name": "Proxyman",
     "timeStamp": "2026-11-25T18:38:04Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "26.7.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/ProxymanApp/Proxyman/releases/download/26.7.0/Proxyman_26.7.0.dmg",
+    "expectedTeamID": "3X57WP8E8V",
+    "label": "proxyman",
+    "name": "Proxyman",
+    "timeStamp": "2026-12-10T21:46:19Z",
+    "type": "dmg"
   }
 ]
