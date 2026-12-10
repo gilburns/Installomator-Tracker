@@ -350,5 +350,16 @@
     "name": "Opera",
     "timeStamp": "2026-12-07T11:45:38Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "142.0.6098.32",
+    "blockingProcesses": [],
+    "downloadURL": "https://get.geo.opera.com/pub/opera/desktop/142.0.6098.32/mac/Opera_142.0.6098.32_Setup.dmg",
+    "expectedTeamID": "A2P9LX4JPN",
+    "label": "opera",
+    "name": "Opera",
+    "timeStamp": "2026-12-10T12:54:04Z",
+    "type": "dmg"
   }
 ]

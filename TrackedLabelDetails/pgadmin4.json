@@ -46,5 +46,16 @@
     "name": "pgAdmin 4",
     "timeStamp": "2026-10-29T18:25:08Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "9.20",
+    "blockingProcesses": [],
+    "downloadURL": "https://ftp.postgresql.org/pub/pgadmin/pgadmin4/v9.20/macos/pgadmin4-9.20-arm64.dmg",
+    "expectedTeamID": "TCHGL2R7C5",
+    "label": "pgadmin4",
+    "name": "pgAdmin 4",
+    "timeStamp": "2026-12-10T12:54:41Z",
+    "type": "dmg"
   }
 ]
