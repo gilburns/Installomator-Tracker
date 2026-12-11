@@ -9,5 +9,16 @@
     "name": "IBM Data Shift",
     "timeStamp": "2026-11-14T16:29:56Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.0.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/IBM/mac-ibm-migration-tool/releases/download/v-2.0.0-b-299/IBM.Data.Shift.zip",
+    "expectedTeamID": "PETKK2G752",
+    "label": "ibmdatashift",
+    "name": "IBM Data Shift",
+    "timeStamp": "2026-12-11T15:33:43Z",
+    "type": "zip"
   }
 ]

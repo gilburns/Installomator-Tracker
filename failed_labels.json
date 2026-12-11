@@ -245,6 +245,11 @@
       "lastSeen": "2026-12-11T14:30:03Z",
       "reason": "label does not set appNewVersion"
     },
+    "easyfind": {
+      "firstSeen": "2026-12-11T15:28:49Z",
+      "lastSeen": "2026-12-11T15:28:49Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "editshare-connect": {
       "firstSeen": "2026-11-26T22:26:35Z",
       "lastSeen": "2026-12-11T14:30:43Z",
@@ -814,6 +819,11 @@
       "firstSeen": "2026-11-26T22:41:39Z",
       "lastSeen": "2026-12-11T14:46:46Z",
       "reason": "missing appNewVersion and downloadURL"
+    },
+    "screamingfrogseospider": {
+      "firstSeen": "2026-12-11T15:44:44Z",
+      "lastSeen": "2026-12-11T15:44:44Z",
+      "reason": "missing appNewVersion"
     },
     "screencloudplayer": {
       "firstSeen": "2026-11-26T22:41:45Z",
