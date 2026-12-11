@@ -31,5 +31,16 @@
     "name": "Otter",
     "timeStamp": "2026-11-20T18:35:45Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.16.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://assets.otter.ai/desktop-app/mac/production/otter_1.16.0_universal.pkg",
+    "expectedTeamID": "6AWUP5FE76",
+    "label": "otter",
+    "name": "Otter",
+    "timeStamp": "2026-12-11T22:41:01Z",
+    "type": "pkg"
   }
 ]
