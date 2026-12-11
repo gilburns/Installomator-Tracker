@@ -250,5 +250,26 @@
     "name": "Microsoft Teams",
     "timeStamp": "2026-11-24T22:31:50Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "26334.2006.5488.1498",
+    "blockingProcesses": [
+      "Teams",
+      "MSTeams",
+      "Microsoft Teams",
+      "Microsoft Teams WebView",
+      "Microsoft Teams WebView Helper",
+      "Microsoft Teams Launcher",
+      "Microsoft Teams (work preview)",
+      "Microsoft Teams classic Helper",
+      "com.microsoft.teams2.respawn"
+    ],
+    "downloadURL": "https://statics.teams.cdn.office.net/production-osx/26334.2006.5488.1498/MicrosoftTeams.pkg",
+    "expectedTeamID": "UBF8T346G9",
+    "label": "microsoftteams-rollingout",
+    "name": "Microsoft Teams",
+    "timeStamp": "2026-12-11T21:36:19Z",
+    "type": "pkg"
   }
 ]
