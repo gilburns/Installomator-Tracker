@@ -202,5 +202,22 @@
     "name": "Microsoft Teams",
     "timeStamp": "2026-11-18T20:38:18Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "26334.2006.5488.1498",
+    "blockingProcesses": [
+      "MSTeams",
+      "Microsoft Teams",
+      "Microsoft Teams WebView",
+      "Microsoft Teams Launcher",
+      "Microsoft Teams (work preview)"
+    ],
+    "downloadURL": "https://teamsinstaller.public.onecdn.static.microsoft/production-osx/26334.2006.5488.1498/MicrosoftTeams.pkg",
+    "expectedTeamID": "UBF8T346G9",
+    "label": "microsoftteamsnew",
+    "name": "Microsoft Teams",
+    "timeStamp": "2026-12-11T02:49:15Z",
+    "type": "pkg"
   }
 ]
