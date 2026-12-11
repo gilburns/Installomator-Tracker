@@ -430,6 +430,11 @@
       "lastSeen": "2026-12-10T20:34:42Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "ipswupdater": {
+      "firstSeen": "2026-12-11T00:58:32Z",
+      "lastSeen": "2026-12-11T00:58:32Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "ipvisionconnect": {
       "firstSeen": "2026-11-26T22:32:01Z",
       "lastSeen": "2026-12-10T20:35:05Z",
@@ -508,6 +513,11 @@
     "mackiemasterfader": {
       "firstSeen": "2026-11-26T22:35:31Z",
       "lastSeen": "2026-12-10T20:39:05Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
+    "mactracker": {
+      "firstSeen": "2026-12-11T01:03:01Z",
+      "lastSeen": "2026-12-11T01:03:01Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "mailtooutlook": {
@@ -599,6 +609,11 @@
       "firstSeen": "2026-11-26T22:37:04Z",
       "lastSeen": "2026-12-10T20:40:47Z",
       "reason": "label does not set appNewVersion"
+    },
+    "mkuser": {
+      "firstSeen": "2026-12-11T01:04:45Z",
+      "lastSeen": "2026-12-11T01:04:45Z",
+      "reason": "missing appNewVersion"
     },
     "mmhmm": {
       "firstSeen": "2026-11-26T22:37:11Z",

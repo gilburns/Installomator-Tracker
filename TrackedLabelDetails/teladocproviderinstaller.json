@@ -9,5 +9,16 @@
     "name": "TeladocProviderInstaller",
     "timeStamp": "2026-07-03T16:05:41Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.8.4",
+    "blockingProcesses": [],
+    "downloadURL": "https://update.intouchreports.com/cdn/PROD/ida/provider/mac/universal/manual/TeladocProviderInstaller_1.8.4_mac_universal_manual.pkg",
+    "expectedTeamID": "TXR7NRCG98",
+    "label": "teladocproviderinstaller",
+    "name": "TeladocProviderInstaller",
+    "timeStamp": "2026-12-11T01:13:41Z",
+    "type": "pkg"
   }
 ]
