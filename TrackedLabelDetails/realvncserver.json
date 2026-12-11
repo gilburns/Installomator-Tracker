@@ -42,5 +42,16 @@
     "name": "RealVNC Server",
     "timeStamp": "2026-11-19T10:40:43Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "7.20.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.realvnc.com/download/file/vnc.files/VNC-Server-7.20.0-MacOSX-universal.pkg",
+    "expectedTeamID": "ZNCQ8JEH7X",
+    "label": "realvncserver",
+    "name": "RealVNC Server",
+    "timeStamp": "2026-12-11T23:41:18Z",
+    "type": "pkg"
   }
 ]

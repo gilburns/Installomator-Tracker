@@ -20,5 +20,16 @@
     "name": "Topaz Video",
     "timeStamp": "2026-12-04T04:20:38Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.8.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.topazlabs.com/deploy/TopazVideoStudio/1.8.0/TopazVideo-1.8.0.pkg",
+    "expectedTeamID": "3G3JE37ZHF",
+    "label": "topazvideo",
+    "name": "Topaz Video",
+    "timeStamp": "2026-12-11T23:46:24Z",
+    "type": "pkg"
   }
 ]

@@ -97,5 +97,16 @@
     "name": "Nextcloud Talk",
     "timeStamp": "2026-11-17T01:01:15Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.3.6",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/nextcloud-releases/talk-desktop/releases/download/v2.3.6/Nextcloud.Talk-macos-universal.dmg",
+    "expectedTeamID": "NKUJUXUJ3B",
+    "label": "nextcloudtalk",
+    "name": "Nextcloud Talk",
+    "timeStamp": "2026-12-11T23:38:16Z",
+    "type": "dmg"
   }
 ]

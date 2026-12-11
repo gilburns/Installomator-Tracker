@@ -1109,5 +1109,16 @@
     "name": "Kilobat",
     "timeStamp": "2026-12-11T21:33:05Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.62.3",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/72-Hands/kilobat-releases/releases/download/v1.62.3/Kilobat-1.62.3.dmg",
+    "expectedTeamID": "HAR874R67J",
+    "label": "kilobat",
+    "name": "Kilobat",
+    "timeStamp": "2026-12-11T23:34:05Z",
+    "type": "dmg"
   }
 ]

@@ -826,5 +826,17 @@
     "name": "Conductor",
     "timeStamp": "2026-12-11T21:23:42Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.105.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://cdn.crabnebula.app/asset/01M9KKZ8K2NZVVY7808BMET96E?from=%7B%22orgSlug%22%3A%22melty%22%2C%22appSlug%22%3A%22conductor%22%2C%22publicPlatform%22%3A%22dmg-aarch64%22%7D",
+    "downloadURLi386": "https://cdn.crabnebula.app/asset/01M9KKZF3H72GRTWNNWSGTS4A3?from=%7B%22orgSlug%22%3A%22melty%22%2C%22appSlug%22%3A%22conductor%22%2C%22publicPlatform%22%3A%22dmg-x86_64%22%7D",
+    "expectedTeamID": "27XN666UJ7",
+    "label": "conductor",
+    "name": "Conductor",
+    "timeStamp": "2026-12-11T23:24:36Z",
+    "type": "dmg"
   }
 ]

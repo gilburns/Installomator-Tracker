@@ -163,5 +163,16 @@
     "name": "Tailscale",
     "timeStamp": "2026-12-04T06:57:36Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.106.5",
+    "blockingProcesses": [],
+    "downloadURL": "https://pkgs.tailscale.com/stable/Tailscale-1.106.5-macos.zip",
+    "expectedTeamID": "W5364U7YZB",
+    "label": "tailscale",
+    "name": "Tailscale",
+    "timeStamp": "2026-12-11T23:45:02Z",
+    "type": "zip"
   }
 ]
