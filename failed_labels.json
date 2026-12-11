@@ -895,10 +895,45 @@
       "lastSeen": "2026-12-11T07:01:17Z",
       "reason": "label does not set appNewVersion"
     },
+    "supercollider": {
+      "firstSeen": "2026-12-11T07:52:58Z",
+      "lastSeen": "2026-12-11T07:52:58Z",
+      "reason": "missing appNewVersion"
+    },
+    "superhuman": {
+      "firstSeen": "2026-12-11T07:53:18Z",
+      "lastSeen": "2026-12-11T07:53:18Z",
+      "reason": "missing appNewVersion"
+    },
+    "superwhisper": {
+      "firstSeen": "2026-12-11T07:53:39Z",
+      "lastSeen": "2026-12-11T07:53:39Z",
+      "reason": "missing appNewVersion"
+    },
+    "supportapp": {
+      "firstSeen": "2026-12-11T07:54:09Z",
+      "lastSeen": "2026-12-11T07:54:09Z",
+      "reason": "missing appNewVersion"
+    },
     "surfdrive": {
       "firstSeen": "2026-11-26T22:44:15Z",
       "lastSeen": "2026-12-11T07:01:30Z",
       "reason": "missing appNewVersion and downloadURL"
+    },
+    "suspiciouspackage": {
+      "firstSeen": "2026-12-11T07:54:58Z",
+      "lastSeen": "2026-12-11T07:54:58Z",
+      "reason": "missing appNewVersion"
+    },
+    "swiftpkgcli": {
+      "firstSeen": "2026-12-11T07:55:28Z",
+      "lastSeen": "2026-12-11T07:55:28Z",
+      "reason": "missing appNewVersion"
+    },
+    "swiftpkgcombined": {
+      "firstSeen": "2026-12-11T07:56:19Z",
+      "lastSeen": "2026-12-11T07:56:19Z",
+      "reason": "missing appNewVersion"
     },
     "swiftruntimeforcommandlinetools": {
       "firstSeen": "2026-11-26T22:44:19Z",
