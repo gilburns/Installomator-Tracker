@@ -70,5 +70,17 @@
     "name": "Zettlr",
     "timeStamp": "2026-11-26T18:47:05Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.11.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/Zettlr/Zettlr/releases/download/v4.11.1/Zettlr-4.11.1-arm64.dmg",
+    "downloadURLi386": "https://github.com/Zettlr/Zettlr/releases/download/v4.11.1/Zettlr-4.11.1-x64.dmg",
+    "expectedTeamID": "QS52BN8W68",
+    "label": "zettlr",
+    "name": "Zettlr",
+    "timeStamp": "2026-12-11T18:55:53Z",
+    "type": "dmg"
   }
 ]

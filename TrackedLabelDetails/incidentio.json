@@ -75,5 +75,16 @@
     "name": "incident.io",
     "timeStamp": "2026-12-03T12:48:06Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.4.20",
+    "blockingProcesses": [],
+    "downloadURL": "https://storage.googleapis.com/incident-io-production-downloads/incident.io-1.4.20.zip",
+    "expectedTeamID": "2B35RJ426W",
+    "label": "incidentio",
+    "name": "incident.io",
+    "timeStamp": "2026-12-11T18:37:12Z",
+    "type": "zip"
   }
 ]
