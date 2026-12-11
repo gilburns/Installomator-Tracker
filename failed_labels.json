@@ -165,6 +165,11 @@
       "lastSeen": "2026-12-11T06:35:17Z",
       "reason": "label does not set appNewVersion"
     },
+    "chemdoodle": {
+      "firstSeen": "2026-12-11T08:28:29Z",
+      "lastSeen": "2026-12-11T08:28:29Z",
+      "reason": "missing appNewVersion"
+    },
     "chromeremotedesktop": {
       "firstSeen": "2026-11-26T22:21:04Z",
       "lastSeen": "2026-12-11T06:36:31Z",
