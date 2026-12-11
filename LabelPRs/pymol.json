@@ -1,0 +1,44 @@
+{
+  "label": "pymol",
+  "labelFile": "fragments/labels/pymol.sh",
+  "pullRequests": [
+    {
+      "number": 3740,
+      "title": "Pymol label update",
+      "url": "https://github.com/Installomator/Installomator/pull/3740",
+      "author": {
+        "login": "uurazzle",
+        "url": "https://github.com/uurazzle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-11T23:08:06Z",
+      "updatedAt": "2026-12-11T23:08:27Z",
+      "baseBranch": "main",
+      "headBranch": "pymol-label-update",
+      "headRepository": "uurazzle/Installomator",
+      "prLabels": [
+        "application"
+      ],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [
+        "gilburns",
+        "acodega"
+      ],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "79bd773bc8d54911a657058ebb377c4e01dc850e",
+      "commitCount": 2,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 8,
+        "deletions": 2
+      },
+      "labelsInPR": [
+        "pymol"
+      ]
+    }
+  ]
+}
