@@ -455,6 +455,11 @@
       "lastSeen": "2026-12-11T11:34:56Z",
       "reason": "missing appNewVersion"
     },
+    "kdrive": {
+      "firstSeen": "2026-12-11T12:42:22Z",
+      "lastSeen": "2026-12-11T12:42:22Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "keyshot12": {
       "firstSeen": "2026-12-10T16:38:49Z",
       "lastSeen": "2026-12-11T11:35:23Z",
