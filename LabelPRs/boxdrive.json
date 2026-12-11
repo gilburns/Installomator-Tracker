@@ -1,0 +1,44 @@
+{
+  "label": "boxdrive",
+  "labelFile": "fragments/labels/boxdrive.sh",
+  "pullRequests": [
+    {
+      "number": 3738,
+      "title": "Box-Drive-Label-Update",
+      "url": "https://github.com/Installomator/Installomator/pull/3738",
+      "author": {
+        "login": "uurazzle",
+        "url": "https://github.com/uurazzle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-11T16:51:57Z",
+      "updatedAt": "2026-12-11T16:51:57Z",
+      "baseBranch": "main",
+      "headBranch": "Box-Drive-Label-Update",
+      "headRepository": "uurazzle/Installomator",
+      "prLabels": [
+        "application"
+      ],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [
+        "gilburns",
+        "acodega"
+      ],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "e0ce272f1d19cebea0fd00ed887dbc7e204ec65e",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 1,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "boxdrive"
+      ]
+    }
+  ]
+}
