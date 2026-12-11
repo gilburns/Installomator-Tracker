@@ -53,5 +53,16 @@
     "name": "Proton Drive",
     "timeStamp": "2026-11-12T16:38:26Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.2.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://proton.me/download/drive/macos/3.2.0/ProtonDrive-3.2.0.dmg",
+    "expectedTeamID": "2SB5Z68H26",
+    "label": "protondrive",
+    "name": "Proton Drive",
+    "timeStamp": "2026-12-11T10:42:29Z",
+    "type": "dmg"
   }
 ]
