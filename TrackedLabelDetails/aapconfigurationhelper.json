@@ -86,5 +86,16 @@
     "name": "App Auto-Patch Configuration Helper",
     "timeStamp": "2026-12-09T22:17:55Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.0.7.20",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/App-Auto-Patch/Configuration-Helper-Releases/releases/download/1.0.7.20/AAPConfigurationHelper-1.0.7.20.pkg",
+    "expectedTeamID": "4XSYV3BTMX",
+    "label": "aapconfigurationhelper",
+    "name": "App Auto-Patch Configuration Helper",
+    "timeStamp": "2026-12-11T19:17:40Z",
+    "type": "pkg"
   }
 ]
