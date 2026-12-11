@@ -140,6 +140,11 @@
       "lastSeen": "2026-12-11T06:33:50Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blackmagicdesktopvideo": {
+      "firstSeen": "2026-12-11T09:24:31Z",
+      "lastSeen": "2026-12-11T09:24:31Z",
+      "reason": "missing appNewVersion"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2026-12-11T06:34:18Z",
@@ -380,6 +385,11 @@
       "lastSeen": "2026-12-11T06:45:59Z",
       "reason": "label does not set appNewVersion"
     },
+    "grokbot": {
+      "firstSeen": "2026-12-11T09:34:48Z",
+      "lastSeen": "2026-12-11T09:34:48Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "guardianbrowser": {
       "firstSeen": "2026-11-26T22:30:48Z",
       "lastSeen": "2026-12-11T06:46:02Z",
@@ -485,6 +495,11 @@
       "lastSeen": "2026-12-11T06:49:45Z",
       "reason": "label does not set appNewVersion"
     },
+    "libericajdk8ltsfull": {
+      "firstSeen": "2026-12-11T09:39:30Z",
+      "lastSeen": "2026-12-11T09:39:30Z",
+      "reason": "missing appNewVersion"
+    },
     "libreofficelanguagepackintl": {
       "firstSeen": "2026-11-26T22:34:54Z",
       "lastSeen": "2026-12-11T06:50:48Z",
@@ -518,6 +533,11 @@
     "meistertask": {
       "firstSeen": "2026-11-26T22:36:21Z",
       "lastSeen": "2026-12-11T06:52:23Z",
+      "reason": "missing appNewVersion"
+    },
+    "microsoft365copilot": {
+      "firstSeen": "2026-12-11T09:41:27Z",
+      "lastSeen": "2026-12-11T09:41:27Z",
       "reason": "missing appNewVersion"
     },
     "microsoftexcelreset": {

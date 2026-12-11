@@ -273,5 +273,16 @@
     "name": "Evernote",
     "timeStamp": "2026-12-03T09:35:05Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "11.46.6",
+    "blockingProcesses": [],
+    "downloadURL": "https://mac.desktop.evernote.com/builds/Evernote-11.46.6-mac-ddl-stage-20261209171045-5a6802601306becbc245d979f834b57ae8c37d12.dmg",
+    "expectedTeamID": "Q79WDW8YH9",
+    "label": "evernote",
+    "name": "Evernote",
+    "timeStamp": "2026-12-11T09:31:36Z",
+    "type": "dmg"
   }
 ]
