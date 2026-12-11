@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-10T11:05:07Z",
-      "updatedAt": "2026-12-10T22:05:40Z",
+      "updatedAt": "2026-12-11T10:22:53Z",
       "baseBranch": "main",
       "headBranch": "qubaviewer",
       "headRepository": "RozenixVR/Installomator",
@@ -28,17 +28,18 @@
         }
       ],
       "requestedReviewers": [
-        "gilburns"
+        "gilburns",
+        "uurazzle"
       ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "68f3c3629bf8a7823fdb71c9d3aafe07dd1e0a6e",
-      "commitCount": 1,
-      "commentCount": 0,
+      "headCommit": "02f78faf8e70b2dfce6a7e296e00c2c8030b1be6",
+      "commitCount": 3,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "ADDED",
-        "additions": 8,
+        "additions": 13,
         "deletions": 0
       },
       "labelsInPR": [
