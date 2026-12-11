@@ -12,15 +12,20 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-10T02:56:35Z",
-      "updatedAt": "2026-12-10T16:24:27Z",
+      "updatedAt": "2026-12-11T12:12:49Z",
       "baseBranch": "main",
       "headBranch": "dfublasterpro-pkg",
       "headRepository": "rquigley-sk/Installomator",
       "prLabels": [
         "application"
       ],
-      "reviewDecision": "REVIEW_REQUIRED",
+      "reviewDecision": "APPROVED",
       "reviews": [
+        {
+          "reviewer": "acodega",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-11T12:12:49Z"
+        },
         {
           "reviewer": "uurazzle",
           "state": "APPROVED",
