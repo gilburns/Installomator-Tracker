@@ -295,6 +295,11 @@
       "lastSeen": "2026-12-11T01:36:35Z",
       "reason": "label does not set appNewVersion"
     },
+    "everweb": {
+      "firstSeen": "2026-12-11T05:33:03Z",
+      "lastSeen": "2026-12-11T05:33:03Z",
+      "reason": "missing appNewVersion"
+    },
     "examplify": {
       "firstSeen": "2026-11-26T22:27:09Z",
       "lastSeen": "2026-12-11T01:36:38Z",
