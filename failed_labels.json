@@ -140,6 +140,11 @@
       "lastSeen": "2026-12-11T14:24:10Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blackmagicconverters": {
+      "firstSeen": "2026-12-11T16:24:38Z",
+      "lastSeen": "2026-12-11T16:24:38Z",
+      "reason": "missing appNewVersion"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2026-12-11T14:24:30Z",
