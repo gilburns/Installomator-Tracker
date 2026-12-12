@@ -11,5 +11,18 @@
     "name": "Bundle",
     "timeStamp": "2026-12-12T17:19:41Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.2.220",
+    "blockingProcesses": [
+      "bundle-desktop"
+    ],
+    "downloadURL": "https://bundle.direct/releases/desktop/0.2.220/Bundle_0.2.220_universal.dmg",
+    "expectedTeamID": "43WMWCXQQ9",
+    "label": "bundle",
+    "name": "Bundle",
+    "timeStamp": "2026-12-12T22:21:13Z",
+    "type": "dmg"
   }
 ]
