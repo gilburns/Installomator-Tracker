@@ -21,7 +21,7 @@
       "reviews": [],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
-      "checksState": "PENDING",
+      "checksState": "SUCCESS",
       "headCommit": "33eb741d821f96fc8fa8b5b6ce56474281c95f36",
       "commitCount": 1,
       "commentCount": 0,
