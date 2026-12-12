@@ -650,6 +650,11 @@
       "lastSeen": "2026-12-12T04:42:11Z",
       "reason": "missing appNewVersion"
     },
+    "muzzle": {
+      "firstSeen": "2026-12-12T08:42:11Z",
+      "lastSeen": "2026-12-12T08:42:11Z",
+      "reason": "missing appNewVersion"
+    },
     "namiral": {
       "firstSeen": "2026-11-26T22:37:39Z",
       "lastSeen": "2026-12-12T04:42:36Z",
@@ -759,6 +764,11 @@
       "firstSeen": "2026-11-26T22:40:54Z",
       "lastSeen": "2026-12-12T04:46:08Z",
       "reason": "missing appNewVersion and downloadURL"
+    },
+    "recordist": {
+      "firstSeen": "2026-12-12T08:45:35Z",
+      "lastSeen": "2026-12-12T08:45:35Z",
+      "reason": "missing appNewVersion"
     },
     "reflector4": {
       "firstSeen": "2026-11-26T22:41:08Z",
