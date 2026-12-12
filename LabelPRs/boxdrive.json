@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-11T16:51:57Z",
-      "updatedAt": "2026-12-11T18:30:21Z",
+      "updatedAt": "2026-12-12T18:11:53Z",
       "baseBranch": "main",
       "headBranch": "Box-Drive-Label-Update",
       "headRepository": "uurazzle/Installomator",
@@ -34,7 +34,7 @@
       "checksState": "SUCCESS",
       "headCommit": "e0ce272f1d19cebea0fd00ed887dbc7e204ec65e",
       "commitCount": 1,
-      "commentCount": 0,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
