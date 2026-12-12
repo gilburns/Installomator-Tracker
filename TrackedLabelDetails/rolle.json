@@ -75,5 +75,16 @@
     "name": "rolle",
     "timeStamp": "2026-11-27T16:43:06Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.21.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/nateships/rolle/releases/download/v0.21.1/rolle.pkg",
+    "expectedTeamID": "AMR56F4NQB",
+    "label": "rolle",
+    "name": "rolle",
+    "timeStamp": "2026-12-12T03:44:46Z",
+    "type": "pkg"
   }
 ]
