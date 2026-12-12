@@ -1,0 +1,13 @@
+[
+  {
+    "appName": "",
+    "appNewVersion": "2.1.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/ZUGFeRD/quba-viewer/releases/download/v2.1.0/Quba-2.1.0-macos-arm64.dmg",
+    "expectedTeamID": "W92KCRC9LM",
+    "label": "qubaviewer",
+    "name": "Quba",
+    "timeStamp": "2026-12-12T17:40:30Z",
+    "type": "dmg"
+  }
+]

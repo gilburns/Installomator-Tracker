@@ -1,0 +1,15 @@
+[
+  {
+    "appName": "",
+    "appNewVersion": "0.2.219",
+    "blockingProcesses": [
+      "bundle-desktop"
+    ],
+    "downloadURL": "https://bundle.direct/releases/desktop/0.2.219/Bundle_0.2.219_universal.dmg",
+    "expectedTeamID": "43WMWCXQQ9",
+    "label": "bundle",
+    "name": "Bundle",
+    "timeStamp": "2026-12-12T17:19:41Z",
+    "type": "dmg"
+  }
+]

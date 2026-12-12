@@ -1,0 +1,14 @@
+[
+  {
+    "appName": "",
+    "appNewVersion": "1.0.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://dl.superlogical.com/public/rex-app/stable-arm64/Rex-1.0.0-2275.dmg",
+    "downloadURLi386": "https://dl.superlogical.com/public/rex-app/stable-x86_64/Rex-1.0.0-2275.dmg",
+    "expectedTeamID": "AG92C3PT77",
+    "label": "superlogicalrex",
+    "name": "Rex",
+    "timeStamp": "2026-12-12T17:44:26Z",
+    "type": "dmg"
+  }
+]
