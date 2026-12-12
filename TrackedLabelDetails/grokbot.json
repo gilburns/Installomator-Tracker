@@ -118,5 +118,17 @@
     "name": "Grok Bot",
     "timeStamp": "2026-12-11T11:32:16Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.11.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.cursor.com/grokbot/stable/darwin-arm64/1.11.2/Grok_Bot_1.11.2.zip",
+    "downloadURLi386": "https://downloads.cursor.com/grokbot/stable/darwin-x64/1.11.2/Grok_Bot_1.11.2_x64.zip",
+    "expectedTeamID": "DCNK4UB866",
+    "label": "grokbot",
+    "name": "Grok Bot",
+    "timeStamp": "2026-12-12T04:34:45Z",
+    "type": "zip"
   }
 ]
