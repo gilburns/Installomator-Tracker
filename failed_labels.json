@@ -225,6 +225,11 @@
       "lastSeen": "2026-12-12T09:26:27Z",
       "reason": "missing appNewVersion"
     },
+    "dcpomatic": {
+      "firstSeen": "2026-12-12T12:31:44Z",
+      "lastSeen": "2026-12-12T12:31:44Z",
+      "reason": "missing appNewVersion"
+    },
     "depnotify": {
       "firstSeen": "2026-11-26T22:24:00Z",
       "lastSeen": "2026-12-12T09:27:01Z",
@@ -839,6 +844,11 @@
       "firstSeen": "2026-11-26T22:41:45Z",
       "lastSeen": "2026-12-12T09:42:56Z",
       "reason": "label does not set appNewVersion"
+    },
+    "securecrt": {
+      "firstSeen": "2026-12-12T12:48:50Z",
+      "lastSeen": "2026-12-12T12:48:50Z",
+      "reason": "missing appNewVersion"
     },
     "sidekick": {
       "firstSeen": "2026-11-26T22:42:05Z",
