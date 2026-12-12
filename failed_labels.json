@@ -335,6 +335,11 @@
       "lastSeen": "2026-12-12T09:31:34Z",
       "reason": "downloadURL not found (HTTP 404)"
     },
+    "googlechromecanary": {
+      "firstSeen": "2026-12-12T10:31:02Z",
+      "lastSeen": "2026-12-12T10:31:02Z",
+      "reason": "missing appNewVersion"
+    },
     "googledrivebackupandsync": {
       "firstSeen": "2026-11-26T22:30:26Z",
       "lastSeen": "2026-12-12T09:31:41Z",

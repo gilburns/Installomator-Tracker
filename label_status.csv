@@ -482,7 +482,7 @@
 "golang","GoLang","","1.27.5","2026-12-08T17:29:17Z","success"
 "googleadseditor","Google Ads Editor","","2.14","2026-11-11T17:29:29Z","success"
 "googlechrome","Google Chrome","","159.0.8154.59","2026-12-08T20:31:25Z","success"
-"googlechromecanary","Google Chrome Canary","","161.0.8216.0","2026-12-12T08:34:45Z","success"
+"googlechromecanary","Google Chrome Canary","","161.0.8216.0","2026-12-12T08:34:45Z","missing appNewVersion"
 "googlechromeenterprise","Google Chrome","","159.0.8154.59","2026-12-08T20:31:27Z","success"
 "googlechromepkg","Google Chrome","","159.0.8154.59","2026-12-08T20:31:28Z","success"
 "googledrive","Google Drive","","134.0.1","2026-11-18T17:31:08Z","success"
