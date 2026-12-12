@@ -1,0 +1,39 @@
+{
+  "label": "utm",
+  "labelFile": "fragments/labels/utm.sh",
+  "pullRequests": [
+    {
+      "number": 3741,
+      "title": "utm: compare build numbers to avoid repeated installs",
+      "url": "https://github.com/Installomator/Installomator/pull/3741",
+      "author": {
+        "login": "sfkmk",
+        "url": "https://github.com/sfkmk"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-12T11:47:08Z",
+      "updatedAt": "2026-12-12T11:47:08Z",
+      "baseBranch": "main",
+      "headBranch": "patch-1",
+      "headRepository": "sfkmk/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "PENDING",
+      "headCommit": "33eb741d821f96fc8fa8b5b6ce56474281c95f36",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 6,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "utm"
+      ]
+    }
+  ]
+}
