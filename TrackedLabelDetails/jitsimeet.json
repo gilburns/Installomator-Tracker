@@ -53,5 +53,16 @@
     "name": "Jitsi Meet",
     "timeStamp": "2026-12-12T20:33:29Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2026.12.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/jitsi/jitsi-meet-electron/releases/download/v2026.12.1/jitsi-meet.dmg",
+    "expectedTeamID": "FC967L3QRG",
+    "label": "jitsimeet",
+    "name": "Jitsi Meet",
+    "timeStamp": "2026-12-13T18:37:04Z",
+    "type": "dmg"
   }
 ]
