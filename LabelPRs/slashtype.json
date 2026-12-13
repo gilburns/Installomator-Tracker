@@ -1,0 +1,39 @@
+{
+  "label": "slashtype",
+  "labelFile": "fragments/labels/slashtype.sh",
+  "pullRequests": [
+    {
+      "number": 3747,
+      "title": "New label: slashtype",
+      "url": "https://github.com/Installomator/Installomator/pull/3747",
+      "author": {
+        "login": "founden-bot",
+        "url": "https://github.com/founden-bot"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-13T13:33:00Z",
+      "updatedAt": "2026-12-13T13:33:00Z",
+      "baseBranch": "main",
+      "headBranch": "label-slashtype",
+      "headRepository": "founden-bot/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "6cc8ed0a9b59a63f93c362a31fdfe837b62ffc0e",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 7,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "slashtype"
+      ]
+    }
+  ]
+}
