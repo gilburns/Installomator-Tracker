@@ -495,6 +495,11 @@
       "lastSeen": "2026-12-13T13:34:10Z",
       "reason": "label does not set appNewVersion"
     },
+    "launchbar": {
+      "firstSeen": "2026-12-13T15:33:29Z",
+      "lastSeen": "2026-12-13T15:33:29Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "libreofficelanguagepackintl": {
       "firstSeen": "2026-11-26T22:34:54Z",
       "lastSeen": "2026-12-13T13:35:12Z",
@@ -504,6 +509,11 @@
       "firstSeen": "2026-12-03T20:40:32Z",
       "lastSeen": "2026-12-13T13:35:20Z",
       "reason": "resolve failed (exit 89)"
+    },
+    "logitechghub": {
+      "firstSeen": "2026-12-13T15:34:19Z",
+      "lastSeen": "2026-12-13T15:34:19Z",
+      "reason": "missing appNewVersion and downloadURL"
     },
     "lsagent": {
       "firstSeen": "2026-11-26T22:35:20Z",
