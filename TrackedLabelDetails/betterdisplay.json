@@ -86,5 +86,16 @@
     "name": "BetterDisplay",
     "timeStamp": "2026-11-24T11:18:16Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "5.4.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/waydabber/BetterDisplay/releases/download/v5.4.1/BetterDisplay-v5.4.1.dmg",
+    "expectedTeamID": "299YSU96J7",
+    "label": "betterdisplay",
+    "name": "BetterDisplay",
+    "timeStamp": "2026-12-13T17:19:11Z",
+    "type": "dmg"
   }
 ]
