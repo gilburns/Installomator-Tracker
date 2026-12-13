@@ -284,5 +284,16 @@
     "name": "Stats",
     "timeStamp": "2026-12-06T14:24:26Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.1.4",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/exelban/stats/releases/download/v3.1.4/Stats.dmg",
+    "expectedTeamID": "RP2S87B72W",
+    "label": "exelbanstats",
+    "name": "Stats",
+    "timeStamp": "2026-12-13T11:27:24Z",
+    "type": "dmg"
   }
 ]
