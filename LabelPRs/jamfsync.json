@@ -1,0 +1,39 @@
+{
+  "label": "jamfsync",
+  "labelFile": "fragments/labels/jamfsync.sh",
+  "pullRequests": [
+    {
+      "number": 3745,
+      "title": "New label: jamfsync",
+      "url": "https://github.com/Installomator/Installomator/pull/3745",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-13T12:18:40Z",
+      "updatedAt": "2026-12-13T12:18:40Z",
+      "baseBranch": "main",
+      "headBranch": "jamfsync-new-label",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "e1e00d50b35292fad3f5de25d9daa741a4737873",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 7,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "jamfsync"
+      ]
+    }
+  ]
+}
