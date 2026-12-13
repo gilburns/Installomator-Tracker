@@ -64,5 +64,16 @@
     "name": "Default Folder X",
     "timeStamp": "2026-12-11T02:35:19Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "6.3.5",
+    "blockingProcesses": [],
+    "downloadURL": "https://www.stclairsoft.com/download/DefaultFolderX-6.3.5.dmg",
+    "expectedTeamID": "7HK42V8R9D",
+    "label": "defaultfolderx",
+    "name": "Default Folder X",
+    "timeStamp": "2026-12-13T21:26:46Z",
+    "type": "dmg"
   }
 ]
