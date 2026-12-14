@@ -130,5 +130,17 @@
     "name": "TencentMeeting",
     "timeStamp": "2026-12-04T06:57:53Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.50.0.440",
+    "blockingProcesses": [],
+    "downloadURL": "https://updatecdn.meeting.qq.com/cos/56832c6f3b6245f9827f9ca0c8c296ec/TencentMeeting_0300000000_3.50.0.440.publish.arm64.officialwebsite.dmg",
+    "downloadURLi386": "https://updatecdn.meeting.qq.com/cos/b290fe4ddc0fee50c5b235ed79e73dbb/TencentMeeting_0300000000_3.50.0.440.publish.x86_64.officialwebsite.dmg",
+    "expectedTeamID": "88L2Q4487U",
+    "label": "tencentmeeting",
+    "name": "TencentMeeting",
+    "timeStamp": "2026-12-14T08:54:56Z",
+    "type": "dmg"
   }
 ]
