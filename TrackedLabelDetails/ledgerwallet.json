@@ -196,5 +196,16 @@
     "name": "Ledger Wallet",
     "timeStamp": "2026-12-09T07:41:47Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.32.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.live.ledger.com/ledger-live-desktop-4.32.1-mac.dmg",
+    "expectedTeamID": "X6LFS5BQKN",
+    "label": "ledgerwallet",
+    "name": "Ledger Wallet",
+    "timeStamp": "2026-12-14T07:46:52Z",
+    "type": "dmg"
   }
 ]
