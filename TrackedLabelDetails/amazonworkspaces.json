@@ -3,11 +3,21 @@
     "appName": "",
     "appNewVersion": "5.33.0.6168",
     "blockingProcesses": [],
-    "downloadURL": "https://d2td7dqidlhjx7.cloudfront.net/prod/global/osx/WorkSpaces.pkg",
     "expectedTeamID": "94KV3E626L",
     "label": "amazonworkspaces",
     "name": "Workspaces",
     "timeStamp": "2026-07-16T18:25:22Z",
+    "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "5.33.1.6190",
+    "blockingProcesses": [],
+    "downloadURL": "https://d2td7dqidlhjx7.cloudfront.net/prod/global/osx/WorkSpaces.pkg",
+    "expectedTeamID": "94KV3E626L",
+    "label": "amazonworkspaces",
+    "name": "Workspaces",
+    "timeStamp": "2026-12-14T16:22:11Z",
     "type": "pkg"
   }
 ]

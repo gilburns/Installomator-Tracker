@@ -1,0 +1,14 @@
+[
+  {
+    "appName": "",
+    "appNewVersion": "7.2.5.90525",
+    "blockingProcesses": [],
+    "downloadURL": "https://cdn.zoom.us/prod/7.2.5.90525/arm64/zoomusInstallerFull.pkg",
+    "downloadURLi386": "https://cdn.zoom.us/prod/7.2.5.90525/zoomusInstallerFull.pkg",
+    "expectedTeamID": "BJ4HAAB9B3",
+    "label": "zoomclient",
+    "name": "zoom.us",
+    "timeStamp": "2026-12-14T16:56:30Z",
+    "type": "pkg"
+  }
+]
