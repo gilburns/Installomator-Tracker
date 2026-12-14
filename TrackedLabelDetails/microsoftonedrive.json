@@ -20,5 +20,16 @@
     "name": "OneDrive",
     "timeStamp": "2026-12-05T02:41:12Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "26.218.1108",
+    "blockingProcesses": [],
+    "downloadURL": "https://oneclient.sfx.ms/Mac/Installers/26.218.1108.0006/universal/OneDrive.pkg",
+    "expectedTeamID": "UBF8T346G9",
+    "label": "microsoftonedrive",
+    "name": "OneDrive",
+    "timeStamp": "2026-12-14T18:40:35Z",
+    "type": "pkg"
   }
 ]

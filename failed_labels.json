@@ -525,6 +525,11 @@
       "lastSeen": "2026-12-14T16:41:32Z",
       "reason": "label does not set appNewVersion"
     },
+    "maxqda26": {
+      "firstSeen": "2026-12-14T18:40:05Z",
+      "lastSeen": "2026-12-14T18:40:05Z",
+      "reason": "missing appNewVersion"
+    },
     "meistertask": {
       "firstSeen": "2026-11-26T22:36:21Z",
       "lastSeen": "2026-12-14T16:42:05Z",
@@ -693,6 +698,11 @@
     "onionshare": {
       "firstSeen": "2026-11-26T22:38:36Z",
       "lastSeen": "2026-12-14T16:44:51Z",
+      "reason": "missing appNewVersion"
+    },
+    "onyx": {
+      "firstSeen": "2026-12-14T18:42:44Z",
+      "lastSeen": "2026-12-14T18:42:44Z",
       "reason": "missing appNewVersion"
     },
     "openeid": {

@@ -13,11 +13,21 @@
     "appName": "",
     "appNewVersion": "3.14.0",
     "blockingProcesses": [],
-    "downloadURL": "https://files.jamfconnect.com/JamfConnect.dmg",
     "expectedTeamID": "483DWKW443",
     "label": "jamfconnectconfiguration",
     "name": "Jamf Connect Configuration",
     "timeStamp": "2026-11-16T17:36:36Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.15.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://files.jamfconnect.com/JamfConnect.dmg",
+    "expectedTeamID": "483DWKW443",
+    "label": "jamfconnectconfiguration",
+    "name": "Jamf Connect Configuration",
+    "timeStamp": "2026-12-14T18:35:20Z",
     "type": "dmg"
   }
 ]
