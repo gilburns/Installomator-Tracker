@@ -12,14 +12,24 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-13T09:13:16Z",
-      "updatedAt": "2026-12-13T09:13:16Z",
+      "updatedAt": "2026-12-14T16:10:36Z",
       "baseBranch": "main",
       "headBranch": "add-snapapp-label",
       "headRepository": "founden-bot/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [],
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-14T16:10:36Z"
+        }
+      ],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "a7067feaa580dfb88576fb294a93e805e63d1c3f",

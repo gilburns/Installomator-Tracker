@@ -12,14 +12,19 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-13T12:11:28Z",
-      "updatedAt": "2026-12-13T12:11:28Z",
+      "updatedAt": "2026-12-14T16:15:50Z",
       "baseBranch": "main",
       "headBranch": "jamfblueshift-new-label",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "gilburns",
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "9141826b7236fcc61a99b3d6b1250f619b7f48cd",

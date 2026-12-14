@@ -12,14 +12,24 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-13T11:46:01Z",
-      "updatedAt": "2026-12-13T11:46:01Z",
+      "updatedAt": "2026-12-14T16:15:09Z",
       "baseBranch": "main",
       "headBranch": "jhc-label",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [],
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-14T16:15:09Z"
+        }
+      ],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "f39eeee5a1cb7f271c2af78a3583d115eb01e20e",
