@@ -351,7 +351,7 @@
     "appName": "",
     "appNewVersion": "12.4.17",
     "timeStamp": "2026-12-10T16:19:56Z",
-    "status": "success",
+    "status": "missing appNewVersion",
     "downloadURL": "https://cdn-downloads.ableton.com/channels/12.4.17/ableton_live_suite_12.4.17_universal.dmg",
     "expectedTeamID": "MWR434WD94",
     "type": "dmg",

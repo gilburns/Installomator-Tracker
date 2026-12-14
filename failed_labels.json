@@ -1,5 +1,10 @@
 {
   "failed": {
+    "abletonlive12suite": {
+      "firstSeen": "2026-12-14T01:28:28Z",
+      "lastSeen": "2026-12-14T01:28:28Z",
+      "reason": "missing appNewVersion"
+    },
     "abstract": {
       "firstSeen": "2026-11-26T22:16:06Z",
       "lastSeen": "2026-12-13T23:17:42Z",
