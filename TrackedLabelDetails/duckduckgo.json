@@ -262,5 +262,16 @@
     "name": "DuckDuckGo",
     "timeStamp": "2026-12-07T02:31:46Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.221.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://staticcdn.duckduckgo.com/macos-desktop-browser/duckduckgo-1.221.0.905.dmg",
+    "expectedTeamID": "HKE973VLUW",
+    "label": "duckduckgo",
+    "name": "DuckDuckGo",
+    "timeStamp": "2026-12-14T02:35:41Z",
+    "type": "dmg"
   }
 ]

@@ -615,6 +615,11 @@
       "lastSeen": "2026-12-13T23:37:17Z",
       "reason": "label does not set appNewVersion"
     },
+    "mkuser": {
+      "firstSeen": "2026-12-14T02:46:35Z",
+      "lastSeen": "2026-12-14T02:46:35Z",
+      "reason": "missing appNewVersion"
+    },
     "mmhmm": {
       "firstSeen": "2026-11-26T22:37:11Z",
       "lastSeen": "2026-12-13T23:37:26Z",
@@ -1054,6 +1059,11 @@
       "firstSeen": "2026-11-26T22:48:42Z",
       "lastSeen": "2026-12-13T23:48:56Z",
       "reason": "label does not set appNewVersion"
+    },
+    "wechat": {
+      "firstSeen": "2026-12-14T02:57:30Z",
+      "lastSeen": "2026-12-14T02:57:30Z",
+      "reason": "missing downloadURL"
     },
     "weprint": {
       "firstSeen": "2026-11-26T22:48:49Z",
