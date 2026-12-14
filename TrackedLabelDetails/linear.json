@@ -45,11 +45,24 @@
       "Linear",
       "Linear Helper"
     ],
-    "downloadURL": "https://releases.linear.app/mac",
     "expectedTeamID": "7VZ2S3V9RV",
     "label": "linear",
     "name": "Linear",
     "timeStamp": "2026-12-04T11:32:04Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.32.10",
+    "blockingProcesses": [
+      "Linear",
+      "Linear Helper"
+    ],
+    "downloadURL": "https://releases.linear.app/mac",
+    "expectedTeamID": "7VZ2S3V9RV",
+    "label": "linear",
+    "name": "Linear",
+    "timeStamp": "2026-12-14T09:43:16Z",
     "type": "dmg"
   }
 ]
