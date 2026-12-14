@@ -240,6 +240,11 @@
       "lastSeen": "2026-12-14T16:29:56Z",
       "reason": "invalid downloadURL"
     },
+    "domzilla-caffeine": {
+      "firstSeen": "2026-12-14T20:26:59Z",
+      "lastSeen": "2026-12-14T20:26:59Z",
+      "reason": "missing appNewVersion"
+    },
     "drift": {
       "firstSeen": "2026-11-26T22:25:35Z",
       "lastSeen": "2026-12-14T16:30:40Z",
@@ -259,6 +264,11 @@
       "firstSeen": "2026-11-26T22:25:53Z",
       "lastSeen": "2026-12-14T16:31:00Z",
       "reason": "label does not set appNewVersion"
+    },
+    "easyfind": {
+      "firstSeen": "2026-12-14T20:27:30Z",
+      "lastSeen": "2026-12-14T20:27:30Z",
+      "reason": "missing appNewVersion and downloadURL"
     },
     "editshare-connect": {
       "firstSeen": "2026-11-26T22:26:35Z",
@@ -439,6 +449,11 @@
       "firstSeen": "2026-11-26T22:31:39Z",
       "lastSeen": "2026-12-14T16:36:19Z",
       "reason": "missing appNewVersion and downloadURL"
+    },
+    "inkscape": {
+      "firstSeen": "2026-12-14T20:32:42Z",
+      "lastSeen": "2026-12-14T20:32:42Z",
+      "reason": "missing appNewVersion"
     },
     "ipvisionconnect": {
       "firstSeen": "2026-11-26T22:32:01Z",
