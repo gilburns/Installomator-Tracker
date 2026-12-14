@@ -315,6 +315,11 @@
       "lastSeen": "2026-12-13T23:28:33Z",
       "reason": "label does not set appNewVersion"
     },
+    "filmlab": {
+      "firstSeen": "2026-12-14T00:57:30Z",
+      "lastSeen": "2026-12-14T00:57:30Z",
+      "reason": "missing appNewVersion"
+    },
     "finalcutprocontent": {
       "firstSeen": "2026-11-26T22:28:39Z",
       "lastSeen": "2026-12-13T23:28:34Z",

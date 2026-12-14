@@ -53,5 +53,16 @@
     "name": "Crisp",
     "timeStamp": "2026-12-02T00:54:13Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.8.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/didriksg/Crisp/releases/download/v1.8.2/Crisp.dmg",
+    "expectedTeamID": "HQHWD6JXX7",
+    "label": "crisp",
+    "name": "Crisp",
+    "timeStamp": "2026-12-14T00:52:51Z",
+    "type": "dmg"
   }
 ]
