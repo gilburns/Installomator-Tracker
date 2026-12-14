@@ -12,14 +12,24 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-13T12:30:21Z",
-      "updatedAt": "2026-12-13T12:30:21Z",
+      "updatedAt": "2026-12-14T20:26:58Z",
       "baseBranch": "main",
       "headBranch": "openvideodownloader-new-label",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [],
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-14T20:26:58Z"
+        }
+      ],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "f6ab3aae0d9b1646a175da492c958a34a3b3c046",
