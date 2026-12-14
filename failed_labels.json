@@ -140,6 +140,11 @@
       "lastSeen": "2026-12-14T09:28:42Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blackmagicdesktopvideo": {
+      "firstSeen": "2026-12-14T10:23:36Z",
+      "lastSeen": "2026-12-14T10:23:36Z",
+      "reason": "missing appNewVersion"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2026-12-14T09:29:02Z",
@@ -324,6 +329,21 @@
       "firstSeen": "2026-11-26T22:28:39Z",
       "lastSeen": "2026-12-14T09:36:47Z",
       "reason": "label does not set appNewVersion"
+    },
+    "finaldraft11": {
+      "firstSeen": "2026-12-14T10:31:17Z",
+      "lastSeen": "2026-12-14T10:31:17Z",
+      "reason": "missing appNewVersion"
+    },
+    "finaldraft12": {
+      "firstSeen": "2026-12-14T10:31:18Z",
+      "lastSeen": "2026-12-14T10:31:18Z",
+      "reason": "missing appNewVersion"
+    },
+    "finaldraft13": {
+      "firstSeen": "2026-12-14T10:31:18Z",
+      "lastSeen": "2026-12-14T10:31:18Z",
+      "reason": "missing appNewVersion"
     },
     "fontexplorer": {
       "firstSeen": "2026-11-26T22:29:13Z",
@@ -944,6 +964,11 @@
       "firstSeen": "2026-11-26T22:44:42Z",
       "lastSeen": "2026-12-14T09:53:18Z",
       "reason": "missing appNewVersion and downloadURL"
+    },
+    "teamviewerqs": {
+      "firstSeen": "2026-12-14T10:47:31Z",
+      "lastSeen": "2026-12-14T10:47:31Z",
+      "reason": "missing appNewVersion"
     },
     "teamviewerqscustom": {
       "firstSeen": "2026-11-26T22:44:44Z",
