@@ -75,5 +75,16 @@
     "name": "Comfy Desktop",
     "timeStamp": "2026-12-08T04:26:30Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.3.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.todesktop.com/241012ess7yxs0e/Comfy%20Desktop%201.3.0%20-%20Build%20261215j6adxhuvh-arm64.dmg",
+    "expectedTeamID": "6FXBT88W8J",
+    "label": "comfyui",
+    "name": "Comfy Desktop",
+    "timeStamp": "2026-12-15T23:25:37Z",
+    "type": "dmg"
   }
 ]
