@@ -42,5 +42,16 @@
     "name": "Triad",
     "timeStamp": "2026-11-03T05:23:19Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.8.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.creativeforce.io/released-files.042024/prod/triad/mac/Triad-4.8.0-mac.pkg",
+    "expectedTeamID": "Y5K3N5Y6PY",
+    "label": "creativeforcetriad",
+    "name": "Triad",
+    "timeStamp": "2026-12-15T05:29:56Z",
+    "type": "pkg"
   }
 ]
