@@ -78,5 +78,21 @@
     "name": "DaVinci Resolve Studio",
     "timeStamp": "2026-12-15T02:34:02Z",
     "type": "pkgInDmgInZip"
+  },
+  {
+    "appName": "DaVinci Resolve/DaVinci Resolve.app",
+    "appNewVersion": "21.2.2",
+    "blockingProcesses": [
+      "Resolve",
+      "DaVinci Control Panels Setup",
+      "DaVinci Remote Monitor",
+      "Fairlight Studio Utility"
+    ],
+    "downloadURL": "https://sw.blackmagicdesign.com/DaVinciResolve/v21.2.2/DaVinci_Resolve_Studio_21.2.2_Mac.zip?Key-Pair-Id=APKAJTKA3ZJMJRQITVEA&Signature=Fy438WESkn6JYqZhZMg6GyhkQkFIfbEVIzYTH76VYp9t87rBaTwCu+FM1Kzv9gaGbIKDk1L47NjSX0+8ODk47WfXV2w+RyoEK7vBEJdPOj9AB5NwJv2DU9Vn40MsrtTsSLvzHVvgRqK4WFFGujrhhrfPFaB+Vtnquk7oZHDCRMsruv7JYsvnFYca6tjcNO38OYn+FlH+3eDzKAGnt7wI4MfMLMHsoylSdrCpSmrL6H0H/LtLlixsWjkjiuri+2MM6DgRfWay7OWFsLN9deyuv6A3GguJ43Kl0QTKuzdCCBpFLind57XwOtN62wOBoi18jbuDjm7rL1yk0YuBKgJMHg==&Expires=1797334380",
+    "expectedTeamID": "9ZGFBWLSYP",
+    "label": "davinciresolvestudio",
+    "name": "DaVinci Resolve Studio",
+    "timeStamp": "2026-12-15T08:33:00Z",
+    "type": "pkgInDmgInZip"
   }
 ]

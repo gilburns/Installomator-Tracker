@@ -310,5 +310,18 @@
     "name": "draw.io",
     "timeStamp": "2026-12-03T11:31:47Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "32.8.8",
+    "blockingProcesses": [
+      "draw.io"
+    ],
+    "downloadURL": "https://github.com/jgraph/drawio-desktop/releases/download/v32.8.8/draw.io-universal-32.8.8.dmg",
+    "expectedTeamID": "UZEUFB4N53",
+    "label": "drawio",
+    "name": "draw.io",
+    "timeStamp": "2026-12-15T08:34:12Z",
+    "type": "dmg"
   }
 ]
