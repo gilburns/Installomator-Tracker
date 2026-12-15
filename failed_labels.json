@@ -240,6 +240,11 @@
       "lastSeen": "2026-12-15T12:43:12Z",
       "reason": "invalid downloadURL"
     },
+    "doctolib": {
+      "firstSeen": "2026-12-15T14:30:26Z",
+      "lastSeen": "2026-12-15T14:30:26Z",
+      "reason": "missing appNewVersion"
+    },
     "drift": {
       "firstSeen": "2026-11-26T22:25:35Z",
       "lastSeen": "2026-12-15T12:43:51Z",
@@ -1109,6 +1114,11 @@
       "firstSeen": "2026-11-26T22:49:41Z",
       "lastSeen": "2026-12-15T13:14:13Z",
       "reason": "label does not set appNewVersion"
+    },
+    "xeroxworkcentre7800": {
+      "firstSeen": "2026-12-15T14:57:47Z",
+      "lastSeen": "2026-12-15T14:57:47Z",
+      "reason": "missing appNewVersion and downloadURL"
     },
     "zappy": {
       "firstSeen": "2026-11-26T22:49:52Z",

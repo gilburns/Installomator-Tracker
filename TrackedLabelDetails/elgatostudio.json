@@ -9,5 +9,16 @@
     "name": "Elgato Studio",
     "timeStamp": "2026-12-04T01:11:05Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.1.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://edge.elgato.com/egc/macos/estm/release/ElgatoStudio-2.1.0.2482.dmg",
+    "expectedTeamID": "Y93VXCB8Q5",
+    "label": "elgatostudio",
+    "name": "Elgato Studio",
+    "timeStamp": "2026-12-15T14:31:55Z",
+    "type": "dmg"
   }
 ]
