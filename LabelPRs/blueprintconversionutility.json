@@ -12,14 +12,24 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-15T11:03:33Z",
-      "updatedAt": "2026-12-15T11:03:33Z",
+      "updatedAt": "2026-12-15T17:12:43Z",
       "baseBranch": "main",
       "headBranch": "blueprintconversionutility-new-label",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [],
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-15T17:12:43Z"
+        }
+      ],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "df2b7f8238c1586b4b71cd7be194cb2dc85f903c",

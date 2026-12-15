@@ -12,19 +12,19 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-14T17:03:04Z",
-      "updatedAt": "2026-12-15T13:04:52Z",
+      "updatedAt": "2026-12-15T16:08:42Z",
       "baseBranch": "main",
       "headBranch": "eposconnect-fix",
       "headRepository": "guy-tallon/Installomator",
       "prLabels": [
         "application"
       ],
-      "reviewDecision": "CHANGES_REQUESTED",
+      "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [
         {
           "reviewer": "uurazzle",
-          "state": "CHANGES_REQUESTED",
-          "submittedAt": "2026-12-14T20:44:18Z"
+          "state": "APPROVED",
+          "submittedAt": "2026-12-15T16:08:41Z"
         }
       ],
       "requestedReviewers": [
