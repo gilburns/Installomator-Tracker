@@ -442,5 +442,17 @@
     "name": "Devin",
     "timeStamp": "2026-12-14T18:28:39Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.17.21",
+    "blockingProcesses": [],
+    "downloadURL": "https://windsurf-stable.codeiumdata.com/darwin-arm64-dmg/stable/9dee895f488dfc2c5828f933784b48cf246316a5-b75b17258767d2e640ed816ed67d2ef4/Devin-darwin-arm64-3.17.21.dmg",
+    "downloadURLi386": "https://windsurf-stable.codeiumdata.com/darwin-x64-dmg/stable/9dee895f488dfc2c5828f933784b48cf246316a5-b75b17258767d2e640ed816ed67d2ef4/Devin-darwin-x64-3.17.21.dmg",
+    "expectedTeamID": "83Z2LHX6XW",
+    "label": "devin",
+    "name": "Devin",
+    "timeStamp": "2026-12-15T22:27:06Z",
+    "type": "dmg"
   }
 ]

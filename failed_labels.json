@@ -170,6 +170,11 @@
       "lastSeen": "2026-12-15T18:27:46Z",
       "reason": "missing appNewVersion"
     },
+    "capcut": {
+      "firstSeen": "2026-12-15T22:22:47Z",
+      "lastSeen": "2026-12-15T22:22:47Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "cardpresso": {
       "firstSeen": "2026-11-26T22:19:53Z",
       "lastSeen": "2026-12-15T18:28:11Z",
@@ -509,6 +514,11 @@
       "firstSeen": "2026-11-26T22:33:58Z",
       "lastSeen": "2026-12-15T18:42:24Z",
       "reason": "label does not set appNewVersion"
+    },
+    "lgcalibrationstudio": {
+      "firstSeen": "2026-12-15T22:37:59Z",
+      "lastSeen": "2026-12-15T22:37:59Z",
+      "reason": "missing appNewVersion"
     },
     "libreofficelanguagepackintl": {
       "firstSeen": "2026-11-26T22:34:54Z",
