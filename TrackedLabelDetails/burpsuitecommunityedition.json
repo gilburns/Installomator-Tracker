@@ -214,5 +214,17 @@
     "name": "Burp Suite Community Edition",
     "timeStamp": "2026-12-11T16:25:06Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2026.12.3",
+    "blockingProcesses": [],
+    "downloadURL": "https://portswigger.net/burp/releases/download?product=community&version&=2026.12.3&type=macosarm64",
+    "downloadURLi386": "https://portswigger.net/burp/releases/download?product=community&version&=2026.12.3&type=macosx",
+    "expectedTeamID": "N82YM748DZ",
+    "label": "burpsuitecommunityedition",
+    "name": "Burp Suite Community Edition",
+    "timeStamp": "2026-12-15T12:38:05Z",
+    "type": "dmg"
   }
 ]

@@ -86,5 +86,16 @@
     "name": "Tower",
     "timeStamp": "2026-11-25T09:47:35Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "18.6",
+    "blockingProcesses": [],
+    "downloadURL": "https://www.git-tower.com/apps/tower3-mac/573-b4b7f6f9/Tower-18.6-573.zip",
+    "expectedTeamID": "UN97WY764J",
+    "label": "tower",
+    "name": "Tower",
+    "timeStamp": "2026-12-15T13:09:29Z",
+    "type": "zip"
   }
 ]

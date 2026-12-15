@@ -31,5 +31,16 @@
     "name": "Thaw",
     "timeStamp": "2026-12-12T02:52:12Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.0.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/thaw-app/Thaw/releases/download/3.0.1/Thaw_3.0.1.zip",
+    "expectedTeamID": "456BPWQ6U5",
+    "label": "thaw",
+    "name": "Thaw",
+    "timeStamp": "2026-12-15T13:06:30Z",
+    "type": "zip"
   }
 ]
