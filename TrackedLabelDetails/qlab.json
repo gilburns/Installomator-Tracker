@@ -23,11 +23,21 @@
     "appName": "",
     "appNewVersion": "5.6.5",
     "blockingProcesses": [],
-    "downloadURL": "https://downloads.qlab.app/downloads/QLab.dmg",
     "expectedTeamID": "7672N4CCJM",
     "label": "qlab",
     "name": "QLab",
     "timeStamp": "2026-10-28T18:34:48Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "5.6.6",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.qlab.app/downloads/QLab.dmg",
+    "expectedTeamID": "7672N4CCJM",
+    "label": "qlab",
+    "name": "QLab",
+    "timeStamp": "2026-12-15T21:48:08Z",
     "type": "dmg"
   }
 ]

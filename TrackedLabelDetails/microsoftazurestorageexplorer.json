@@ -58,5 +58,17 @@
     "name": "Microsoft Azure Storage Explorer",
     "timeStamp": "2026-11-06T22:31:28Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.48.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.48.0/StorageExplorer-darwin-arm64.zip",
+    "downloadURLi386": "https://github.com/microsoft/AzureStorageExplorer/releases/download/v1.48.0/StorageExplorer-darwin-x64.zip",
+    "expectedTeamID": "UBF8T346G9",
+    "label": "microsoftazurestorageexplorer",
+    "name": "Microsoft Azure Storage Explorer",
+    "timeStamp": "2026-12-15T21:42:37Z",
+    "type": "zip"
   }
 ]
