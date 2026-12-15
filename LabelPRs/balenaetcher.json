@@ -1,0 +1,39 @@
+{
+  "label": "balenaetcher",
+  "labelFile": "fragments/labels/balenaetcher.sh",
+  "pullRequests": [
+    {
+      "number": 3753,
+      "title": "balenaetcher: fix label for Etcher v2 (renamed DMG assets and app bundle)",
+      "url": "https://github.com/Installomator/Installomator/pull/3753",
+      "author": {
+        "login": "northalpha",
+        "url": "https://github.com/northalpha"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-15T11:06:05Z",
+      "updatedAt": "2026-12-15T11:06:05Z",
+      "baseBranch": "main",
+      "headBranch": "fix/balenaetcher",
+      "headRepository": "northalpha/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "a1db2e22899851781297353333de84545d6845ba",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 3,
+        "deletions": 2
+      },
+      "labelsInPR": [
+        "balenaetcher"
+      ]
+    }
+  ]
+}
