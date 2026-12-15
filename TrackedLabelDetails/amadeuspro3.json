@@ -13,11 +13,21 @@
     "appName": "",
     "appNewVersion": "3.0.4",
     "blockingProcesses": [],
-    "downloadURL": "https://s3.amazonaws.com/HairerSoftPublic/AmadeusPro3/AmadeusPro.zip",
     "expectedTeamID": "FWDH9W45C2",
     "label": "amadeuspro3",
     "name": "Amadeus Pro 3",
     "timeStamp": "2026-11-04T13:17:31Z",
+    "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.0.5",
+    "blockingProcesses": [],
+    "downloadURL": "https://s3.amazonaws.com/HairerSoftPublic/AmadeusPro3/AmadeusPro.zip",
+    "expectedTeamID": "FWDH9W45C2",
+    "label": "amadeuspro3",
+    "name": "Amadeus Pro 3",
+    "timeStamp": "2026-12-15T15:21:22Z",
     "type": "zip"
   }
 ]

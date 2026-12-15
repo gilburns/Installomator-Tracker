@@ -15,11 +15,23 @@
     "blockingProcesses": [
       "NONE"
     ],
-    "downloadURL": "https://twocanoes-software-updates.s3.amazonaws.com/XCreds.pkg",
     "expectedTeamID": "UXP6YEHSPW",
     "label": "xcreds",
     "name": "XCreds",
     "timeStamp": "2026-12-03T18:03:18Z",
+    "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "5.11",
+    "blockingProcesses": [
+      "NONE"
+    ],
+    "downloadURL": "https://twocanoes-software-updates.s3.amazonaws.com/XCreds.pkg",
+    "expectedTeamID": "UXP6YEHSPW",
+    "label": "xcreds",
+    "name": "XCreds",
+    "timeStamp": "2026-12-15T15:58:00Z",
     "type": "pkg"
   }
 ]

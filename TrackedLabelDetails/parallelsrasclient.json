@@ -31,5 +31,16 @@
     "name": "Parallels Client",
     "timeStamp": "2026-10-29T18:25:02Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "22.0.28280",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.parallels.com/ras/v22/22.0.1.28280/RasClient-Mac-Notarized-22.0.1-28280.pkg",
+    "expectedTeamID": "4C6364ACXT",
+    "label": "parallelsrasclient",
+    "name": "Parallels Client",
+    "timeStamp": "2026-12-15T15:45:18Z",
+    "type": "pkg"
   }
 ]
