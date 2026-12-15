@@ -46,5 +46,17 @@
     "name": "Phoenix Code",
     "timeStamp": "2026-10-28T18:33:44Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "5.5.13",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/phcode-dev/phoenix-desktop/releases/download/prod-app-v5.5.13/Phoenix.Code_5.5.13_aarch64.dmg",
+    "downloadURLi386": "https://github.com/phcode-dev/phoenix-desktop/releases/download/prod-app-v5.5.13/Phoenix.Code_5.5.13_x64.dmg",
+    "expectedTeamID": "8F632A866K",
+    "label": "phoenixcode",
+    "name": "Phoenix Code",
+    "timeStamp": "2026-12-15T17:15:27Z",
+    "type": "dmg"
   }
 ]
