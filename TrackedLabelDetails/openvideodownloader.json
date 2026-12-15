@@ -1,0 +1,14 @@
+[
+  {
+    "appName": "",
+    "appNewVersion": "3.2.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/jely2002/youtube-dl-gui/releases/download/app-v3.2.1/Open.Video.Downloader_3.2.1_aarch64.dmg",
+    "downloadURLi386": "https://github.com/jely2002/youtube-dl-gui/releases/download/app-v3.2.1/Open.Video.Downloader_3.2.1_x64.dmg",
+    "expectedTeamID": "4YH4NYX6B6",
+    "label": "openvideodownloader",
+    "name": "Open Video Downloader",
+    "timeStamp": "2026-12-15T02:49:17Z",
+    "type": "dmg"
+  }
+]

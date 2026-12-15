@@ -54,5 +54,19 @@
     "name": "Blackmagic ATEM Switchers",
     "timeStamp": "2026-12-02T03:28:49Z",
     "type": "pkgInDmgInZip"
+  },
+  {
+    "appName": "/Blackmagic ATEM Switchers/ATEM Software Control.app",
+    "appNewVersion": "21.2.2",
+    "blockingProcesses": [
+      "ATEM Setup",
+      "ATEM Software Control"
+    ],
+    "downloadURL": "https://sw.blackmagicdesign.com/DaVinciResolve/v21.2.2/DaVinci_Resolve_Studio_21.2.2_Mac.zip?Key-Pair-Id=APKAJTKA3ZJMJRQITVEA&Signature=Q9EqLzs9O5iDbWp7i8DllnVSpZ97Rap0zCfTjD9msTwNFHRmvcvxob4yoXDvtzb+PhA+IbtJ+LHxpTj2u4JxBu09MKzEF+7yfsQeWe+QD/HW9nm6q3ilBwGMuym2wA/H9WOccWrtqlq2Z4edZizzgjAZR2IXoAoSFFGEtX5zytEWQ2KrjgJNYdPFvk1tVJVDBFi1ARrxWSKkPwnqj/20AOebz9yQ2Fma/Uh97Se+1/fwAKZWrPAd0Ddb/G478nTPCVr6Lm6R+mFEOCS6cc4/rZ5kdKUddt8IDhqIRFC03o3xKz0C55nqrJZnbt4VFbCEgVLEksCq0SNPWwNIUoDn7w==&Expires=1797312543",
+    "expectedTeamID": "9ZGFBWLSYP",
+    "label": "blackmagicatemswitchers",
+    "name": "Blackmagic ATEM Switchers",
+    "timeStamp": "2026-12-15T02:29:03Z",
+    "type": "pkgInDmgInZip"
   }
 ]

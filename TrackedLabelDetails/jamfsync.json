@@ -1,0 +1,13 @@
+[
+  {
+    "appName": "",
+    "appNewVersion": "1.5.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/jamf/JamfSync/releases/download/1.5.2/Jamf.Sync.app.zip",
+    "expectedTeamID": "483DWKW443",
+    "label": "jamfsync",
+    "name": "Jamf Sync",
+    "timeStamp": "2026-12-15T02:42:24Z",
+    "type": "zip"
+  }
+]

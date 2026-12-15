@@ -370,5 +370,16 @@
     "name": "Notion",
     "timeStamp": "2026-12-05T05:36:28Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "7.48.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://desktop-release.notion-static.com/Notion-7.48.0-universal.dmg",
+    "expectedTeamID": "LBQJ96FQ8D",
+    "label": "notion",
+    "name": "Notion",
+    "timeStamp": "2026-12-15T02:48:27Z",
+    "type": "dmg"
   }
 ]
