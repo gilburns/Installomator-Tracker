@@ -1,0 +1,39 @@
+{
+  "label": "pdfcraft",
+  "labelFile": "fragments/labels/pdfcraft.sh",
+  "pullRequests": [
+    {
+      "number": 3755,
+      "title": "Add pdfcraft label",
+      "url": "https://github.com/Installomator/Installomator/pull/3755",
+      "author": {
+        "login": "froggtech",
+        "url": "https://github.com/froggtech"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-15T20:12:53Z",
+      "updatedAt": "2026-12-15T20:12:53Z",
+      "baseBranch": "main",
+      "headBranch": "add-pdfcraft-label",
+      "headRepository": "froggtech/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "ef899fd2119bb95d186b3840dc5fb547a89347da",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 7,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "pdfcraft"
+      ]
+    }
+  ]
+}
