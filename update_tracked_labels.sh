@@ -131,10 +131,19 @@ runLabelWithTimeout() {
 # the host should be ("http://IriunWebcam-2.9.1.pkg/"). That second one is a
 # syntactically valid hostname, so a host whose last label is an installer
 # file extension is rejected too.
+#
+# A URL that is only a host ("https://github.com" or "https://github.com/")
+# is rejected as well. downloadURLFromGit builds one when its asset lookup
+# comes back empty ("https://github.com$(...)"), and no host root is ever a
+# download. A host followed directly by a query string
+# ("https://download.deon.de?action=2&...") is still accepted.
 isValidDownloadURL() {
-    local url="$1" authority host tld
+    local url="$1" authority host tld rest
     [[ "$url" =~ '^[Hh][Tt][Tt][Pp][Ss]?://([^/?#]+)' ]] || return 1
     authority="${match[1]}"
+    rest="${url[${#MATCH}+1,-1]}"
+    rest="${rest%%\#*}"            # a fragment never reaches the server
+    [[ -z "$rest" || "$rest" == "/" ]] && return 1
     authority="${authority##*@}"   # drop any user:pass@
     host="${authority%%:*}"        # drop any :port
     [[ -n "$host" ]] || return 1
@@ -165,6 +174,22 @@ downloadURLStatus() {
 # IP), and failing a label over that would hide versions that still resolve.
 isDownloadURLNotFound() { # $1 status code
     [[ "$1" == 404 || "$1" == 410 ]]
+}
+
+# True if $1 could be a version number. process_label.sh already blanks
+# values with newlines, URLs or query strings; this catches the other junk a
+# broken scrape leaves: no digit at all ("h.t.t", "and", "agent",
+# "portal/mac"), a leading dot from a cut-off number (".0.1.0"), HTML
+# ("<a href=...>"), or a leaked HTTP header ("location: /nova/Nova%2014.1.zip").
+# Clients compare this value against installed versions, so it's safer to
+# fail the label than to publish something that isn't a version.
+isPlausibleVersion() { # $1 version
+    local v="$1"
+    [[ "$v" == *[0-9]* ]] || return 1
+    [[ "$v" == .* ]] && return 1
+    [[ "$v" == *[\<\>]* ]] && return 1
+    [[ "$v" =~ '^[A-Za-z-]+:[[:space:]]' ]] && return 1
+    return 0
 }
 
 # A label counts as "dual arch" if it calls $(arch) or $(/usr/bin/arch) at
@@ -198,15 +223,27 @@ computeLabelsHash() {
 }
 
 # Writes label_status.csv and label_status.json: one record per label in
-# Labels/ with its most recent tracked name/appName/appNewVersion/timeStamp,
-# and a status holding either "success" or the failed_labels.json reason.
-# The JSON additionally carries the latest entry's downloadURL,
-# downloadURLi386 (only when the label sets one), expectedTeamID and type,
-# followed by the label's other settings (appCustomVersion, CLIArguments,
-# blockingProcesses, ...). Those aren't kept in TrackedLabelDetails, so they
-# come from this run's output when the label resolved, otherwise from the
-# previous label_status.json, so skipped or failing labels keep their last
-# known values.
+# Labels/ with its current name/appName/appNewVersion and a status holding
+# either "success" or the failed_labels.json reason.
+#
+# label_status.json is {schemaVersion, generatedAt, labels: [...]}. Each
+# record carries the label's current values: this run's output when the
+# label resolved, otherwise the record from the previous label_status.json,
+# so skipped or failing labels keep their last known values. (Never the
+# newest-first-seen entry in TrackedLabelDetails: a version that was already
+# seen once isn't appended again, so after a one-off mis-scrape the history's
+# newest entry can stay wrong long after the label resolves correctly.)
+# Alongside the label's settings, each record has:
+#   timeStamp           when the current appNewVersion was first seen
+#   checkedAt           when the label last resolved successfully
+#   labelSHA256         SHA-256 of the label file that produced these values,
+#                       so a client can tell whether its own copy matches
+#   downloadURLi386, appNameI386, appNewVersionI386, i386Error
+#                       Intel values, only when they differ (see the main loop)
+#   signedURL           true when a download URL carries an expiring signature
+#   osVersionDependent  true when the label checks the macOS version, so its
+#                       values (resolved as macOS 27.2) may not suit older Macs
+#
 # Built from what's on disk rather than from this run's loop, since skipped
 # (known-broken) labels are never resolved in a run but still belong in the
 # snapshot - and so a --label run leaves it consistent with
@@ -214,8 +251,10 @@ computeLabelsHash() {
 # literal name=/appName=/type=/expectedTeamID= assignments in the label file,
 # when there is one.
 generateStatusFiles() {
-    local metaFile tmpJSON tmpCSV
+    local metaFile hashFile osDepFile tmpJSON tmpCSV
     metaFile=$(mktemp)
+    hashFile=$(mktemp)
+    osDepFile=$(mktemp)
     tmpJSON=$(mktemp)
     tmpCSV=$(mktemp)
 
@@ -238,6 +277,20 @@ generateStatusFiles() {
         END { emit() }
     ' "$LABELS_DIR"/*.sh(N) > "$metaFile"
 
+    # label<TAB>sha256 for every label file.
+    local labelFile
+    for labelFile in "$LABELS_DIR"/*.sh(N); do
+        printf '%s\t%s\n' "${labelFile:t:r}" "$(shasum -a 256 "$labelFile" | awk '{print $1}')"
+    done > "$hashFile"
+
+    # Labels that check the macOS version (installedOSversion, sw_vers or
+    # is-at-least) outside a comment, one per line.
+    awk '
+        FNR == 1 { label = FILENAME; sub(/.*\//, "", label); sub(/\.sh$/, "", label) }
+        /^[[:space:]]*#/ { next }
+        /installedOSversion|sw_vers|is-at-least/ && !(label in seen) { seen[label] = 1; print label }
+    ' "$LABELS_DIR"/*.sh(N) > "$osDepFile"
+
     local failedJSON='{}'
     [[ -f "$FAILED_LABELS_FILE" ]] && failedJSON=$(jq -c '.failed // {}' "$FAILED_LABELS_FILE")
 
@@ -245,46 +298,70 @@ generateStatusFiles() {
     local prevStatusFile=/dev/null
     [[ -f "$STATUS_JSON_FILE" ]] && prevStatusFile="$STATUS_JSON_FILE"
 
-    jq -n --rawfile meta "$metaFile" --argjson failed "$failedJSON" \
+    jq -n --rawfile meta "$metaFile" --rawfile hashes "$hashFile" --rawfile osDep "$osDepFile" \
+        --argjson failed "$failedJSON" --arg now "$(/bin/date -u +"%Y-%m-%dT%H:%M:%SZ")" \
         --slurpfile run "$RUN_DETAILS_FILE" --slurpfile prev "$prevStatusFile" '
         def pick($tv; $fallback): if ($tv // "") != "" then $tv else $fallback end;
+        # Same parameters process_label.sh treats as an expiring signature.
+        def signed: test("[?&](sig|se|skoid|jwt|token|__token__|__gda__|hdnea|Signature|Expires|Key-Pair-Id|GoogleAccessId|AuthParam|X-Amz-[A-Za-z]+|X-Goog-[A-Za-z]+)=");
         ($run | map({(.label): .}) | add // {}) as $runDetails
-        | (($prev[0] // []) | map({(.label): .}) | add // {}) as $prevDetails
+        # The previous snapshot is a bare array before schemaVersion 2.
+        | (($prev[0] // []) | if type == "object" then (.labels // []) else . end
+           | map({(.label): .}) | add // {}) as $prevDetails
+        | ($hashes | split("\n") | map(select(. != "") | split("\t") | {(.[0]): .[1]}) | add // {}) as $labelHashes
+        | ($osDep | split("\n") | map(select(. != "") | {(.): true}) | add // {}) as $osDependent
         |
         (reduce inputs as $t ({};
-            . + {(input_filename | sub(".*/"; "") | sub("\\.json$"; "")): ($t | sort_by(.timeStamp) | last)}
+            . + {(input_filename | sub(".*/"; "") | sub("\\.json$"; "")): ($t | sort_by(.timeStamp))}
         )) as $tracked
-        | [ $meta | split("\n")[] | select(. != "") | split("\t") as [$label, $name, $appName, $type, $teamID]
-            | ($tracked[$label] // {}) as $t
-            | {
-                label: $label,
-                name: pick($t.name; $name),
-                appName: pick($t.appName; $appName),
-                appNewVersion: ($t.appNewVersion // ""),
-                timeStamp: ($t.timeStamp // ""),
-                status: (if $failed[$label] then $failed[$label].reason
-                         elif $t.appNewVersion then "success"
-                         else "not yet tracked" end),
-                downloadURL: ($t.downloadURL // "")
-              }
-            + (if ($t.downloadURLi386 // "") != "" then {downloadURLi386: $t.downloadURLi386} else {} end)
-            + {
-                expectedTeamID: pick($t.expectedTeamID; $teamID),
-                type: pick($t.type; $type)
-              }
-            # The other label settings, after the fields above so their
-            # order stays the same.
-            + (($runDetails[$label] // $prevDetails[$label] // $t)
-               | del(.label, .name, .appName, .appNewVersion, .timeStamp, .status,
-                     .downloadURL, .downloadURLi386, .expectedTeamID, .type))
-          ]
+        | {
+            schemaVersion: 2,
+            generatedAt: $now,
+            labels: [ $meta | split("\n")[] | select(. != "") | split("\t") as [$label, $name, $appName, $type, $teamID]
+                | ($runDetails[$label]) as $r
+                | ($prevDetails[$label]) as $p
+                | ($tracked[$label] // []) as $hist
+                | ($r // $p // ($hist | last) // {}) as $cur
+                | ($cur.appNewVersion // "") as $version
+                | ([$cur.downloadURL, $cur.downloadURLi386] | map(select((. // "") != "")) | any(signed)) as $isSigned
+                | {
+                    label: $label,
+                    name: pick($cur.name; $name),
+                    appName: pick($cur.appName; $appName),
+                    appNewVersion: $version,
+                    timeStamp: (([$hist[] | select(.appNewVersion == $version)] | first | .timeStamp) // $cur.timeStamp // ""),
+                    checkedAt: (if $r then $r.timeStamp elif $p then ($p.checkedAt // "") else "" end),
+                    status: (if $failed[$label] then $failed[$label].reason
+                             elif $version != "" then "success"
+                             else "not yet tracked" end),
+                    labelSHA256: (if $r then ($labelHashes[$label] // "") elif $p then ($p.labelSHA256 // "") else "" end),
+                    downloadURL: ($cur.downloadURL // "")
+                  }
+                + (if ($cur.downloadURLi386 // "") != "" then {downloadURLi386: $cur.downloadURLi386} else {} end)
+                + (if $cur | has("appNameI386") then {appNameI386: $cur.appNameI386} else {} end)
+                + (if ($cur.appNewVersionI386 // "") != "" then {appNewVersionI386: $cur.appNewVersionI386} else {} end)
+                + (if ($cur.i386Error // "") != "" then {i386Error: $cur.i386Error} else {} end)
+                + (if $isSigned then {signedURL: true} else {} end)
+                + (if $osDependent[$label] then {osVersionDependent: true} else {} end)
+                + {
+                    expectedTeamID: pick($cur.expectedTeamID; $teamID),
+                    type: pick($cur.type; $type)
+                  }
+                # The other label settings, after the fields above so their
+                # order stays the same.
+                + ($cur
+                   | del(.label, .name, .appName, .appNewVersion, .timeStamp, .checkedAt, .status,
+                         .labelSHA256, .downloadURL, .downloadURLi386, .appNameI386, .appNewVersionI386,
+                         .i386Error, .signedURL, .osVersionDependent, .expectedTeamID, .type))
+              ]
+          }
     ' "$TRACKED_DIR"/*.json(N) > "$tmpJSON" || jqStatus=$?
-    rm -f "$metaFile"
+    rm -f "$metaFile" "$hashFile" "$osDepFile"
 
     if [[ $jqStatus -eq 0 ]]; then
         jq -r '
             (["label", "name", "appName", "appNewVersion", "timeStamp", "status"] as $cols
-             | $cols, (.[] | [.[$cols[]]]))
+             | $cols, (.labels[] | [.[$cols[]]]))
             | @csv
         ' "$tmpJSON" > "$tmpCSV" || jqStatus=$?
     fi
@@ -439,6 +516,13 @@ for labelFile in "${labelFiles[@]}"; do
         continue
     fi
 
+    if ! isPlausibleVersion "$appNewVersion"; then
+        echo "[$label] FAILED: invalid appNewVersion '$appNewVersion'" >&2
+        recordFailure "$label" "invalid appNewVersion"
+        failCount=$((failCount + 1))
+        continue
+    fi
+
     if ! isValidDownloadURL "$downloadURL"; then
         echo "[$label] FAILED: invalid downloadURL '$downloadURL'" >&2
         recordFailure "$label" "invalid downloadURL"
@@ -463,7 +547,11 @@ for labelFile in "${labelFiles[@]}"; do
 
     # This run resolved the label natively (arm64 on the Apple Silicon hosts
     # this is expected to run on). If the label also branches on arch, do a
-    # second pass under Rosetta to capture the Intel downloadURL alongside it.
+    # second pass under Rosetta to capture the Intel values alongside it:
+    # downloadURLi386, plus appNameI386 and appNewVersionI386 when the Intel
+    # appName or version differs from the arm64 one. When the Intel pass
+    # fails, i386Error records why (a label that requires Apple silicon exits
+    # here), so a client on an Intel Mac knows not to use the arm64 values.
     if isDualArchLabel "$labelFile"; then
         log "[$label] dual-arch label, resolving x86_64/i386 variant..."
         i386OutFile=$(mktemp)
@@ -472,7 +560,38 @@ for labelFile in "${labelFiles[@]}"; do
         i386JsonOutput=$(<"$i386OutFile")
         rm -f "$i386OutFile"
 
-        if [[ $i386ExitStatus -eq 0 && -n "$i386JsonOutput" ]] && printf '%s\n' "$i386JsonOutput" | jq empty >/dev/null 2>&1; then
+        i386Error=""
+        if [[ $i386ExitStatus -eq 142 ]]; then
+            i386Error="timed out after ${TIMEOUT_SECS}s"
+        elif [[ $i386ExitStatus -ne 0 ]]; then
+            i386Error="resolve failed (exit $i386ExitStatus)"
+        elif [[ -z "$i386JsonOutput" ]]; then
+            i386Error="label exited without a result (exit 0)"
+        elif ! printf '%s\n' "$i386JsonOutput" | jq empty >/dev/null 2>&1; then
+            i386Error="invalid JSON output"
+        else
+            appNewVersionI386=$(printf '%s\n' "$i386JsonOutput" | jq -r '.appNewVersion // empty')
+            if [[ -z "$appNewVersionI386" ]]; then
+                i386Error="missing appNewVersion"
+            elif ! isPlausibleVersion "$appNewVersionI386"; then
+                i386Error="invalid appNewVersion"
+            elif [[ -z "$(printf '%s\n' "$i386JsonOutput" | jq -r '.downloadURL // empty')" ]]; then
+                i386Error="missing downloadURL"
+            fi
+        fi
+
+        if [[ -n "$i386Error" ]]; then
+            echo "[$label] WARN: failed to resolve x86_64/i386 variant: $i386Error" >&2
+            jsonOutput=$(printf '%s\n' "$jsonOutput" | jq --arg e "$i386Error" '. + {i386Error: $e}')
+        else
+            # appName and appNewVersion are recorded only when they differ from
+            # the arm64 values. An empty Intel appName is still recorded when
+            # arm64 has one, since it means "use name.app" on Intel.
+            jsonOutput=$(printf '%s\n' "$jsonOutput" | jq --argjson i "$i386JsonOutput" '
+                . + (if ($i.appName // "") != (.appName // "") then {appNameI386: ($i.appName // "")} else {} end)
+                  + (if ($i.appNewVersion // "") != (.appNewVersion // "") then {appNewVersionI386: $i.appNewVersion} else {} end)
+            ')
+
             downloadURLi386=$(printf '%s\n' "$i386JsonOutput" | jq -r '.downloadURL // empty')
             i386Status=""
             if [[ -n "$downloadURLi386" && "$downloadURLi386" != "$downloadURL" ]] && isValidDownloadURL "$downloadURLi386"; then
@@ -490,15 +609,8 @@ for labelFile in "${labelFiles[@]}"; do
             else
                 log "[$label] x86_64 pass produced no distinct downloadURL, skipping downloadURLi386"
             fi
-        else
-            echo "[$label] WARN: failed to resolve x86_64/i386 variant (exit $i386ExitStatus)" >&2
         fi
     fi
-
-    # Keep the full output for label_status.json, and only the tracked
-    # fields for TrackedLabelDetails.
-    printf '%s\n' "$jsonOutput" | jq -c . >> "$RUN_DETAILS_FILE"
-    jsonOutput=$(printf '%s\n' "$jsonOutput" | jq --argjson keys "$TRACKED_KEYS" 'with_entries(select(.key as $k | $keys | index($k)))')
 
     # Read current tracked content without touching disk, so --dry-run never
     # creates a file (not even an empty [] placeholder) for a label that
@@ -523,6 +635,13 @@ for labelFile in "${labelFiles[@]}"; do
         failCount=$((failCount + 1))
         continue
     fi
+
+    # Every check passed, so this run's output is the label's current state:
+    # keep all of it for label_status.json, and only the tracked fields for
+    # TrackedLabelDetails. (A run rejected above never gets here, so the
+    # snapshot keeps the label's last good values rather than this run's.)
+    printf '%s\n' "$jsonOutput" | jq -c . >> "$RUN_DETAILS_FILE"
+    jsonOutput=$(printf '%s\n' "$jsonOutput" | jq --argjson keys "$TRACKED_KEYS" 'with_entries(select(.key as $k | $keys | index($k)))')
 
     alreadyTracked=$(printf '%s\n' "$currentTracked" | jq --arg v "$appNewVersion" 'any(.[]; .appNewVersion == $v)')
 

@@ -269,6 +269,11 @@ timeStamp=$(/bin/date -u +"%Y-%m-%dT%H:%M:%SZ")
 appNewVersion="${appNewVersion//$'\r'/}"
 downloadURL="${downloadURL//$'\r'/}"
 
+# Trim surrounding whitespace that scrapes leave behind (e.g. "2.0.3 "), so
+# the version matches what a client compares it against.
+appNewVersion="${appNewVersion#"${appNewVersion%%[![:space:]]*}"}"
+appNewVersion="${appNewVersion%"${appNewVersion##*[![:space:]]}"}"
+
 # A label whose version scrape is broken can leave multiple lines or leftover
 # URL/query-string text in appNewVersion (e.g. "9.16.0" followed by a signed
 # redirect URL). Blank it rather than record garbage as a real version.
