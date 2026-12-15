@@ -20,5 +20,16 @@
     "name": "Milanote",
     "timeStamp": "2026-12-09T01:01:22Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.18.158",
+    "blockingProcesses": [],
+    "downloadURL": "https://milanote-app-releases.s3.amazonaws.com/Milanote-3.18.158.dmg",
+    "expectedTeamID": "9T9DP69Z4A",
+    "label": "milanote",
+    "name": "Milanote",
+    "timeStamp": "2026-12-15T03:45:02Z",
+    "type": "dmg"
   }
 ]
