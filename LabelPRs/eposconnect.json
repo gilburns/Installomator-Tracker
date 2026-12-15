@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-14T17:03:04Z",
-      "updatedAt": "2026-12-14T20:44:18Z",
+      "updatedAt": "2026-12-15T13:04:52Z",
       "baseBranch": "main",
       "headBranch": "eposconnect-fix",
       "headRepository": "guy-tallon/Installomator",
@@ -34,7 +34,7 @@
       "checksState": "SUCCESS",
       "headCommit": "ac8b71f07e395d612a309c3d367f3471a73aa3ee",
       "commitCount": 3,
-      "commentCount": 0,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
