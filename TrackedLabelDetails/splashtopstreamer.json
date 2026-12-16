@@ -42,5 +42,16 @@
     "name": "Splashtop Streamer",
     "timeStamp": "2026-10-05T06:42:17Z",
     "type": "pkgInDmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.8.6.6",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.splashtop.com/csrs/Splashtop_Streamer_Mac_DEPLOY_INSTALLER_v3.8.6.6.dmg",
+    "expectedTeamID": "CPQQ3AW49Y",
+    "label": "splashtopstreamer",
+    "name": "Splashtop Streamer",
+    "timeStamp": "2026-12-16T09:11:06Z",
+    "type": "pkgInDmg"
   }
 ]

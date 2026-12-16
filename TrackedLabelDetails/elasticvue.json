@@ -53,5 +53,16 @@
     "name": "elasticvue",
     "timeStamp": "2026-12-02T11:31:02Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.0.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/cars10/elasticvue/releases/download/v2.0.2/elasticvue_2.0.2_aarch64.dmg",
+    "expectedTeamID": "9L4YGY6JVY",
+    "label": "elasticvue",
+    "name": "elasticvue",
+    "timeStamp": "2026-12-16T08:36:28Z",
+    "type": "dmg"
   }
 ]
