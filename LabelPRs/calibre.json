@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-16T02:32:17Z",
-      "updatedAt": "2026-12-16T04:16:49Z",
+      "updatedAt": "2026-12-16T12:09:29Z",
       "baseBranch": "main",
       "headBranch": "calibre-version-lookup",
       "headRepository": "turquoise-turtle/Installomator",
@@ -30,14 +30,14 @@
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "2ee28471ecb0c4c3dccbf959e479b545bfd2842f",
-      "commitCount": 1,
-      "commentCount": 0,
+      "headCommit": "2bc1d42f9f5f2f9fa87f649e9fda6132ba30a476",
+      "commitCount": 3,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
         "additions": 2,
-        "deletions": 2
+        "deletions": 6
       },
       "labelsInPR": [
         "calibre"
