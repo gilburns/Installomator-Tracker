@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-16T00:25:26Z",
-      "updatedAt": "2026-12-16T04:12:37Z",
+      "updatedAt": "2026-12-16T22:26:50Z",
       "baseBranch": "main",
       "headBranch": "googledrive-backupandsync-alias",
       "headRepository": "turquoise-turtle/Installomator",
@@ -27,7 +27,9 @@
           "submittedAt": "2026-12-16T04:12:26Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "27b628ffae23f39c01d5571f2750792ec0ff6ab2",
