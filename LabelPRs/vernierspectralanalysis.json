@@ -1,0 +1,39 @@
+{
+  "label": "vernierspectralanalysis",
+  "labelFile": "fragments/labels/vernierspectralanalysis.sh",
+  "pullRequests": [
+    {
+      "number": 3767,
+      "title": "vernierspectralanalysis: read version and dmg from release-mac.yml",
+      "url": "https://github.com/Installomator/Installomator/pull/3767",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-16T11:02:32Z",
+      "updatedAt": "2026-12-16T11:02:32Z",
+      "baseBranch": "main",
+      "headBranch": "vernierspectralanalysis-release-feed",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "5182f187beb327f59af83e1265749b18fd8f4081",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 3,
+        "deletions": 2
+      },
+      "labelsInPR": [
+        "vernierspectralanalysis"
+      ]
+    }
+  ]
+}

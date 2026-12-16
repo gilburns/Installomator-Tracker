@@ -1,0 +1,39 @@
+{
+  "label": "appleprovideoformats",
+  "labelFile": "fragments/labels/appleprovideoformats.sh",
+  "pullRequests": [
+    {
+      "number": 3766,
+      "title": "appleprovideoformats: add appNewVersion and appCustomVersion",
+      "url": "https://github.com/Installomator/Installomator/pull/3766",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-16T10:36:21Z",
+      "updatedAt": "2026-12-16T10:36:21Z",
+      "baseBranch": "main",
+      "headBranch": "appleprovideoformats-version",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "651a01d27e7ce055419e4064b8c0b00d6666e5ce",
+      "commitCount": 3,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 11,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "appleprovideoformats"
+      ]
+    }
+  ]
+}
