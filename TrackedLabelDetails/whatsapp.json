@@ -283,11 +283,21 @@
     "appName": "",
     "appNewVersion": "27.1.14",
     "blockingProcesses": [],
-    "downloadURL": "https://web.whatsapp.com/desktop/mac_native/release/?configuration=Release",
     "expectedTeamID": "57T9237FN3",
     "label": "whatsapp",
     "name": "WhatsApp",
     "timeStamp": "2026-12-14T12:57:51Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "27.1.19",
+    "blockingProcesses": [],
+    "downloadURL": "https://web.whatsapp.com/desktop/mac_native/release/?configuration=Release",
+    "expectedTeamID": "57T9237FN3",
+    "label": "whatsapp",
+    "name": "WhatsApp",
+    "timeStamp": "2026-12-16T12:56:48Z",
     "type": "dmg"
   }
 ]

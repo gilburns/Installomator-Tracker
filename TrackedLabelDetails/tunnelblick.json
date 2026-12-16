@@ -163,5 +163,16 @@
     "name": "Tunnelblick",
     "timeStamp": "2026-12-13T05:47:14Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "10.1beta07 (build 6650)",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/Tunnelblick/Tunnelblick/releases/download/v10.1beta07/Tunnelblick_10.1beta07_build_6650.dmg",
+    "expectedTeamID": "Z2SG5H3HC8",
+    "label": "tunnelblick",
+    "name": "Tunnelblick",
+    "timeStamp": "2026-12-16T12:54:24Z",
+    "type": "dmg"
   }
 ]
