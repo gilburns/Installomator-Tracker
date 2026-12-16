@@ -1,0 +1,39 @@
+{
+  "label": "ilok",
+  "labelFile": "fragments/labels/ilok.sh",
+  "pullRequests": [
+    {
+      "number": 3760,
+      "title": "ilok: compare only the x.y.z part of the installed version",
+      "url": "https://github.com/Installomator/Installomator/pull/3760",
+      "author": {
+        "login": "JoshGomez99",
+        "url": "https://github.com/JoshGomez99"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-16T02:14:37Z",
+      "updatedAt": "2026-12-16T02:14:37Z",
+      "baseBranch": "main",
+      "headBranch": "ilok-version-fix",
+      "headRepository": "JoshGomez99/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "caabff90e3972ed97a16e81345dba01f128f6737",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 1,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "ilok"
+      ]
+    }
+  ]
+}

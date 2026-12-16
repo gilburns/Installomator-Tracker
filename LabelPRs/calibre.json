@@ -1,0 +1,39 @@
+{
+  "label": "calibre",
+  "labelFile": "fragments/labels/calibre.sh",
+  "pullRequests": [
+    {
+      "number": 3761,
+      "title": "calibre: stop appNewVersion picking up GitHub's second redirect",
+      "url": "https://github.com/Installomator/Installomator/pull/3761",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-16T02:32:17Z",
+      "updatedAt": "2026-12-16T02:32:17Z",
+      "baseBranch": "main",
+      "headBranch": "calibre-version-lookup",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "2ee28471ecb0c4c3dccbf959e479b545bfd2842f",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 2,
+        "deletions": 2
+      },
+      "labelsInPR": [
+        "calibre"
+      ]
+    }
+  ]
+}
