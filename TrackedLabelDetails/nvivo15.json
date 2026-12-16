@@ -58,5 +58,20 @@
     "name": "NVivo 15",
     "timeStamp": "2026-11-18T05:40:00Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "15.7.1",
+    "blockingProcesses": [
+      "NVivo",
+      "NVivoHelper",
+      "Nvivo 15"
+    ],
+    "downloadURL": "https://download.qsrinternational.com/Software/NVivo15forMac/15.7.1.263/NVivo%20Desktop.dmg",
+    "expectedTeamID": "8F4S7H8S59",
+    "label": "nvivo15",
+    "name": "NVivo",
+    "timeStamp": "2026-12-16T03:40:00Z",
+    "type": "dmg"
   }
 ]

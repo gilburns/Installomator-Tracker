@@ -885,6 +885,11 @@
       "lastSeen": "2026-12-15T23:46:19Z",
       "reason": "label does not set appNewVersion"
     },
+    "sizeup": {
+      "firstSeen": "2026-12-16T03:45:14Z",
+      "lastSeen": "2026-12-16T03:45:14Z",
+      "reason": "missing appNewVersion"
+    },
     "smartsvn": {
       "firstSeen": "2026-11-27T12:53:49Z",
       "lastSeen": "2026-12-15T23:46:36Z",
