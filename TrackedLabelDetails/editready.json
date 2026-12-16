@@ -9,5 +9,16 @@
     "name": "EditReady",
     "timeStamp": "2026-11-26T01:26:16Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "26.3.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://updates.hedge.video/editready/macos/updates/production/EditReady_20261215164522_v26.3.1b1751/EditReady-1751.zip",
+    "expectedTeamID": "A43D9X8EYU",
+    "label": "editready",
+    "name": "EditReady",
+    "timeStamp": "2026-12-16T19:24:54Z",
+    "type": "zip"
   }
 ]

@@ -323,5 +323,18 @@
     "name": "Microsoft OneNote",
     "timeStamp": "2026-12-01T16:45:34Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "16.118.26121439",
+    "blockingProcesses": [
+      "Microsoft OneNote"
+    ],
+    "downloadURL": "https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_OneNote_16.118.26121439_Updater.pkg",
+    "expectedTeamID": "UBF8T346G9",
+    "label": "microsoftonenote",
+    "name": "Microsoft OneNote",
+    "timeStamp": "2026-12-16T19:36:05Z",
+    "type": "pkg"
   }
 ]

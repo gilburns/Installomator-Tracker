@@ -166,5 +166,17 @@
     "name": "MongoDB Compass",
     "timeStamp": "2026-12-15T21:43:50Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.54.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/mongodb-js/compass/releases/download/v1.54.1/mongodb-compass-1.54.1-darwin-arm64.dmg",
+    "downloadURLi386": "https://github.com/mongodb-js/compass/releases/download/v1.54.1/mongodb-compass-1.54.1-darwin-x64.dmg",
+    "expectedTeamID": "4XWMY46275",
+    "label": "mongodbcompass",
+    "name": "MongoDB Compass",
+    "timeStamp": "2026-12-16T19:36:50Z",
+    "type": "dmg"
   }
 ]
