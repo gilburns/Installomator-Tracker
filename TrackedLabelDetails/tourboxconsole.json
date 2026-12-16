@@ -22,5 +22,17 @@
     "name": "TourBox Console",
     "timeStamp": "2026-12-14T10:48:58Z",
     "type": "pkgInZip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "5.14.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://cdn.tourboxtech.com/prod/console/TourBoxInstall5.14.1_arm64_261216192153.zip",
+    "downloadURLi386": "https://cdn.tourboxtech.com/prod/console/TourBoxInstall5.14.1_intel_261216192300.zip",
+    "expectedTeamID": "8B253ZL4W9",
+    "label": "tourboxconsole",
+    "name": "TourBox Console",
+    "timeStamp": "2026-12-16T11:49:46Z",
+    "type": "pkgInZip"
   }
 ]
