@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-16T03:39:08Z",
-      "updatedAt": "2026-12-16T03:39:08Z",
+      "updatedAt": "2026-12-16T03:59:14Z",
       "baseBranch": "main",
       "headBranch": "jamf-cli-typo-fix",
       "headRepository": "wakco/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-16T03:59:04Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",

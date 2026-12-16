@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-16T00:28:38Z",
-      "updatedAt": "2026-12-16T00:28:38Z",
+      "updatedAt": "2026-12-16T04:11:54Z",
       "baseBranch": "main",
       "headBranch": "googledrivebackupandsync-disable",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-16T04:11:54Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",

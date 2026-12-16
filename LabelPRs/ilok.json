@@ -12,11 +12,13 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-16T02:14:37Z",
-      "updatedAt": "2026-12-16T02:14:37Z",
+      "updatedAt": "2026-12-16T04:19:10Z",
       "baseBranch": "main",
       "headBranch": "ilok-version-fix",
       "headRepository": "JoshGomez99/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [],
       "requestedReviewers": [],
@@ -24,7 +26,7 @@
       "checksState": "SUCCESS",
       "headCommit": "caabff90e3972ed97a16e81345dba01f128f6737",
       "commitCount": 1,
-      "commentCount": 0,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
