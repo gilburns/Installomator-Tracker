@@ -1,0 +1,39 @@
+{
+  "label": "jamfcli",
+  "labelFile": "fragments/labels/jamfcli.sh",
+  "pullRequests": [
+    {
+      "number": 3762,
+      "title": "Update jamfcli.sh",
+      "url": "https://github.com/Installomator/Installomator/pull/3762",
+      "author": {
+        "login": "wakco",
+        "url": "https://github.com/wakco"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-16T03:39:08Z",
+      "updatedAt": "2026-12-16T03:39:08Z",
+      "baseBranch": "main",
+      "headBranch": "jamf-cli-typo-fix",
+      "headRepository": "wakco/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "2b915193263c6f43a126d6d9dd6bf3d32d59c596",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 1,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "jamfcli"
+      ]
+    }
+  ]
+}
