@@ -165,6 +165,11 @@
       "lastSeen": "2026-12-16T16:01:21Z",
       "reason": "missing appNewVersion"
     },
+    "capcut": {
+      "firstSeen": "2026-12-16T20:21:07Z",
+      "lastSeen": "2026-12-16T20:21:07Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "cardpresso": {
       "firstSeen": "2026-11-26T22:19:53Z",
       "lastSeen": "2026-12-16T16:03:06Z",
@@ -433,6 +438,11 @@
     "hubstaff": {
       "firstSeen": "2026-11-26T22:31:15Z",
       "lastSeen": "2026-12-16T16:18:50Z",
+      "reason": "missing appNewVersion"
+    },
+    "huddly": {
+      "firstSeen": "2026-12-16T20:33:49Z",
+      "lastSeen": "2026-12-16T20:33:49Z",
       "reason": "missing appNewVersion"
     },
     "i1Profiler": {
