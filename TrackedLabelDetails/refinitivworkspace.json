@@ -1,0 +1,15 @@
+[
+  {
+    "appName": "",
+    "appNewVersion": "1.26.847",
+    "blockingProcesses": [
+      "RefinitivWorkspace"
+    ],
+    "downloadURL": "https://cdn.refinitiv.com/public/packages/Workspace/RefinitivWorkspace-installer_1.26.847.dmg",
+    "expectedTeamID": "YHNVBQZ486",
+    "label": "refinitivworkspace",
+    "name": "Refinitiv Workspace",
+    "timeStamp": "2026-12-16T05:45:06Z",
+    "type": "dmg"
+  }
+]

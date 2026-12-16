@@ -20,5 +20,16 @@
     "name": "EPOS Connect",
     "timeStamp": "2026-07-16T18:31:54Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "52713",
+    "blockingProcesses": [],
+    "downloadURL": "https://www.eposaudio.com/globalassets/abc---master-blocks-uk-fallback/epos-build/epos/files/software/epos-connect/epos-connect-8.7.0/eposconnect_8.7.0.52713.pkg",
+    "expectedTeamID": "8956A7Y69J",
+    "label": "eposconnect",
+    "name": "EPOS Connect",
+    "timeStamp": "2026-12-16T05:27:38Z",
+    "type": "pkg"
   }
 ]
