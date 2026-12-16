@@ -42,6 +42,39 @@
       "labelsInPR": [
         "jamfcli"
       ]
+    },
+    {
+      "number": 3764,
+      "title": "jamfcli: fix the version lookup and the installed version check",
+      "url": "https://github.com/Installomator/Installomator/pull/3764",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-16T06:25:12Z",
+      "updatedAt": "2026-12-16T06:35:10Z",
+      "baseBranch": "main",
+      "headBranch": "jamfcli-version-lookup",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "35c0d9eadca8e1ccb36ab930e4932be57e4c2e32",
+      "commitCount": 1,
+      "commentCount": 1,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 2,
+        "deletions": 2
+      },
+      "labelsInPR": [
+        "jamfcli"
+      ]
     }
   ]
 }
