@@ -130,5 +130,16 @@
     "name": "container",
     "timeStamp": "2026-11-07T00:40:29Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.8.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/apple/container/releases/download/1.8.0/container-1.8.0-installer-signed.pkg",
+    "expectedTeamID": "UPBK2H6LZM",
+    "label": "container",
+    "name": "container",
+    "timeStamp": "2026-12-16T00:43:35Z",
+    "type": "pkg"
   }
 ]
