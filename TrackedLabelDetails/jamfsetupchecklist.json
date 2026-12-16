@@ -22,5 +22,18 @@
     "name": "JAMF Setup Checklist",
     "timeStamp": "2026-10-26T19:14:42Z",
     "type": "pkg"
+  },
+  {
+    "appName": "Setup Checklist.app",
+    "appNewVersion": "1.1.2",
+    "blockingProcesses": [
+      "Setup Checklist"
+    ],
+    "downloadURL": "https://github.com/Jamf-Concepts/setup-checklist/releases/download/v1.1.2/Setup.Checklist-1.1.2-85.pkg",
+    "expectedTeamID": "483DWKW443",
+    "label": "jamfsetupchecklist",
+    "name": "JAMF Setup Checklist",
+    "timeStamp": "2026-12-16T16:21:58Z",
+    "type": "pkg"
   }
 ]
