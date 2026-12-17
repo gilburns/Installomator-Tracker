@@ -86,5 +86,16 @@
     "name": "Pandoc",
     "timeStamp": "2026-11-12T04:38:57Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.15",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/jgm/pandoc/releases/download/3.15/pandoc-3.15-arm64-macOS.pkg",
+    "expectedTeamID": "5U2WKE6DES",
+    "label": "pandoc",
+    "name": "Pandoc",
+    "timeStamp": "2026-12-17T07:40:52Z",
+    "type": "pkg"
   }
 ]
