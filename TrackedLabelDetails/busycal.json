@@ -64,5 +64,16 @@
     "name": "BusyCal",
     "timeStamp": "2026-12-04T18:23:00Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2026.4.9",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.busymac.com/bcl-2026.4.9-2026-12-17-08-42-26.dmg",
+    "expectedTeamID": "N4RA379GBW",
+    "label": "busycal",
+    "name": "BusyCal",
+    "timeStamp": "2026-12-17T05:19:16Z",
+    "type": "dmg"
   }
 ]
