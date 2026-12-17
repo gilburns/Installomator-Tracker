@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-16T02:32:17Z",
-      "updatedAt": "2026-12-16T12:09:29Z",
+      "updatedAt": "2026-12-17T06:24:16Z",
       "baseBranch": "main",
       "headBranch": "calibre-version-lookup",
       "headRepository": "turquoise-turtle/Installomator",
@@ -27,7 +27,9 @@
           "submittedAt": "2026-12-16T04:16:35Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "2bc1d42f9f5f2f9fa87f649e9fda6132ba30a476",
