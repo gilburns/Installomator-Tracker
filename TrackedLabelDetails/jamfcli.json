@@ -1,0 +1,13 @@
+[
+  {
+    "appName": "jamf-cli",
+    "appNewVersion": "1.39.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/Jamf-Concepts/jamf-cli/releases/download/v1.39.0/jamf-cli-1.39.0.pkg",
+    "expectedTeamID": "483DWKW443",
+    "label": "jamfcli",
+    "name": "jamf-cli",
+    "timeStamp": "2026-12-17T20:32:51Z",
+    "type": "pkg"
+  }
+]
