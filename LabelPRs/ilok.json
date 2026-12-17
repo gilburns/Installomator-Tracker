@@ -4,7 +4,7 @@
   "pullRequests": [
     {
       "number": 3760,
-      "title": "ilok: compare only the x.y.z part of the installed version",
+      "title": "ilok: use the full appcast version string for appNewVersion",
       "url": "https://github.com/Installomator/Installomator/pull/3760",
       "author": {
         "login": "JoshGomez99",
@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-16T02:14:37Z",
-      "updatedAt": "2026-12-16T04:19:10Z",
+      "updatedAt": "2026-12-17T01:44:32Z",
       "baseBranch": "main",
       "headBranch": "ilok-version-fix",
       "headRepository": "JoshGomez99/Installomator",
@@ -20,18 +20,26 @@
         "application"
       ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-17T01:44:19Z"
+        }
+      ],
+      "requestedReviewers": [
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "caabff90e3972ed97a16e81345dba01f128f6737",
-      "commitCount": 1,
-      "commentCount": 1,
+      "headCommit": "672cad4cfa7fbfae293f71b7d2e8bccd2f0c5f5c",
+      "commitCount": 2,
+      "commentCount": 2,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
         "additions": 1,
-        "deletions": 0
+        "deletions": 1
       },
       "labelsInPR": [
         "ilok"
