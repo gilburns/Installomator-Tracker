@@ -321,5 +321,17 @@
     "name": "Aircall Workspace",
     "timeStamp": "2026-12-08T11:16:25Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.19.22",
+    "blockingProcesses": [],
+    "downloadURL": "https://download-electron.aircall.io/aircall-workspace/Aircall-Workspace-1.19.22-arm64.pkg",
+    "downloadURLi386": "https://download-electron.aircall.io/aircall-workspace/Aircall-Workspace-1.19.22-x64.pkg",
+    "expectedTeamID": "3ML357Q795",
+    "label": "aircall",
+    "name": "Aircall Workspace",
+    "timeStamp": "2026-12-17T11:14:52Z",
+    "type": "pkg"
   }
 ]
