@@ -3,11 +3,21 @@
     "appName": "",
     "appNewVersion": "26.0.2.1",
     "blockingProcesses": [],
-    "downloadURL": "https://ltspice.analog.com/software/LTspice_26.pkg",
     "expectedTeamID": "6ZM4J3A422",
     "label": "ltspice",
     "name": "LTspice",
     "timeStamp": "2026-10-13T18:31:02Z",
+    "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "26.2.1.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://ltspice.analog.com/software/LTspice_26.pkg",
+    "expectedTeamID": "6ZM4J3A422",
+    "label": "ltspice",
+    "name": "LTspice",
+    "timeStamp": "2026-12-17T00:54:24Z",
     "type": "pkg"
   }
 ]
