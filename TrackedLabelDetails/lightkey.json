@@ -126,5 +126,21 @@
     "name": "Lightkey",
     "timeStamp": "2026-12-01T06:53:01Z",
     "type": "pkgInZip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "6.2.1",
+    "blockingProcesses": [
+      "Lightkey",
+      "Lightkey Graphics and Media",
+      "Lightkey Networking",
+      "Lightkey Web Content"
+    ],
+    "downloadURL": "https://lightkeyapp.com/media/pages/download/Lightkey-6-2-1/a9b3b12c98-1797414808/LightkeyInstaller.zip",
+    "expectedTeamID": "9466VHH352",
+    "label": "lightkey",
+    "name": "Lightkey",
+    "timeStamp": "2026-12-17T04:39:20Z",
+    "type": "pkgInZip"
   }
 ]
