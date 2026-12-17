@@ -12,14 +12,19 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-16T06:25:12Z",
-      "updatedAt": "2026-12-16T06:35:10Z",
+      "updatedAt": "2026-12-17T21:06:36Z",
       "baseBranch": "main",
       "headBranch": "jamfcli-version-lookup",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "uurazzle",
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "35c0d9eadca8e1ccb36ab930e4932be57e4c2e32",
