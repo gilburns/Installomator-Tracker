@@ -64,5 +64,16 @@
     "name": "nodejs",
     "timeStamp": "2026-12-09T09:45:54Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "v26.15.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://nodejs.org/dist/v26.15.1/node-v26.15.1.pkg",
+    "expectedTeamID": "HX7739G8FX",
+    "label": "nodejslts",
+    "name": "nodejs",
+    "timeStamp": "2026-12-17T16:42:47Z",
+    "type": "pkg"
   }
 ]
