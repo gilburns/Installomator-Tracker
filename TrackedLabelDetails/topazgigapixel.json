@@ -21,5 +21,17 @@
     "name": "Topaz Gigapixel",
     "timeStamp": "2026-12-04T04:20:29Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.5.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.topazlabs.com/deploy/TopazGigapixel/1.5.2/TopazGigapixel-1.5.2-arm64.pkg",
+    "downloadURLi386": "https://downloads.topazlabs.com/deploy/TopazGigapixel/1.5.2/TopazGigapixel-1.5.2-x86_64.pkg",
+    "expectedTeamID": "3G3JE37ZHF",
+    "label": "topazgigapixel",
+    "name": "Topaz Gigapixel",
+    "timeStamp": "2026-12-17T18:50:27Z",
+    "type": "pkg"
   }
 ]

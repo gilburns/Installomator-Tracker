@@ -53,5 +53,16 @@
     "name": "Slido",
     "timeStamp": "2026-09-30T18:34:06Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4282",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.slido.com/slido-for-mac/updates/SlidoForMac_r4282.dmg",
+    "expectedTeamID": "44X73QA89R",
+    "label": "slido",
+    "name": "Slido",
+    "timeStamp": "2026-12-17T18:45:44Z",
+    "type": "dmg"
   }
 ]
