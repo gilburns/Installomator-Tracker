@@ -73,5 +73,16 @@
     "name": "DbGate",
     "timeStamp": "2026-11-30T14:26:07Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "7.4.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/dbgate/dbgate/releases/download/v7.4.0/dbgate-7.4.0-mac_universal.dmg",
+    "expectedTeamID": "79WVL87KXQ",
+    "label": "dbgate",
+    "name": "DbGate",
+    "timeStamp": "2026-12-17T17:22:03Z",
+    "type": "dmg"
   }
 ]

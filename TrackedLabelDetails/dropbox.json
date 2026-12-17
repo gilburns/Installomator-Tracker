@@ -311,12 +311,22 @@
     "appName": "",
     "appNewVersion": "284.3.5233",
     "blockingProcesses": [],
+    "expectedTeamID": "G7HH3F8CAK",
+    "label": "dropbox",
+    "name": "Dropbox",
+    "timeStamp": "2026-12-16T10:33:10Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "284.3.5251",
+    "blockingProcesses": [],
     "downloadURL": "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20282.4.9012.arm64.dmg",
     "downloadURLi386": "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20282.4.9012.dmg",
     "expectedTeamID": "G7HH3F8CAK",
     "label": "dropbox",
     "name": "Dropbox",
-    "timeStamp": "2026-12-16T10:33:10Z",
+    "timeStamp": "2026-12-17T17:23:26Z",
     "type": "dmg"
   }
 ]
