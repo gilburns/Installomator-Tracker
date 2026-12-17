@@ -45,6 +45,11 @@
       "lastSeen": "2026-12-17T12:20:25Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "appcleaner": {
+      "firstSeen": "2026-12-17T14:17:39Z",
+      "lastSeen": "2026-12-17T14:17:39Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "applenyfonts": {
       "firstSeen": "2026-11-26T22:17:18Z",
       "lastSeen": "2026-12-17T12:20:37Z",
@@ -74,6 +79,11 @@
       "firstSeen": "2026-11-26T22:17:18Z",
       "lastSeen": "2026-12-17T12:20:37Z",
       "reason": "label does not set appNewVersion"
+    },
+    "appsanywhere": {
+      "firstSeen": "2026-12-17T14:17:58Z",
+      "lastSeen": "2026-12-17T14:17:58Z",
+      "reason": "missing appNewVersion"
     },
     "archimate": {
       "firstSeen": "2026-11-26T22:17:28Z",
@@ -229,6 +239,11 @@
       "firstSeen": "2026-11-26T22:23:26Z",
       "lastSeen": "2026-12-17T12:27:29Z",
       "reason": "missing appNewVersion"
+    },
+    "dbgate": {
+      "firstSeen": "2026-12-17T14:24:55Z",
+      "lastSeen": "2026-12-17T14:24:55Z",
+      "reason": "invalid downloadURL"
     },
     "depnotify": {
       "firstSeen": "2026-11-26T22:24:00Z",
@@ -485,6 +500,11 @@
       "lastSeen": "2026-12-17T12:37:28Z",
       "reason": "missing appNewVersion"
     },
+    "jumper": {
+      "firstSeen": "2026-12-17T14:35:38Z",
+      "lastSeen": "2026-12-17T14:35:38Z",
+      "reason": "missing appNewVersion"
+    },
     "keyshot12": {
       "firstSeen": "2026-12-10T16:38:49Z",
       "lastSeen": "2026-12-17T12:38:05Z",
@@ -534,6 +554,16 @@
       "firstSeen": "2026-11-26T22:35:31Z",
       "lastSeen": "2026-12-17T12:39:52Z",
       "reason": "missing appNewVersion and downloadURL"
+    },
+    "mactexbasic": {
+      "firstSeen": "2026-12-17T14:38:41Z",
+      "lastSeen": "2026-12-17T14:38:41Z",
+      "reason": "missing appNewVersion"
+    },
+    "mactexfull": {
+      "firstSeen": "2026-12-17T14:38:51Z",
+      "lastSeen": "2026-12-17T14:38:51Z",
+      "reason": "missing appNewVersion"
     },
     "magictoolbox": {
       "firstSeen": "2026-12-15T02:45:59Z",
@@ -825,6 +855,11 @@
       "lastSeen": "2026-12-17T12:46:38Z",
       "reason": "label does not set appNewVersion"
     },
+    "rodecentral": {
+      "firstSeen": "2026-12-17T14:47:22Z",
+      "lastSeen": "2026-12-17T14:47:22Z",
+      "reason": "missing appNewVersion"
+    },
     "rodeconnect": {
       "firstSeen": "2026-11-26T22:41:24Z",
       "lastSeen": "2026-12-17T12:46:45Z",
@@ -1030,6 +1065,11 @@
       "lastSeen": "2026-12-17T12:52:43Z",
       "reason": "missing appNewVersion"
     },
+    "typora": {
+      "firstSeen": "2026-12-17T14:54:10Z",
+      "lastSeen": "2026-12-17T14:54:10Z",
+      "reason": "missing appNewVersion"
+    },
     "ultracompare": {
       "firstSeen": "2026-11-26T22:46:56Z",
       "lastSeen": "2026-12-17T12:52:56Z",
@@ -1093,6 +1133,11 @@
     "weprint": {
       "firstSeen": "2026-11-26T22:48:49Z",
       "lastSeen": "2026-12-17T12:54:38Z",
+      "reason": "missing appNewVersion"
+    },
+    "whimsical": {
+      "firstSeen": "2026-12-17T14:57:15Z",
+      "lastSeen": "2026-12-17T14:57:15Z",
       "reason": "missing appNewVersion"
     },
     "wordservice": {
