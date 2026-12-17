@@ -21,5 +21,17 @@
     "name": "Topaz Photo",
     "timeStamp": "2026-12-04T04:20:32Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.8.3",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.topazlabs.com/deploy/TopazPhoto/1.8.3/TopazPhoto-1.8.3-arm64.pkg",
+    "downloadURLi386": "https://downloads.topazlabs.com/deploy/TopazPhoto/1.8.3/TopazPhoto-1.8.3-x86_64.pkg",
+    "expectedTeamID": "3G3JE37ZHF",
+    "label": "topazphoto",
+    "name": "Topaz Photo",
+    "timeStamp": "2026-12-17T23:45:35Z",
+    "type": "pkg"
   }
 ]
