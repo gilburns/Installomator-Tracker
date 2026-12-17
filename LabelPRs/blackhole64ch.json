@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-16T01:04:55Z",
-      "updatedAt": "2026-12-16T01:05:17Z",
+      "updatedAt": "2026-12-17T20:42:56Z",
       "baseBranch": "main",
       "headBranch": "RenameBlackhole64ch",
       "headRepository": "gilburns/Installomator",
@@ -21,7 +21,10 @@
       ],
       "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "uurazzle",
+        "acodega"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "ec8fe45f3e7e5ccc1836e3103c76d8b85496f37a",
