@@ -75,5 +75,16 @@
     "name": "Capture One",
     "timeStamp": "2026-12-03T14:28:14Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "16.9.3.21",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.captureone.pro/d/mac/5b5829e7478dd7f7efde6cb5df1a51aa2a2148c3/CaptureOne.Mac.16.9.3.21.dmg",
+    "expectedTeamID": "5WTDB5F65L",
+    "label": "captureone",
+    "name": "Capture One",
+    "timeStamp": "2026-12-17T13:21:25Z",
+    "type": "dmg"
   }
 ]

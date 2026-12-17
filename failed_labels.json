@@ -140,6 +140,11 @@
       "lastSeen": "2026-12-17T12:21:28Z",
       "reason": "label does not set appNewVersion"
     },
+    "beyondcomparepro": {
+      "firstSeen": "2026-12-17T13:20:00Z",
+      "lastSeen": "2026-12-17T13:20:00Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "blackhole64": {
       "firstSeen": "2026-11-26T22:18:38Z",
       "lastSeen": "2026-12-17T12:22:03Z",
