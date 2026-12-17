@@ -1,0 +1,41 @@
+{
+  "label": "docker",
+  "labelFile": "fragments/labels/docker.sh",
+  "pullRequests": [
+    {
+      "number": 3768,
+      "title": "Update docker.sh",
+      "url": "https://github.com/Installomator/Installomator/pull/3768",
+      "author": {
+        "login": "gilburns",
+        "url": "https://github.com/gilburns"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-17T00:58:43Z",
+      "updatedAt": "2026-12-17T00:58:55Z",
+      "baseBranch": "main",
+      "headBranch": "FixDocker",
+      "headRepository": "gilburns/Installomator",
+      "prLabels": [
+        "application"
+      ],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "e21a8dcfa33940bf99e0ff1c813dea5e8cca27d8",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 7,
+        "deletions": 9
+      },
+      "labelsInPR": [
+        "docker"
+      ]
+    }
+  ]
+}
