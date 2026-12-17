@@ -710,6 +710,11 @@
       "lastSeen": "2026-12-17T02:44:34Z",
       "reason": "label does not set appNewVersion"
     },
+    "omnissahorizonclient": {
+      "firstSeen": "2026-12-17T06:45:41Z",
+      "lastSeen": "2026-12-17T06:45:41Z",
+      "reason": "missing downloadURL"
+    },
     "onionshare": {
       "firstSeen": "2026-11-26T22:38:36Z",
       "lastSeen": "2026-12-17T02:44:50Z",
