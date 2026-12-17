@@ -913,11 +913,21 @@
     "appName": "",
     "appNewVersion": "162.0.8222.0",
     "blockingProcesses": [],
-    "downloadURL": "https://dl.google.com/chrome/mac/universal/canary/googlechromecanary.dmg",
     "expectedTeamID": "EQHXZ8M8AV",
     "label": "googlechromecanary",
     "name": "Google Chrome Canary",
     "timeStamp": "2026-12-17T09:30:20Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "162.0.8223.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://dl.google.com/chrome/mac/universal/canary/googlechromecanary.dmg",
+    "expectedTeamID": "EQHXZ8M8AV",
+    "label": "googlechromecanary",
+    "name": "Google Chrome Canary",
+    "timeStamp": "2026-12-17T21:29:14Z",
     "type": "dmg"
   }
 ]

@@ -64,5 +64,16 @@
     "name": "TextExpander",
     "timeStamp": "2026-11-12T14:45:39Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "8.7",
+    "blockingProcesses": [],
+    "downloadURL": "https://cdn.textexpander.com/electron-mac/908.7.999/TextExpander_8.7.dmg",
+    "expectedTeamID": "7PKJ6G4DXL",
+    "label": "textexpander",
+    "name": "TextExpander",
+    "timeStamp": "2026-12-17T21:46:16Z",
+    "type": "dmg"
   }
 ]

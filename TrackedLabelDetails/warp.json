@@ -339,5 +339,16 @@
     "name": "Warp",
     "timeStamp": "2026-12-11T01:17:24Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.2026.12.16.08.18.00",
+    "blockingProcesses": [],
+    "downloadURL": "https://releases.warp.dev/stable/v0.2026.12.16.08.18.stable_00/Warp.dmg",
+    "expectedTeamID": "2BBY89MBSN",
+    "label": "warp",
+    "name": "Warp",
+    "timeStamp": "2026-12-17T21:49:05Z",
+    "type": "dmg"
   }
 ]
