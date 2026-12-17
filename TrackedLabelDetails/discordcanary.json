@@ -3023,5 +3023,16 @@
     "name": "Discord Canary",
     "timeStamp": "2026-12-17T19:22:54Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.0.1675",
+    "blockingProcesses": [],
+    "downloadURL": "https://canary.dl2.discordapp.net/distro/app/canary/osx/universal/0.0.1675/DiscordCanary.dmg",
+    "expectedTeamID": "53Q6R32WPB",
+    "label": "discordcanary",
+    "name": "Discord Canary",
+    "timeStamp": "2026-12-17T22:25:04Z",
+    "type": "dmg"
   }
 ]

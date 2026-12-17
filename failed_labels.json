@@ -95,6 +95,11 @@
       "lastSeen": "2026-12-17T21:16:45Z",
       "reason": "missing appNewVersion"
     },
+    "arturiamcc": {
+      "firstSeen": "2026-12-17T22:16:28Z",
+      "lastSeen": "2026-12-17T22:16:28Z",
+      "reason": "missing appNewVersion"
+    },
     "asana": {
       "firstSeen": "2026-11-26T22:17:38Z",
       "lastSeen": "2026-12-17T21:16:49Z",
@@ -144,6 +149,11 @@
       "firstSeen": "2026-11-26T22:18:38Z",
       "lastSeen": "2026-12-17T21:17:54Z",
       "reason": "missing appNewVersion and downloadURL"
+    },
+    "blender": {
+      "firstSeen": "2026-12-17T22:19:16Z",
+      "lastSeen": "2026-12-17T22:19:16Z",
+      "reason": "missing appNewVersion"
     },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
@@ -619,6 +629,11 @@
       "firstSeen": "2026-11-26T22:37:04Z",
       "lastSeen": "2026-12-17T21:36:32Z",
       "reason": "label does not set appNewVersion"
+    },
+    "mkuser": {
+      "firstSeen": "2026-12-17T22:39:20Z",
+      "lastSeen": "2026-12-17T22:39:20Z",
+      "reason": "missing appNewVersion"
     },
     "mmhmm": {
       "firstSeen": "2026-11-26T22:37:11Z",

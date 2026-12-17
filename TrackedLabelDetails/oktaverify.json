@@ -75,5 +75,16 @@
     "name": "Okta Verify",
     "timeStamp": "2026-11-24T03:40:47Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "9.76.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://okta.okta.com/artifacts/OKTA_VERIFY_MACOS/9.76.1/OktaVerify-9.76.1-6826-6d4a372.pkg",
+    "expectedTeamID": "B7F62B65BN",
+    "label": "oktaverify",
+    "name": "Okta Verify",
+    "timeStamp": "2026-12-17T22:40:29Z",
+    "type": "pkg"
   }
 ]

@@ -9,5 +9,16 @@
     "name": "Lifesize",
     "timeStamp": "2026-07-03T15:52:54Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.0.21",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.lifesizecloud.com/Lifesize-3.0.21.dmg",
+    "expectedTeamID": "L57M4NT7Y7",
+    "label": "lifesize",
+    "name": "Lifesize",
+    "timeStamp": "2026-12-17T22:36:49Z",
+    "type": "dmg"
   }
 ]
