@@ -306,5 +306,16 @@
     "name": "Zen",
     "timeStamp": "2026-12-09T20:55:39Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.27",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/zen-browser/desktop/releases/download/1.27b/zen.macos-universal.dmg",
+    "expectedTeamID": "9V5K9TP787",
+    "label": "zen",
+    "name": "Zen",
+    "timeStamp": "2026-12-18T11:49:02Z",
+    "type": "dmg"
   }
 ]
