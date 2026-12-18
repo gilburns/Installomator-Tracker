@@ -1050,6 +1050,11 @@
       "lastSeen": "2026-12-18T02:55:24Z",
       "reason": "label does not set appNewVersion"
     },
+    "universaltypeclient": {
+      "firstSeen": "2026-12-18T05:47:13Z",
+      "lastSeen": "2026-12-18T05:47:13Z",
+      "reason": "missing appNewVersion"
+    },
     "uviportal": {
       "firstSeen": "2026-12-15T02:58:24Z",
       "lastSeen": "2026-12-18T02:55:54Z",
