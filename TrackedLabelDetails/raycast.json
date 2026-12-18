@@ -515,5 +515,16 @@
     "name": "Raycast",
     "timeStamp": "2026-12-17T15:42:08Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.18.1.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://x-r2.raycast-releases.com/Raycast_2.18.1.0_cb8091f1e1_arm64.dmg",
+    "expectedTeamID": "SY64MV22J9",
+    "label": "raycast",
+    "name": "Raycast",
+    "timeStamp": "2026-12-18T21:44:15Z",
+    "type": "dmg"
   }
 ]

@@ -785,6 +785,11 @@
       "lastSeen": "2026-12-18T20:45:43Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "rectangle": {
+      "firstSeen": "2026-12-18T21:44:34Z",
+      "lastSeen": "2026-12-18T21:44:34Z",
+      "reason": "missing appNewVersion"
+    },
     "reflector4": {
       "firstSeen": "2026-11-26T22:41:08Z",
       "lastSeen": "2026-12-18T20:46:12Z",
@@ -873,6 +878,11 @@
     "sidekick": {
       "firstSeen": "2026-11-26T22:42:05Z",
       "lastSeen": "2026-12-18T20:47:41Z",
+      "reason": "missing appNewVersion"
+    },
+    "sigil": {
+      "firstSeen": "2026-12-18T21:46:32Z",
+      "lastSeen": "2026-12-18T21:46:32Z",
       "reason": "missing appNewVersion"
     },
     "sirimote": {

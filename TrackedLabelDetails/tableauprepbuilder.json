@@ -70,5 +70,17 @@
     "name": "Tableau Prep Builder",
     "timeStamp": "2026-11-24T21:40:05Z",
     "type": "pkgInDmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2026.3.3",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.tableau.com/esdalt/tableau_prep/2026.3.3/TableauPrep-2026-3-3-arm64.dmg",
+    "downloadURLi386": "https://downloads.tableau.com/esdalt/tableau_prep/2026.3.3/TableauPrep-2026-3-3.dmg",
+    "expectedTeamID": "QJ4XPRK37C",
+    "label": "tableauprepbuilder",
+    "name": "Tableau Prep Builder",
+    "timeStamp": "2026-12-18T21:49:35Z",
+    "type": "pkgInDmg"
   }
 ]
