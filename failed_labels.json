@@ -250,6 +250,11 @@
       "lastSeen": "2026-12-18T07:27:55Z",
       "reason": "label does not set appNewVersion"
     },
+    "dymoconnectdesktop": {
+      "firstSeen": "2026-12-18T10:26:35Z",
+      "lastSeen": "2026-12-18T10:26:35Z",
+      "reason": "resolve failed (exit 14)"
+    },
     "dynalist": {
       "firstSeen": "2026-11-26T22:25:53Z",
       "lastSeen": "2026-12-18T07:28:02Z",
