@@ -42,5 +42,16 @@
     "name": "Fork",
     "timeStamp": "2026-11-20T17:24:01Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.73.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://cdn.fork.dev/mac/Fork-2.73.0.dmg",
+    "expectedTeamID": "Q6M7LEEA66",
+    "label": "fork",
+    "name": "Fork",
+    "timeStamp": "2026-12-18T16:32:09Z",
+    "type": "dmg"
   }
 ]

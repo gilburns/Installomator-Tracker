@@ -52,6 +52,7 @@
     "appNewVersion": "2.1.12",
     "blockingProcesses": [],
     "downloadURL": "https://github.com",
+    "downloadURLi386": "https://github.com/balena-io/etcher/releases/download/v2.1.12/Etcher-2.1.12-x64.dmg",
     "expectedTeamID": "66H43P8FRG",
     "label": "balenaetcher",
     "name": "balenaEtcher",

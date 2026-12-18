@@ -20,5 +20,16 @@
     "name": "Privileges",
     "timeStamp": "2026-09-17T18:27:59Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.7.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/SAP/macOS-enterprise-privileges/releases/download/2.7.0/SAPCorp_Privileges_2.7.0.pkg",
+    "expectedTeamID": "7R5ZEU67FQ",
+    "label": "privileges2",
+    "name": "Privileges",
+    "timeStamp": "2026-12-18T16:45:06Z",
+    "type": "pkg"
   }
 ]

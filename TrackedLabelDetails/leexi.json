@@ -42,5 +42,16 @@
     "name": "Leexi",
     "timeStamp": "2026-12-17T08:39:07Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.5.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.leexi.ai/desktop-releases/Leexi-Mac-0.5.0-Installer.dmg",
+    "expectedTeamID": "STC2S2H6T4",
+    "label": "leexi",
+    "name": "Leexi",
+    "timeStamp": "2026-12-18T16:38:08Z",
+    "type": "dmg"
   }
 ]
