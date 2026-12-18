@@ -205,6 +205,11 @@
       "lastSeen": "2026-12-18T20:22:18Z",
       "reason": "missing appNewVersion"
     },
+    "container": {
+      "firstSeen": "2026-12-18T23:22:04Z",
+      "lastSeen": "2026-12-18T23:22:04Z",
+      "reason": "invalid downloadURL"
+    },
     "craftmanagerforsketch": {
       "firstSeen": "2026-11-26T22:22:52Z",
       "lastSeen": "2026-12-18T20:23:12Z",
@@ -379,6 +384,11 @@
       "firstSeen": "2026-11-26T22:30:34Z",
       "lastSeen": "2026-12-18T20:30:32Z",
       "reason": "missing appNewVersion and downloadURL"
+    },
+    "gram": {
+      "firstSeen": "2026-12-18T23:30:01Z",
+      "lastSeen": "2026-12-18T23:30:01Z",
+      "reason": "missing appNewVersion"
     },
     "grasshopper": {
       "firstSeen": "2026-11-26T22:30:46Z",
