@@ -6,11 +6,24 @@
       "Garmin Express",
       "Garmin Express Service"
     ],
-    "downloadURL": "https://download.garmin.com/omt/express/GarminExpress.dmg",
     "expectedTeamID": "72ES32VZUA",
     "label": "garminexpress",
     "name": "Garmin Express",
     "timeStamp": "2026-09-03T18:19:11Z",
+    "type": "pkgInDmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "8.0.1.0",
+    "blockingProcesses": [
+      "Garmin Express",
+      "Garmin Express Service"
+    ],
+    "downloadURL": "https://download.garmin.com/omt/express/GarminExpress.dmg",
+    "expectedTeamID": "72ES32VZUA",
+    "label": "garminexpress",
+    "name": "Garmin Express",
+    "timeStamp": "2026-12-18T18:33:03Z",
     "type": "pkgInDmg"
   }
 ]

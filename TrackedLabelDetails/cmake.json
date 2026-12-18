@@ -86,5 +86,16 @@
     "name": "CMake",
     "timeStamp": "2026-11-19T16:24:48Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.5.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/Kitware/CMake/releases/download/v4.5.2/cmake-4.5.2-macos-universal.dmg",
+    "expectedTeamID": "W38PE5Y733",
+    "label": "cmake",
+    "name": "CMake",
+    "timeStamp": "2026-12-18T18:25:22Z",
+    "type": "dmg"
   }
 ]
