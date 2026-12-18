@@ -705,6 +705,11 @@
       "lastSeen": "2026-12-18T18:44:36Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "openvideodownloader": {
+      "firstSeen": "2026-12-18T19:40:50Z",
+      "lastSeen": "2026-12-18T19:40:50Z",
+      "reason": "missing appNewVersion"
+    },
     "openvpnconnect": {
       "firstSeen": "2026-11-26T22:38:52Z",
       "lastSeen": "2026-12-18T18:44:45Z",
