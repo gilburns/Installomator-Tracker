@@ -25,6 +25,11 @@
       "lastSeen": "2026-12-18T20:15:16Z",
       "reason": "missing appNewVersion"
     },
+    "airstats": {
+      "firstSeen": "2026-12-18T22:14:38Z",
+      "lastSeen": "2026-12-18T22:14:38Z",
+      "reason": "missing appNewVersion"
+    },
     "airtable": {
       "firstSeen": "2026-11-26T22:16:28Z",
       "lastSeen": "2026-12-18T20:15:35Z",
@@ -855,6 +860,11 @@
       "lastSeen": "2026-12-18T20:46:51Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "santa": {
+      "firstSeen": "2026-12-18T22:43:06Z",
+      "lastSeen": "2026-12-18T22:43:06Z",
+      "reason": "missing appNewVersion"
+    },
     "sassafraskeyaccess": {
       "firstSeen": "2026-11-26T22:41:36Z",
       "lastSeen": "2026-12-18T20:46:53Z",
@@ -985,6 +995,11 @@
       "lastSeen": "2026-12-18T20:51:20Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "thoriumreader": {
+      "firstSeen": "2026-12-18T22:48:30Z",
+      "lastSeen": "2026-12-18T22:48:30Z",
+      "reason": "missing appNewVersion"
+    },
     "thunderbird_intl": {
       "firstSeen": "2026-11-26T22:45:55Z",
       "lastSeen": "2026-12-18T20:53:02Z",
@@ -1114,6 +1129,11 @@
       "firstSeen": "2026-12-15T14:57:47Z",
       "lastSeen": "2026-12-18T20:57:26Z",
       "reason": "missing appNewVersion and downloadURL"
+    },
+    "xquartz": {
+      "firstSeen": "2026-12-18T22:52:44Z",
+      "lastSeen": "2026-12-18T22:52:44Z",
+      "reason": "missing appNewVersion"
     },
     "zappy": {
       "firstSeen": "2026-11-26T22:49:52Z",
