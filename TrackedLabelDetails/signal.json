@@ -273,5 +273,16 @@
     "name": "Signal",
     "timeStamp": "2026-12-17T22:44:55Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "8.39.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://updates.signal.org/desktop/signal-desktop-mac-universal-8.39.2.dmg",
+    "expectedTeamID": "U68MSDN6DR",
+    "label": "signal",
+    "name": "Signal",
+    "timeStamp": "2026-12-18T17:44:04Z",
+    "type": "dmg"
   }
 ]
