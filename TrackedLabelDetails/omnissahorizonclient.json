@@ -42,5 +42,16 @@
     "name": "Omnissa Horizon Client",
     "timeStamp": "2026-11-10T05:34:53Z",
     "type": "pkgInDmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "8.20.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://download3.omnissa.com/software/CART27FQ3_MAC_2609.1/Omnissa-Horizon-Client-2609-8.20.1-49466562639.dmg",
+    "expectedTeamID": "S2ZMFGQM93",
+    "label": "omnissahorizonclient",
+    "name": "Omnissa Horizon Client",
+    "timeStamp": "2026-12-18T12:46:17Z",
+    "type": "pkgInDmg"
   }
 ]
