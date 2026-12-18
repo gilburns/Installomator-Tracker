@@ -1,0 +1,41 @@
+{
+  "label": "ringcentralphone",
+  "labelFile": "fragments/labels/ringcentralphone.sh",
+  "pullRequests": [
+    {
+      "number": 3777,
+      "title": "Disable ringcentralphone.sh",
+      "url": "https://github.com/Installomator/Installomator/pull/3777",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-18T00:48:39Z",
+      "updatedAt": "2026-12-18T00:48:39Z",
+      "baseBranch": "main",
+      "headBranch": "ringcentralphone-disable",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "097c6f5f29471f021facbf4bf705e85622f63fcf",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "DISABLED",
+        "additions": 0,
+        "deletions": 0,
+        "path": "fragments/disabled/ringcentralphone.sh",
+        "previousPath": "fragments/labels/ringcentralphone.sh"
+      },
+      "labelsInPR": [
+        "ringcentralphone"
+      ]
+    }
+  ]
+}

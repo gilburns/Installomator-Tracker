@@ -1,0 +1,41 @@
+{
+  "label": "zoomoutlookplugin",
+  "labelFile": "fragments/labels/zoomoutlookplugin.sh",
+  "pullRequests": [
+    {
+      "number": 3774,
+      "title": "Disable zoomoutlookplugin.sh",
+      "url": "https://github.com/Installomator/Installomator/pull/3774",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-18T00:26:26Z",
+      "updatedAt": "2026-12-18T00:26:26Z",
+      "baseBranch": "main",
+      "headBranch": "zoomoutlookplugin-disable",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "87548e3251c2429391635ec08bd4d811a2008e20",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "DISABLED",
+        "additions": 0,
+        "deletions": 0,
+        "path": "fragments/disabled/zoomoutlookplugin.sh",
+        "previousPath": "fragments/labels/zoomoutlookplugin.sh"
+      },
+      "labelsInPR": [
+        "zoomoutlookplugin"
+      ]
+    }
+  ]
+}
