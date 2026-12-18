@@ -31,5 +31,17 @@
     "name": "Godot",
     "timeStamp": "2026-08-18T18:16:21Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.8",
+    "blockingProcesses": [],
+    "downloadURL": "https://godot-releases.nbg1.your-objectstorage.com/4.8-stable/Godot_v4.8-stable_macos.arm64.zip",
+    "downloadURLi386": "https://godot-releases.nbg1.your-objectstorage.com/4.8-stable/Godot_v4.8-stable_macos.x86_64.zip",
+    "expectedTeamID": "6K46PWY5DM",
+    "label": "godot",
+    "name": "Godot",
+    "timeStamp": "2026-12-18T20:30:10Z",
+    "type": "zip"
   }
 ]
