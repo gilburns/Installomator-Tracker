@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-16T11:02:32Z",
-      "updatedAt": "2026-12-16T11:02:32Z",
+      "updatedAt": "2026-12-18T03:00:32Z",
       "baseBranch": "main",
       "headBranch": "vernierspectralanalysis-release-feed",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-18T03:00:03Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",

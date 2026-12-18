@@ -12,24 +12,27 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-15T11:06:05Z",
-      "updatedAt": "2026-12-15T17:15:14Z",
+      "updatedAt": "2026-12-18T03:02:22Z",
       "baseBranch": "main",
       "headBranch": "fix/balenaetcher",
       "headRepository": "northalpha/Installomator",
       "prLabels": [
         "application"
       ],
-      "reviewDecision": "REVIEW_REQUIRED",
+      "reviewDecision": "APPROVED",
       "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-18T03:02:22Z"
+        },
         {
           "reviewer": "uurazzle",
           "state": "APPROVED",
           "submittedAt": "2026-12-15T17:15:14Z"
         }
       ],
-      "requestedReviewers": [
-        "gilburns"
-      ],
+      "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "a1db2e22899851781297353333de84545d6845ba",
