@@ -425,6 +425,11 @@
       "lastSeen": "2026-12-18T12:35:59Z",
       "reason": "missing appNewVersion"
     },
+    "huddly": {
+      "firstSeen": "2026-12-18T15:30:15Z",
+      "lastSeen": "2026-12-18T15:30:15Z",
+      "reason": "missing appNewVersion"
+    },
     "i1Profiler": {
       "firstSeen": "2026-11-26T22:31:23Z",
       "lastSeen": "2026-12-18T12:36:09Z",
@@ -439,6 +444,11 @@
       "firstSeen": "2026-11-26T22:31:39Z",
       "lastSeen": "2026-12-18T12:36:29Z",
       "reason": "missing appNewVersion and downloadURL"
+    },
+    "infinitealgebra2": {
+      "firstSeen": "2026-12-18T15:30:40Z",
+      "lastSeen": "2026-12-18T15:30:40Z",
+      "reason": "missing appNewVersion"
     },
     "ipvisionconnect": {
       "firstSeen": "2026-11-26T22:32:01Z",
