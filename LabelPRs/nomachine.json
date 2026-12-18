@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-17T23:17:20Z",
-      "updatedAt": "2026-12-17T23:17:26Z",
+      "updatedAt": "2026-12-18T02:56:08Z",
       "baseBranch": "main",
       "headBranch": "fix/nomachine-download-page",
       "headRepository": "perkolatte/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-18T02:55:55Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",

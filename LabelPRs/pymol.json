@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-11T23:08:06Z",
-      "updatedAt": "2026-12-11T23:08:27Z",
+      "updatedAt": "2026-12-18T02:54:51Z",
       "baseBranch": "main",
       "headBranch": "pymol-label-update",
       "headRepository": "uurazzle/Installomator",
@@ -20,9 +20,14 @@
         "application"
       ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-18T02:54:51Z"
+        }
+      ],
       "requestedReviewers": [
-        "gilburns",
         "acodega"
       ],
       "mergeable": "MERGEABLE",

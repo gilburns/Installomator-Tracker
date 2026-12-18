@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-16T06:25:12Z",
-      "updatedAt": "2026-12-17T21:06:36Z",
+      "updatedAt": "2026-12-18T02:53:25Z",
       "baseBranch": "main",
       "headBranch": "jamfcli-version-lookup",
       "headRepository": "turquoise-turtle/Installomator",
@@ -20,10 +20,15 @@
         "application"
       ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-18T02:53:25Z"
+        }
+      ],
       "requestedReviewers": [
-        "uurazzle",
-        "gilburns"
+        "uurazzle"
       ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",

@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-18T00:26:26Z",
-      "updatedAt": "2026-12-18T00:26:26Z",
+      "updatedAt": "2026-12-18T02:47:36Z",
       "baseBranch": "main",
       "headBranch": "zoomoutlookplugin-disable",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-18T02:47:36Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",

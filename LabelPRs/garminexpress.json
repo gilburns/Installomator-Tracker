@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-14T11:25:02Z",
-      "updatedAt": "2026-12-17T09:19:48Z",
+      "updatedAt": "2026-12-18T02:48:57Z",
       "baseBranch": "main",
       "headBranch": "updated_appNewVersion_garminexpress",
       "headRepository": "BonnierNews/Installomator",
@@ -20,9 +20,15 @@
         "application"
       ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-18T02:48:46Z"
+        }
+      ],
       "requestedReviewers": [
-        "gilburns"
+        "uurazzle"
       ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",

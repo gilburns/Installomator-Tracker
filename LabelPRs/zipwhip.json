@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-18T00:20:22Z",
-      "updatedAt": "2026-12-18T00:20:22Z",
+      "updatedAt": "2026-12-18T02:47:12Z",
       "baseBranch": "main",
       "headBranch": "zipwhip-disable",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-18T02:47:12Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
