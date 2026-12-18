@@ -9,5 +9,16 @@
     "name": "Find Any File",
     "timeStamp": "2026-07-03T15:46:03Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.7",
+    "blockingProcesses": [],
+    "downloadURL": "https://s3.amazonaws.com/files.tempel.org/FindAnyFile_2.7.zip",
+    "expectedTeamID": "25856V4B4X",
+    "label": "findanyfile",
+    "name": "Find Any File",
+    "timeStamp": "2026-12-18T14:29:25Z",
+    "type": "zip"
   }
 ]

@@ -45,5 +45,17 @@
     "name": "Sigil",
     "timeStamp": "2026-11-09T19:37:08Z",
     "type": "tbz"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.8.7",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/Sigil-Ebook/Sigil/releases/download/2.8.7/Sigil.app-2.8.7-Mac-arm64.txz",
+    "downloadURLi386": "https://github.com/Sigil-Ebook/Sigil/releases/download/2.8.7/Sigil.app-2.8.7-Mac-x86_64.txz",
+    "expectedTeamID": "2SMCVQU3CJ",
+    "label": "sigil",
+    "name": "Sigil",
+    "timeStamp": "2026-12-18T14:44:09Z",
+    "type": "tbz"
   }
 ]
