@@ -31,5 +31,16 @@
     "name": "Vivi",
     "timeStamp": "2026-12-16T02:56:19Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.12.6",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.vivi.io/app/Vivi-3.12.6.pkg",
+    "expectedTeamID": "3NRCUJ8TJC",
+    "label": "vivi",
+    "name": "Vivi",
+    "timeStamp": "2026-12-18T06:56:35Z",
+    "type": "pkg"
   }
 ]

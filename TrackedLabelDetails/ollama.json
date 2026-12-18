@@ -559,5 +559,16 @@
     "name": "Ollama",
     "timeStamp": "2026-12-17T01:39:01Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.40.24",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/ollama/ollama/releases/download/v0.40.24/Ollama-darwin.zip",
+    "expectedTeamID": "3MU9H2V9Y9",
+    "label": "ollama",
+    "name": "Ollama",
+    "timeStamp": "2026-12-18T06:46:32Z",
+    "type": "zip"
   }
 ]
