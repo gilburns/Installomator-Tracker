@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-18T00:46:24Z",
-      "updatedAt": "2026-12-18T02:45:15Z",
+      "updatedAt": "2026-12-19T08:19:17Z",
       "baseBranch": "main",
       "headBranch": "ringcentralapp-aliases",
       "headRepository": "turquoise-turtle/Installomator",
@@ -24,14 +24,14 @@
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "6c684d14dc789b0d0e833e9d570a1d934163b26a",
-      "commitCount": 2,
-      "commentCount": 1,
+      "headCommit": "bb81b6e2d20558ce088ecbc9f8094f3b858df719",
+      "commitCount": 3,
+      "commentCount": 2,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
         "additions": 4,
-        "deletions": 1
+        "deletions": 2
       },
       "labelsInPR": [
         "ringcentralapp"
