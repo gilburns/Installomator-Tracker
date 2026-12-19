@@ -200,6 +200,11 @@
       "lastSeen": "2026-12-19T01:24:57Z",
       "reason": "missing appNewVersion"
     },
+    "container": {
+      "firstSeen": "2026-12-19T02:29:02Z",
+      "lastSeen": "2026-12-19T02:29:02Z",
+      "reason": "invalid downloadURL"
+    },
     "craftmanagerforsketch": {
       "firstSeen": "2026-11-26T22:22:52Z",
       "lastSeen": "2026-12-19T01:25:52Z",
@@ -729,6 +734,11 @@
       "firstSeen": "2026-11-26T22:39:38Z",
       "lastSeen": "2026-12-19T01:47:17Z",
       "reason": "label does not set appNewVersion"
+    },
+    "podmandesktopairgap": {
+      "firstSeen": "2026-12-19T02:49:47Z",
+      "lastSeen": "2026-12-19T02:49:47Z",
+      "reason": "missing appNewVersion"
     },
     "portingkit": {
       "firstSeen": "2026-11-26T22:39:54Z",
