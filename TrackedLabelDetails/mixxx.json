@@ -10,5 +10,17 @@
     "name": "Mixxx",
     "timeStamp": "2026-08-25T18:30:18Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.5.7",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.mixxx.org/releases/2.5.7/mixxx-2.5.7-macosarm.dmg",
+    "downloadURLi386": "https://downloads.mixxx.org/releases/2.5.7/mixxx-2.5.7-macosintel.dmg",
+    "expectedTeamID": "JBLRSP95FC",
+    "label": "mixxx",
+    "name": "Mixxx",
+    "timeStamp": "2026-12-19T08:37:35Z",
+    "type": "dmg"
   }
 ]
