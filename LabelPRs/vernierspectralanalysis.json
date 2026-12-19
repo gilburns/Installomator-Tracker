@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-16T11:02:32Z",
-      "updatedAt": "2026-12-18T03:00:32Z",
+      "updatedAt": "2026-12-19T09:14:03Z",
       "baseBranch": "main",
       "headBranch": "vernierspectralanalysis-release-feed",
       "headRepository": "turquoise-turtle/Installomator",
@@ -20,24 +20,18 @@
         "application"
       ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [
-        {
-          "reviewer": "gilburns",
-          "state": "APPROVED",
-          "submittedAt": "2026-12-18T03:00:03Z"
-        }
-      ],
+      "reviews": [],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "5182f187beb327f59af83e1265749b18fd8f4081",
-      "commitCount": 1,
-      "commentCount": 0,
+      "headCommit": "814820419ae950a39069b356cc44710e94095e97",
+      "commitCount": 2,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
         "additions": 3,
-        "deletions": 2
+        "deletions": 3
       },
       "labelsInPR": [
         "vernierspectralanalysis"
