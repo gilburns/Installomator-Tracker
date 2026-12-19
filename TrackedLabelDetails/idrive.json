@@ -297,5 +297,18 @@
     "name": "IDrive",
     "timeStamp": "2026-12-19T00:47:59Z",
     "type": "pkgInDmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.0.1.6",
+    "blockingProcesses": [
+      "NONE"
+    ],
+    "downloadURL": "https://static.idriveonlinebackup.com/downloads/121926/IDrive.dmg",
+    "expectedTeamID": "JWDCNYZ922",
+    "label": "idrive",
+    "name": "IDrive",
+    "timeStamp": "2026-12-19T18:31:07Z",
+    "type": "pkgInDmg"
   }
 ]
