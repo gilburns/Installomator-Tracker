@@ -154,5 +154,17 @@
     "name": "Dropbox Enterprise",
     "timeStamp": "2026-12-03T06:51:26Z",
     "type": "pkg"
+  },
+  {
+    "appName": "Dropbox.app",
+    "appNewVersion": "282.4.9093",
+    "blockingProcesses": [],
+    "downloadURL": "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20282.4.9093.arm64.pkg",
+    "downloadURLi386": "https://edge.dropboxstatic.com/dbx-releng/client/Dropbox%20282.4.9093.x86_64.pkg",
+    "expectedTeamID": "G7HH3F8CAK",
+    "label": "dropboxenterprise",
+    "name": "Dropbox Enterprise",
+    "timeStamp": "2026-12-19T22:23:07Z",
+    "type": "pkg"
   }
 ]
