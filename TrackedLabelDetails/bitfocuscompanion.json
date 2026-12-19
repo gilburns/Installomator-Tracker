@@ -130,5 +130,17 @@
     "name": "Companion",
     "timeStamp": "2026-12-06T18:19:54Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "5.1.5",
+    "blockingProcesses": [],
+    "downloadURL": "https://cf-pub.bitfocus.io/companion/companion/companion-mac-arm64-5.1.5-10077-stable-16804076de.dmg",
+    "downloadURLi386": "https://cf-pub.bitfocus.io/companion/companion/companion-mac-x64-5.1.5-10077-stable-16804076de.dmg",
+    "expectedTeamID": "FGQ2G3HYBT",
+    "label": "bitfocuscompanion",
+    "name": "Companion",
+    "timeStamp": "2026-12-19T17:18:05Z",
+    "type": "dmg"
   }
 ]
