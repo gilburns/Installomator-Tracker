@@ -1,0 +1,39 @@
+{
+  "label": "applesfpro",
+  "labelFile": "fragments/labels/applesfpro.sh",
+  "pullRequests": [
+    {
+      "number": 3785,
+      "title": "applesfpro: update packageID for the new pkg",
+      "url": "https://github.com/Installomator/Installomator/pull/3785",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-19T13:45:55Z",
+      "updatedAt": "2026-12-19T13:45:55Z",
+      "baseBranch": "main",
+      "headBranch": "applesfpro-packageid",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "311320295d8c58233ee3977ccd6bcc4ff5aa4914",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 1,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "applesfpro"
+      ]
+    }
+  ]
+}
