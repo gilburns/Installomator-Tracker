@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-19T01:38:43Z",
-      "updatedAt": "2026-12-19T01:38:43Z",
+      "updatedAt": "2026-12-19T18:10:14Z",
       "baseBranch": "main",
       "headBranch": "simdesktop",
       "headRepository": "waleedlatif1/Installomator",
-      "prLabels": [],
-      "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "prLabels": [
+        "application"
+      ],
+      "reviewDecision": "CHANGES_REQUESTED",
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "CHANGES_REQUESTED",
+          "submittedAt": "2026-12-19T18:10:02Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
