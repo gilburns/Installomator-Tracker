@@ -53,5 +53,16 @@
     "name": "LinearMouse",
     "timeStamp": "2026-11-15T07:31:26Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.14.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/linearmouse/linearmouse/releases/download/v0.14.0/LinearMouse.dmg",
+    "expectedTeamID": "C5686NKYJ7",
+    "label": "linearmouse",
+    "name": "LinearMouse",
+    "timeStamp": "2026-12-19T10:31:54Z",
+    "type": "dmg"
   }
 ]
