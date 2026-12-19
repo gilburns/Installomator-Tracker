@@ -75,5 +75,16 @@
     "name": "Slashtype",
     "timeStamp": "2026-12-19T09:42:45Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.3.5",
+    "blockingProcesses": [],
+    "downloadURL": "https://slashtype.co/download/Slashtype-0.3.5.dmg",
+    "expectedTeamID": "ZX9KHY6763",
+    "label": "slashtype",
+    "name": "Slashtype",
+    "timeStamp": "2026-12-19T13:39:37Z",
+    "type": "dmg"
   }
 ]
