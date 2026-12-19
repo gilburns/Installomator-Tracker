@@ -1,0 +1,39 @@
+{
+  "label": "simdesktop",
+  "labelFile": "fragments/labels/simdesktop.sh",
+  "pullRequests": [
+    {
+      "number": 3783,
+      "title": "New label: simdesktop",
+      "url": "https://github.com/Installomator/Installomator/pull/3783",
+      "author": {
+        "login": "waleedlatif1",
+        "url": "https://github.com/waleedlatif1"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-19T01:38:43Z",
+      "updatedAt": "2026-12-19T01:38:43Z",
+      "baseBranch": "main",
+      "headBranch": "simdesktop",
+      "headRepository": "waleedlatif1/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "a434ecc4344e8bb8d12e3905fd773c2e7a5857e8",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 7,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "simdesktop"
+      ]
+    }
+  ]
+}
