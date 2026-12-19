@@ -350,6 +350,11 @@
       "lastSeen": "2026-12-18T20:29:26Z",
       "reason": "invalid appNewVersion"
     },
+    "githubcopilotforxcode": {
+      "firstSeen": "2026-12-19T00:46:13Z",
+      "lastSeen": "2026-12-19T00:46:13Z",
+      "reason": "missing appNewVersion"
+    },
     "googlejapaneseinput": {
       "firstSeen": "2026-11-26T22:30:28Z",
       "lastSeen": "2026-12-18T20:30:24Z",
@@ -464,6 +469,11 @@
       "firstSeen": "2026-12-18T20:33:03Z",
       "lastSeen": "2026-12-18T20:33:03Z",
       "reason": "missing appNewVersion"
+    },
+    "jasp": {
+      "firstSeen": "2026-12-19T00:49:15Z",
+      "lastSeen": "2026-12-19T00:49:15Z",
+      "reason": "invalid downloadURL"
     },
     "jdk20": {
       "firstSeen": "2026-11-26T22:32:40Z",
@@ -640,6 +650,11 @@
       "lastSeen": "2026-12-18T20:39:21Z",
       "reason": "label does not set appNewVersion"
     },
+    "mkuser": {
+      "firstSeen": "2026-12-19T00:54:57Z",
+      "lastSeen": "2026-12-19T00:54:57Z",
+      "reason": "missing appNewVersion"
+    },
     "mmhmm": {
       "firstSeen": "2026-11-26T22:37:11Z",
       "lastSeen": "2026-12-18T20:39:32Z",
@@ -684,6 +699,11 @@
       "firstSeen": "2026-11-26T22:37:39Z",
       "lastSeen": "2026-12-18T20:40:09Z",
       "reason": "label does not set appNewVersion"
+    },
+    "netbird": {
+      "firstSeen": "2026-12-19T00:55:54Z",
+      "lastSeen": "2026-12-19T00:55:54Z",
+      "reason": "missing appNewVersion"
     },
     "nomachine": {
       "firstSeen": "2026-11-26T22:38:03Z",
@@ -763,6 +783,11 @@
     "portingkit": {
       "firstSeen": "2026-11-26T22:39:54Z",
       "lastSeen": "2026-12-18T20:43:56Z",
+      "reason": "missing appNewVersion"
+    },
+    "pritunl": {
+      "firstSeen": "2026-12-19T00:58:24Z",
+      "lastSeen": "2026-12-19T00:58:24Z",
       "reason": "missing appNewVersion"
     },
     "proctortrack": {
