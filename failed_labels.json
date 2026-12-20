@@ -725,6 +725,11 @@
       "lastSeen": "2026-12-20T12:40:05Z",
       "reason": "label does not set appNewVersion"
     },
+    "popsql": {
+      "firstSeen": "2026-12-20T16:43:48Z",
+      "lastSeen": "2026-12-20T16:43:48Z",
+      "reason": "missing appNewVersion"
+    },
     "portingkit": {
       "firstSeen": "2026-11-26T22:39:54Z",
       "lastSeen": "2026-12-20T12:40:21Z",
