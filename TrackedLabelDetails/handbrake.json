@@ -9,5 +9,16 @@
     "name": "HandBrake",
     "timeStamp": "2026-07-03T15:47:34Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.12.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/HandBrake/HandBrake/releases/download/1.12.0/HandBrake-1.12.0.dmg",
+    "expectedTeamID": "5X9DE89KYV",
+    "label": "handbrake",
+    "name": "HandBrake",
+    "timeStamp": "2026-12-20T19:26:38Z",
+    "type": "dmg"
   }
 ]

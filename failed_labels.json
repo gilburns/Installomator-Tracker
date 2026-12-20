@@ -140,6 +140,11 @@
       "lastSeen": "2026-12-20T17:21:59Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blender": {
+      "firstSeen": "2026-12-20T19:17:21Z",
+      "lastSeen": "2026-12-20T19:17:21Z",
+      "reason": "missing appNewVersion"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2026-12-20T17:22:35Z",
@@ -413,6 +418,11 @@
     "hubstaff": {
       "firstSeen": "2026-11-26T22:31:15Z",
       "lastSeen": "2026-12-20T17:32:46Z",
+      "reason": "missing appNewVersion"
+    },
+    "huddly": {
+      "firstSeen": "2026-12-20T19:27:08Z",
+      "lastSeen": "2026-12-20T19:27:08Z",
       "reason": "missing appNewVersion"
     },
     "i1Profiler": {
@@ -805,6 +815,11 @@
       "lastSeen": "2026-12-20T17:43:14Z",
       "reason": "label does not set appNewVersion"
     },
+    "rodecentral": {
+      "firstSeen": "2026-12-20T19:37:15Z",
+      "lastSeen": "2026-12-20T19:37:15Z",
+      "reason": "missing appNewVersion"
+    },
     "rodeconnect": {
       "firstSeen": "2026-11-26T22:41:24Z",
       "lastSeen": "2026-12-20T17:43:22Z",
@@ -1094,6 +1109,11 @@
       "firstSeen": "2026-12-15T14:57:47Z",
       "lastSeen": "2026-12-20T17:51:06Z",
       "reason": "missing appNewVersion and downloadURL"
+    },
+    "xmind": {
+      "firstSeen": "2026-12-20T19:44:28Z",
+      "lastSeen": "2026-12-20T19:44:28Z",
+      "reason": "missing appNewVersion"
     },
     "zappy": {
       "firstSeen": "2026-11-26T22:49:52Z",
