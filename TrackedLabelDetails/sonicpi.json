@@ -22,5 +22,17 @@
     "name": "Sonic Pi",
     "timeStamp": "2026-08-07T06:44:59Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "5.1.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://sonic-pi.net/files/releases/v5.1.0/Sonic-Pi-for-Mac-arm64-v5.1.0.dmg",
+    "downloadURLi386": "https://sonic-pi.net/files/releases/v5.1.0/Sonic-Pi-for-Mac-x64-v5.1.0.dmg",
+    "expectedTeamID": "MM65S3L4NG",
+    "label": "sonicpi",
+    "name": "Sonic Pi",
+    "timeStamp": "2026-12-20T11:28:11Z",
+    "type": "dmg"
   }
 ]
