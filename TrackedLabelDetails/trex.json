@@ -9,5 +9,16 @@
     "name": "TRex",
     "timeStamp": "2026-07-03T16:06:40Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.1.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/amebalabs/TRex/releases/download/v2.1.0/TRex-2.1.0.zip",
+    "expectedTeamID": "X93LWC49WV",
+    "label": "trex",
+    "name": "TRex",
+    "timeStamp": "2026-12-20T17:48:38Z",
+    "type": "zip"
   }
 ]
