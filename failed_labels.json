@@ -340,6 +340,11 @@
       "lastSeen": "2026-12-20T07:28:27Z",
       "reason": "invalid appNewVersion"
     },
+    "gentilhomme": {
+      "firstSeen": "2026-12-20T08:30:23Z",
+      "lastSeen": "2026-12-20T08:30:23Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "googlejapaneseinput": {
       "firstSeen": "2026-11-26T22:30:28Z",
       "lastSeen": "2026-12-20T07:29:18Z",
@@ -413,6 +418,11 @@
     "hubstaff": {
       "firstSeen": "2026-11-26T22:31:15Z",
       "lastSeen": "2026-12-20T07:30:07Z",
+      "reason": "missing appNewVersion"
+    },
+    "huddly": {
+      "firstSeen": "2026-12-20T08:32:06Z",
+      "lastSeen": "2026-12-20T08:32:06Z",
       "reason": "missing appNewVersion"
     },
     "i1Profiler": {
