@@ -1129,6 +1129,16 @@
       "firstSeen": "2026-11-26T22:50:06Z",
       "lastSeen": "2026-12-19T21:50:12Z",
       "reason": "label does not set appNewVersion"
+    },
+    "zulujdk11": {
+      "firstSeen": "2026-12-20T01:10:06Z",
+      "lastSeen": "2026-12-20T01:10:06Z",
+      "reason": "invalid appNewVersion"
+    },
+    "zulujdk21": {
+      "firstSeen": "2026-12-20T01:11:57Z",
+      "lastSeen": "2026-12-20T01:11:57Z",
+      "reason": "invalid appNewVersion"
     }
   },
   "labelsHash": "bce4ce25513c5fd4e15ea52ce576211e5a8006e7f6ab545c5b1684429b7f50c9",
