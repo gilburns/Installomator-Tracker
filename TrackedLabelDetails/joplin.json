@@ -79,5 +79,17 @@
     "name": "Joplin",
     "timeStamp": "2026-11-19T17:32:02Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.7.27",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27-arm64.DMG",
+    "downloadURLi386": "https://github.com/laurent22/joplin/releases/download/v3.7.27/Joplin-3.7.27.dmg",
+    "expectedTeamID": "A9BXAFS6CT",
+    "label": "joplin",
+    "name": "Joplin",
+    "timeStamp": "2026-12-20T21:30:12Z",
+    "type": "dmg"
   }
 ]
