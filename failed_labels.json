@@ -2,2795 +2,1130 @@
   "failed": {
     "abstract": {
       "firstSeen": "2026-11-26T22:16:06Z",
-      "lastSeen": "2026-12-20T07:16:10Z",
+      "lastSeen": "2026-12-20T12:18:27Z",
       "reason": "missing appNewVersion"
     },
     "acroniscyberprotectconnect": {
       "firstSeen": "2026-11-26T22:16:08Z",
-      "lastSeen": "2026-12-20T07:16:12Z",
+      "lastSeen": "2026-12-20T12:18:29Z",
       "reason": "missing appNewVersion"
     },
     "acroniscyberprotectconnectagent": {
       "firstSeen": "2026-11-26T22:16:09Z",
-      "lastSeen": "2026-12-20T07:16:13Z",
+      "lastSeen": "2026-12-20T12:18:30Z",
       "reason": "missing appNewVersion"
     },
     "adobeconnect": {
       "firstSeen": "2026-11-26T22:16:11Z",
-      "lastSeen": "2026-12-20T07:16:14Z",
+      "lastSeen": "2026-12-20T12:18:32Z",
       "reason": "missing appNewVersion"
     },
     "adobereaderdc": {
       "firstSeen": "2026-11-26T22:16:13Z",
-      "lastSeen": "2026-12-20T07:16:17Z",
+      "lastSeen": "2026-12-20T12:18:35Z",
       "reason": "missing appNewVersion"
     },
     "airtable": {
       "firstSeen": "2026-11-26T22:16:28Z",
-      "lastSeen": "2026-12-20T07:16:34Z",
+      "lastSeen": "2026-12-20T12:18:50Z",
       "reason": "label does not set appNewVersion"
     },
     "altserver": {
       "firstSeen": "2026-11-26T22:16:35Z",
-      "lastSeen": "2026-12-20T07:16:41Z",
+      "lastSeen": "2026-12-20T12:18:57Z",
       "reason": "missing appNewVersion"
     },
     "amazonredshiftodbc": {
       "firstSeen": "2026-11-26T22:16:51Z",
-      "lastSeen": "2026-12-20T07:16:59Z",
+      "lastSeen": "2026-12-20T12:19:13Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "antcon": {
       "firstSeen": "2026-11-26T22:17:06Z",
-      "lastSeen": "2026-12-20T07:17:16Z",
+      "lastSeen": "2026-12-20T12:19:27Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "applenyfonts": {
       "firstSeen": "2026-11-26T22:17:18Z",
-      "lastSeen": "2026-12-20T07:17:27Z",
+      "lastSeen": "2026-12-20T12:19:38Z",
       "reason": "label does not set appNewVersion"
     },
     "appleprovideoformats": {
       "firstSeen": "2026-11-26T22:17:18Z",
-      "lastSeen": "2026-12-20T07:17:27Z",
+      "lastSeen": "2026-12-20T12:19:38Z",
       "reason": "label does not set appNewVersion"
     },
     "applesfarabic": {
       "firstSeen": "2026-11-26T22:17:18Z",
-      "lastSeen": "2026-12-20T07:17:27Z",
+      "lastSeen": "2026-12-20T12:19:38Z",
       "reason": "label does not set appNewVersion"
     },
     "applesfcompact": {
       "firstSeen": "2026-11-26T22:17:18Z",
-      "lastSeen": "2026-12-20T07:17:27Z",
+      "lastSeen": "2026-12-20T12:19:38Z",
       "reason": "label does not set appNewVersion"
     },
     "applesfmono": {
       "firstSeen": "2026-11-26T22:17:18Z",
-      "lastSeen": "2026-12-20T07:17:27Z",
+      "lastSeen": "2026-12-20T12:19:38Z",
       "reason": "label does not set appNewVersion"
     },
     "applesfpro": {
       "firstSeen": "2026-11-26T22:17:18Z",
-      "lastSeen": "2026-12-20T07:17:27Z",
+      "lastSeen": "2026-12-20T12:19:38Z",
       "reason": "label does not set appNewVersion"
     },
     "archimate": {
       "firstSeen": "2026-11-26T22:17:28Z",
-      "lastSeen": "2026-12-20T07:17:37Z",
+      "lastSeen": "2026-12-20T12:19:48Z",
       "reason": "missing appNewVersion"
     },
     "archiwareb2go": {
       "firstSeen": "2026-11-26T22:17:29Z",
-      "lastSeen": "2026-12-20T07:17:38Z",
+      "lastSeen": "2026-12-20T12:19:49Z",
       "reason": "missing appNewVersion"
     },
     "archiwarepst": {
       "firstSeen": "2026-11-26T22:17:30Z",
-      "lastSeen": "2026-12-20T07:17:39Z",
+      "lastSeen": "2026-12-20T12:19:50Z",
       "reason": "missing appNewVersion"
     },
     "arq7": {
       "firstSeen": "2026-11-26T22:17:34Z",
-      "lastSeen": "2026-12-20T07:17:44Z",
+      "lastSeen": "2026-12-20T12:19:55Z",
       "reason": "missing appNewVersion"
     },
     "asana": {
       "firstSeen": "2026-11-26T22:17:38Z",
-      "lastSeen": "2026-12-20T07:17:48Z",
+      "lastSeen": "2026-12-20T12:20:00Z",
       "reason": "label does not set appNewVersion"
     },
     "atext": {
       "firstSeen": "2026-11-26T22:17:40Z",
-      "lastSeen": "2026-12-20T07:17:50Z",
+      "lastSeen": "2026-12-20T12:20:02Z",
       "reason": "label does not set appNewVersion"
     },
     "atextlegacy": {
       "firstSeen": "2026-11-26T22:17:40Z",
-      "lastSeen": "2026-12-20T07:17:50Z",
+      "lastSeen": "2026-12-20T12:20:02Z",
       "reason": "label does not set appNewVersion"
-    },
-    "audacity4": {
-      "firstSeen": "2026-12-20T09:17:37Z",
-      "lastSeen": "2026-12-20T09:17:37Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "audiopen": {
-      "firstSeen": "2026-12-20T09:17:37Z",
-      "lastSeen": "2026-12-20T09:17:37Z",
-      "reason": "missing appNewVersion"
-    },
-    "autodeskfusion360admininstall": {
-      "firstSeen": "2026-12-20T09:17:37Z",
-      "lastSeen": "2026-12-20T09:17:37Z",
-      "reason": "missing appNewVersion"
-    },
-    "autodmg": {
-      "firstSeen": "2026-12-20T09:17:37Z",
-      "lastSeen": "2026-12-20T09:17:37Z",
-      "reason": "missing appNewVersion"
-    },
-    "automounter": {
-      "firstSeen": "2026-12-20T09:17:37Z",
-      "lastSeen": "2026-12-20T09:17:37Z",
-      "reason": "missing appNewVersion"
-    },
-    "autopkgr": {
-      "firstSeen": "2026-12-20T09:17:37Z",
-      "lastSeen": "2026-12-20T09:17:37Z",
-      "reason": "missing appNewVersion"
     },
     "avertouch": {
       "firstSeen": "2026-11-26T22:17:52Z",
-      "lastSeen": "2026-12-20T07:18:02Z",
+      "lastSeen": "2026-12-20T12:20:13Z",
       "reason": "missing appNewVersion"
     },
     "aviatrix": {
       "firstSeen": "2026-11-26T22:17:52Z",
-      "lastSeen": "2026-12-20T07:18:02Z",
+      "lastSeen": "2026-12-20T12:20:13Z",
       "reason": "label does not set appNewVersion"
-    },
-    "awdlguard": {
-      "firstSeen": "2026-12-20T09:17:37Z",
-      "lastSeen": "2026-12-20T09:17:37Z",
-      "reason": "missing appNewVersion"
-    },
-    "awscli2": {
-      "firstSeen": "2026-12-20T09:17:37Z",
-      "lastSeen": "2026-12-20T09:17:37Z",
-      "reason": "missing appNewVersion"
-    },
-    "awsvpnclient": {
-      "firstSeen": "2026-12-20T09:17:37Z",
-      "lastSeen": "2026-12-20T09:17:37Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "axurerp10": {
-      "firstSeen": "2026-12-20T09:17:37Z",
-      "lastSeen": "2026-12-20T09:17:37Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "backgroundmusic": {
-      "firstSeen": "2026-12-20T09:17:37Z",
-      "lastSeen": "2026-12-20T09:17:37Z",
-      "reason": "missing appNewVersion"
-    },
-    "backgrounds": {
-      "firstSeen": "2026-12-20T09:17:38Z",
-      "lastSeen": "2026-12-20T09:17:38Z",
-      "reason": "missing appNewVersion"
-    },
-    "balenaetcher": {
-      "firstSeen": "2026-12-20T09:17:38Z",
-      "lastSeen": "2026-12-20T09:17:38Z",
-      "reason": "missing appNewVersion"
     },
     "balsamiqwireframes": {
       "firstSeen": "2026-11-26T22:18:02Z",
-      "lastSeen": "2026-12-20T07:18:14Z",
+      "lastSeen": "2026-12-20T12:20:24Z",
       "reason": "label does not set appNewVersion"
-    },
-    "bambustudio": {
-      "firstSeen": "2026-12-20T09:17:38Z",
-      "lastSeen": "2026-12-20T09:17:38Z",
-      "reason": "missing appNewVersion"
-    },
-    "basecamp3": {
-      "firstSeen": "2026-12-20T09:17:38Z",
-      "lastSeen": "2026-12-20T09:17:38Z",
-      "reason": "missing appNewVersion and downloadURL"
     },
     "baseline": {
       "firstSeen": "2026-11-26T22:18:05Z",
-      "lastSeen": "2026-12-20T07:18:17Z",
+      "lastSeen": "2026-12-20T12:20:27Z",
       "reason": "label does not set appNewVersion"
     },
     "baseline-nodaemon": {
       "firstSeen": "2026-11-26T22:18:05Z",
-      "lastSeen": "2026-12-20T07:18:17Z",
+      "lastSeen": "2026-12-20T12:20:27Z",
       "reason": "label does not set appNewVersion"
-    },
-    "bbedit": {
-      "firstSeen": "2026-12-20T09:17:38Z",
-      "lastSeen": "2026-12-20T09:17:38Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "bbeditpkg": {
-      "firstSeen": "2026-12-20T09:17:38Z",
-      "lastSeen": "2026-12-20T09:17:38Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "beamstudio": {
-      "firstSeen": "2026-12-20T09:17:38Z",
-      "lastSeen": "2026-12-20T09:17:38Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "beekeeperstudio": {
-      "firstSeen": "2026-12-20T09:17:38Z",
-      "lastSeen": "2026-12-20T09:17:38Z",
-      "reason": "missing appNewVersion"
-    },
-    "beeperdesktop": {
-      "firstSeen": "2026-12-20T09:17:38Z",
-      "lastSeen": "2026-12-20T09:17:38Z",
-      "reason": "missing appNewVersion"
-    },
-    "betterdisplay": {
-      "firstSeen": "2026-12-20T09:17:38Z",
-      "lastSeen": "2026-12-20T09:17:38Z",
-      "reason": "missing appNewVersion"
-    },
-    "bettershot": {
-      "firstSeen": "2026-12-20T09:17:38Z",
-      "lastSeen": "2026-12-20T09:17:38Z",
-      "reason": "missing appNewVersion"
-    },
-    "bettertouchtool": {
-      "firstSeen": "2026-12-20T09:17:38Z",
-      "lastSeen": "2026-12-20T09:17:38Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "betterzip": {
-      "firstSeen": "2026-12-20T09:17:38Z",
-      "lastSeen": "2026-12-20T09:17:38Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "beyondcomparepro": {
-      "firstSeen": "2026-12-20T09:17:39Z",
-      "lastSeen": "2026-12-20T09:17:39Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "bezel": {
-      "firstSeen": "2026-12-20T09:17:39Z",
-      "lastSeen": "2026-12-20T09:17:39Z",
-      "reason": "missing appNewVersion"
-    },
-    "bibdesk": {
-      "firstSeen": "2026-12-20T09:17:39Z",
-      "lastSeen": "2026-12-20T09:17:39Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "bitfocuscompanion": {
-      "firstSeen": "2026-12-20T09:17:39Z",
-      "lastSeen": "2026-12-20T09:17:39Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "bitrix24": {
-      "firstSeen": "2026-12-20T09:17:39Z",
-      "lastSeen": "2026-12-20T09:17:39Z",
-      "reason": "missing appNewVersion"
-    },
-    "bitwarden": {
-      "firstSeen": "2026-12-20T09:17:39Z",
-      "lastSeen": "2026-12-20T09:17:39Z",
-      "reason": "missing appNewVersion"
-    },
-    "bitwigstudio": {
-      "firstSeen": "2026-12-20T09:17:39Z",
-      "lastSeen": "2026-12-20T09:17:39Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "blackhole16ch": {
-      "firstSeen": "2026-12-20T09:17:39Z",
-      "lastSeen": "2026-12-20T09:17:39Z",
-      "reason": "missing appNewVersion"
-    },
-    "blackhole2ch": {
-      "firstSeen": "2026-12-20T09:17:39Z",
-      "lastSeen": "2026-12-20T09:17:39Z",
-      "reason": "missing appNewVersion"
     },
     "blackhole64": {
       "firstSeen": "2026-11-26T22:18:38Z",
-      "lastSeen": "2026-12-20T07:18:51Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "blackmagicatemswitchers": {
-      "firstSeen": "2026-12-20T09:17:39Z",
-      "lastSeen": "2026-12-20T09:17:39Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "blackmagiccameras": {
-      "firstSeen": "2026-12-20T09:17:39Z",
-      "lastSeen": "2026-12-20T09:17:39Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "blackmagicconverters": {
-      "firstSeen": "2026-12-20T09:17:39Z",
-      "lastSeen": "2026-12-20T09:17:39Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "blackmagicdesktopvideo": {
-      "firstSeen": "2026-12-20T09:17:39Z",
-      "lastSeen": "2026-12-20T09:17:39Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "blackmagicultimatte": {
-      "firstSeen": "2026-12-20T09:17:40Z",
-      "lastSeen": "2026-12-20T09:17:40Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "blackmagicvideohub": {
-      "firstSeen": "2026-12-20T09:17:40Z",
-      "lastSeen": "2026-12-20T09:17:40Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "blackmagicwebpresenter": {
-      "firstSeen": "2026-12-20T09:17:40Z",
-      "lastSeen": "2026-12-20T09:17:40Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "blender": {
-      "firstSeen": "2026-12-20T09:17:40Z",
-      "lastSeen": "2026-12-20T09:17:40Z",
-      "reason": "missing appNewVersion"
-    },
-    "blitzit": {
-      "firstSeen": "2026-12-20T09:17:40Z",
-      "lastSeen": "2026-12-20T09:17:40Z",
-      "reason": "missing appNewVersion"
-    },
-    "blueprintconversionutility": {
-      "firstSeen": "2026-12-20T09:17:40Z",
-      "lastSeen": "2026-12-20T09:17:40Z",
-      "reason": "missing appNewVersion"
-    },
-    "boop": {
-      "firstSeen": "2026-12-20T09:17:40Z",
-      "lastSeen": "2026-12-20T09:17:40Z",
-      "reason": "missing appNewVersion"
-    },
-    "boxdrive": {
-      "firstSeen": "2026-12-20T09:17:40Z",
-      "lastSeen": "2026-12-20T09:17:40Z",
+      "lastSeen": "2026-12-20T12:20:59Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
-      "lastSeen": "2026-12-20T07:19:21Z",
+      "lastSeen": "2026-12-20T12:21:39Z",
       "reason": "label does not set appNewVersion"
     },
     "boxtools": {
       "firstSeen": "2026-11-26T22:19:06Z",
-      "lastSeen": "2026-12-20T07:19:21Z",
+      "lastSeen": "2026-12-20T12:21:39Z",
       "reason": "label does not set appNewVersion"
     },
     "bracketsio": {
       "firstSeen": "2026-12-15T02:29:29Z",
-      "lastSeen": "2026-12-20T07:19:22Z",
+      "lastSeen": "2026-12-20T12:21:41Z",
       "reason": "invalid downloadURL"
-    },
-    "brave": {
-      "firstSeen": "2026-12-20T09:17:40Z",
-      "lastSeen": "2026-12-20T09:17:40Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "bravepkg": {
-      "firstSeen": "2026-12-20T09:17:40Z",
-      "lastSeen": "2026-12-20T09:17:40Z",
-      "reason": "missing appNewVersion"
     },
     "brosix": {
       "firstSeen": "2026-11-26T22:19:11Z",
-      "lastSeen": "2026-12-20T07:19:25Z",
+      "lastSeen": "2026-12-20T12:21:43Z",
       "reason": "missing appNewVersion"
-    },
-    "browserosaurus": {
-      "firstSeen": "2026-12-20T09:17:40Z",
-      "lastSeen": "2026-12-20T09:17:40Z",
-      "reason": "missing appNewVersion"
-    },
-    "browserstacklocal": {
-      "firstSeen": "2026-12-20T09:17:40Z",
-      "lastSeen": "2026-12-20T09:17:40Z",
-      "reason": "missing appNewVersion"
-    },
-    "bruno": {
-      "firstSeen": "2026-12-20T09:17:40Z",
-      "lastSeen": "2026-12-20T09:17:40Z",
-      "reason": "missing appNewVersion"
-    },
-    "bugdom": {
-      "firstSeen": "2026-12-20T09:17:41Z",
-      "lastSeen": "2026-12-20T09:17:41Z",
-      "reason": "missing appNewVersion"
-    },
-    "bundle": {
-      "firstSeen": "2026-12-20T09:17:41Z",
-      "lastSeen": "2026-12-20T09:17:41Z",
-      "reason": "missing appNewVersion"
-    },
-    "burpsuitecommunityedition": {
-      "firstSeen": "2026-12-20T09:17:41Z",
-      "lastSeen": "2026-12-20T09:17:41Z",
-      "reason": "missing appNewVersion"
-    },
-    "burpsuiteprofessional": {
-      "firstSeen": "2026-12-20T09:17:41Z",
-      "lastSeen": "2026-12-20T09:17:41Z",
-      "reason": "missing appNewVersion"
-    },
-    "busycal": {
-      "firstSeen": "2026-12-20T09:17:41Z",
-      "lastSeen": "2026-12-20T09:17:41Z",
-      "reason": "missing appNewVersion"
-    },
-    "busycontacts": {
-      "firstSeen": "2026-12-20T09:17:41Z",
-      "lastSeen": "2026-12-20T09:17:41Z",
-      "reason": "missing appNewVersion"
-    },
-    "buttercup": {
-      "firstSeen": "2026-12-20T09:17:41Z",
-      "lastSeen": "2026-12-20T09:17:41Z",
-      "reason": "missing appNewVersion"
-    },
-    "buzz": {
-      "firstSeen": "2026-12-20T09:17:41Z",
-      "lastSeen": "2026-12-20T09:17:41Z",
-      "reason": "missing appNewVersion"
-    },
-    "caffeine": {
-      "firstSeen": "2026-12-20T09:17:41Z",
-      "lastSeen": "2026-12-20T09:17:41Z",
-      "reason": "missing appNewVersion"
-    },
-    "cakebrew": {
-      "firstSeen": "2026-12-20T09:17:41Z",
-      "lastSeen": "2026-12-20T09:17:41Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "calcservice": {
-      "firstSeen": "2026-12-20T09:17:41Z",
-      "lastSeen": "2026-12-20T09:17:41Z",
-      "reason": "missing appNewVersion and downloadURL"
     },
     "calibre": {
       "firstSeen": "2026-12-20T06:24:51Z",
-      "lastSeen": "2026-12-20T07:19:47Z",
-      "reason": "missing appNewVersion"
-    },
-    "calibriteprofiler": {
-      "firstSeen": "2026-12-20T09:17:41Z",
-      "lastSeen": "2026-12-20T09:17:41Z",
-      "reason": "missing appNewVersion"
-    },
-    "cameracontroller": {
-      "firstSeen": "2026-12-20T09:17:41Z",
-      "lastSeen": "2026-12-20T09:17:41Z",
-      "reason": "missing appNewVersion"
-    },
-    "camostudio": {
-      "firstSeen": "2026-12-20T09:17:41Z",
-      "lastSeen": "2026-12-20T09:17:41Z",
-      "reason": "missing appNewVersion"
-    },
-    "camtasia2019": {
-      "firstSeen": "2026-12-20T09:17:41Z",
-      "lastSeen": "2026-12-20T09:17:41Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "camtasia2020": {
-      "firstSeen": "2026-12-20T09:17:42Z",
-      "lastSeen": "2026-12-20T09:17:42Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "camtasia2021": {
-      "firstSeen": "2026-12-20T09:17:42Z",
-      "lastSeen": "2026-12-20T09:17:42Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "camtasia2022": {
-      "firstSeen": "2026-12-20T09:17:42Z",
-      "lastSeen": "2026-12-20T09:17:42Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "camtasia2023": {
-      "firstSeen": "2026-12-20T09:17:42Z",
-      "lastSeen": "2026-12-20T09:17:42Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "camtasia2024": {
-      "firstSeen": "2026-12-20T09:17:42Z",
-      "lastSeen": "2026-12-20T09:17:42Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "camtasia2025": {
-      "firstSeen": "2026-12-20T09:17:42Z",
-      "lastSeen": "2026-12-20T09:17:42Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "camtasia2026": {
-      "firstSeen": "2026-12-20T09:17:42Z",
-      "lastSeen": "2026-12-20T09:17:42Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "camunda": {
-      "firstSeen": "2026-12-20T09:17:42Z",
-      "lastSeen": "2026-12-20T09:17:42Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "canva": {
-      "firstSeen": "2026-12-20T09:17:42Z",
-      "lastSeen": "2026-12-20T09:17:42Z",
-      "reason": "missing appNewVersion"
-    },
-    "capcut": {
-      "firstSeen": "2026-12-20T09:17:42Z",
-      "lastSeen": "2026-12-20T09:17:42Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "captureone": {
-      "firstSeen": "2026-12-20T09:17:42Z",
-      "lastSeen": "2026-12-20T09:17:42Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "carboncopycloner": {
-      "firstSeen": "2026-12-20T09:17:42Z",
-      "lastSeen": "2026-12-20T09:17:42Z",
+      "lastSeen": "2026-12-20T12:22:05Z",
       "reason": "missing appNewVersion"
     },
     "cardpresso": {
       "firstSeen": "2026-11-26T22:19:53Z",
-      "lastSeen": "2026-12-20T07:20:10Z",
-      "reason": "missing appNewVersion"
-    },
-    "catoclient": {
-      "firstSeen": "2026-12-20T09:17:42Z",
-      "lastSeen": "2026-12-20T09:17:42Z",
-      "reason": "missing appNewVersion"
-    },
-    "charles": {
-      "firstSeen": "2026-12-20T09:17:42Z",
-      "lastSeen": "2026-12-20T09:17:42Z",
-      "reason": "missing appNewVersion"
-    },
-    "chatgpt": {
-      "firstSeen": "2026-12-20T09:17:42Z",
-      "lastSeen": "2026-12-20T09:17:42Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "chatgptclassic": {
-      "firstSeen": "2026-12-20T09:17:43Z",
-      "lastSeen": "2026-12-20T09:17:43Z",
+      "lastSeen": "2026-12-20T12:22:24Z",
       "reason": "missing appNewVersion"
     },
     "chatwork": {
       "firstSeen": "2026-11-26T22:19:56Z",
-      "lastSeen": "2026-12-20T07:20:14Z",
+      "lastSeen": "2026-12-20T12:22:27Z",
       "reason": "label does not set appNewVersion"
-    },
-    "checkpointsase": {
-      "firstSeen": "2026-12-20T09:17:43Z",
-      "lastSeen": "2026-12-20T09:17:43Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "chemdoodle": {
-      "firstSeen": "2026-12-20T09:17:43Z",
-      "lastSeen": "2026-12-20T09:17:43Z",
-      "reason": "missing appNewVersion"
-    },
-    "chemdoodle3d": {
-      "firstSeen": "2026-12-20T09:17:43Z",
-      "lastSeen": "2026-12-20T09:17:43Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudioatomika": {
-      "firstSeen": "2026-12-20T09:17:43Z",
-      "lastSeen": "2026-12-20T09:17:43Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudioblue3": {
-      "firstSeen": "2026-12-20T09:17:43Z",
-      "lastSeen": "2026-12-20T09:17:43Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudioca2600": {
-      "firstSeen": "2026-12-20T09:17:43Z",
-      "lastSeen": "2026-12-20T09:17:43Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiochroma": {
-      "firstSeen": "2026-12-20T09:17:43Z",
-      "lastSeen": "2026-12-20T09:17:43Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiocr78": {
-      "firstSeen": "2026-12-20T09:17:43Z",
-      "lastSeen": "2026-12-20T09:17:43Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiodco106": {
-      "firstSeen": "2026-12-20T09:17:43Z",
-      "lastSeen": "2026-12-20T09:17:43Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiodreamsynth": {
-      "firstSeen": "2026-12-20T09:17:43Z",
-      "lastSeen": "2026-12-20T09:17:43Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudioeightvoice": {
-      "firstSeen": "2026-12-20T09:17:43Z",
-      "lastSeen": "2026-12-20T09:17:43Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudioelkax": {
-      "firstSeen": "2026-12-20T09:17:43Z",
-      "lastSeen": "2026-12-20T09:17:43Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiogalacticreverb": {
-      "firstSeen": "2026-12-20T09:17:43Z",
-      "lastSeen": "2026-12-20T09:17:43Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiogx80": {
-      "firstSeen": "2026-12-20T09:17:44Z",
-      "lastSeen": "2026-12-20T09:17:44Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudioharmonia": {
-      "firstSeen": "2026-12-20T09:17:44Z",
-      "lastSeen": "2026-12-20T09:17:44Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiolowdown": {
-      "firstSeen": "2026-12-20T09:17:44Z",
-      "lastSeen": "2026-12-20T09:17:44Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiomemorymode": {
-      "firstSeen": "2026-12-20T09:17:44Z",
-      "lastSeen": "2026-12-20T09:17:44Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiomercury4": {
-      "firstSeen": "2026-12-20T09:17:44Z",
-      "lastSeen": "2026-12-20T09:17:44Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiomercury6": {
-      "firstSeen": "2026-12-20T09:17:44Z",
-      "lastSeen": "2026-12-20T09:17:44Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiominiverse": {
-      "firstSeen": "2026-12-20T09:17:44Z",
-      "lastSeen": "2026-12-20T09:17:44Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiomoduledesigner": {
-      "firstSeen": "2026-12-20T09:17:44Z",
-      "lastSeen": "2026-12-20T09:17:44Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudionovachord": {
-      "firstSeen": "2026-12-20T09:17:44Z",
-      "lastSeen": "2026-12-20T09:17:44Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiooctavecat": {
-      "firstSeen": "2026-12-20T09:17:44Z",
-      "lastSeen": "2026-12-20T09:17:44Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiopolymode": {
-      "firstSeen": "2026-12-20T09:17:44Z",
-      "lastSeen": "2026-12-20T09:17:44Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudioprosoloist": {
-      "firstSeen": "2026-12-20T09:17:44Z",
-      "lastSeen": "2026-12-20T09:17:44Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiops20": {
-      "firstSeen": "2026-12-20T09:17:44Z",
-      "lastSeen": "2026-12-20T09:17:44Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiops3300": {
-      "firstSeen": "2026-12-20T09:17:44Z",
-      "lastSeen": "2026-12-20T09:17:44Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudioquadra": {
-      "firstSeen": "2026-12-20T09:17:44Z",
-      "lastSeen": "2026-12-20T09:17:44Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiorackmode": {
-      "firstSeen": "2026-12-20T09:17:44Z",
-      "lastSeen": "2026-12-20T09:17:44Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiosines": {
-      "firstSeen": "2026-12-20T09:17:45Z",
-      "lastSeen": "2026-12-20T09:17:45Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiosolovox": {
-      "firstSeen": "2026-12-20T09:17:45Z",
-      "lastSeen": "2026-12-20T09:17:45Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiostardust201": {
-      "firstSeen": "2026-12-20T09:17:45Z",
-      "lastSeen": "2026-12-20T09:17:45Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiosurrealisticmg1plus": {
-      "firstSeen": "2026-12-20T09:17:45Z",
-      "lastSeen": "2026-12-20T09:17:45Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiosync": {
-      "firstSeen": "2026-12-20T09:17:45Z",
-      "lastSeen": "2026-12-20T09:17:45Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiosynthesizerexpander": {
-      "firstSeen": "2026-12-20T09:17:45Z",
-      "lastSeen": "2026-12-20T09:17:45Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiovoltagemodular": {
-      "firstSeen": "2026-12-20T09:17:45Z",
-      "lastSeen": "2026-12-20T09:17:45Z",
-      "reason": "missing appNewVersion"
-    },
-    "cherryaudiowurlybird140b": {
-      "firstSeen": "2026-12-20T09:17:45Z",
-      "lastSeen": "2026-12-20T09:17:45Z",
-      "reason": "missing appNewVersion"
     },
     "chromeremotedesktop": {
       "firstSeen": "2026-11-26T22:21:04Z",
-      "lastSeen": "2026-12-20T07:21:25Z",
+      "lastSeen": "2026-12-20T12:23:41Z",
       "reason": "missing appNewVersion"
-    },
-    "chronoagent": {
-      "firstSeen": "2026-12-20T09:17:45Z",
-      "lastSeen": "2026-12-20T09:17:45Z",
-      "reason": "missing appNewVersion"
-    },
-    "chronosync": {
-      "firstSeen": "2026-12-20T09:17:45Z",
-      "lastSeen": "2026-12-20T09:17:45Z",
-      "reason": "missing appNewVersion"
-    },
-    "cinema4d": {
-      "firstSeen": "2026-12-20T09:17:45Z",
-      "lastSeen": "2026-12-20T09:17:45Z",
-      "reason": "missing appNewVersion and downloadURL"
     },
     "cinema4d2023": {
       "firstSeen": "2026-11-26T22:21:08Z",
-      "lastSeen": "2026-12-20T07:21:28Z",
+      "lastSeen": "2026-12-20T12:23:44Z",
       "reason": "missing appNewVersion"
-    },
-    "cinema4d2024": {
-      "firstSeen": "2026-12-20T09:17:45Z",
-      "lastSeen": "2026-12-20T09:17:45Z",
-      "reason": "missing appNewVersion"
-    },
-    "cinema4d2025": {
-      "firstSeen": "2026-12-20T09:17:45Z",
-      "lastSeen": "2026-12-20T09:17:45Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "cinema4d2026": {
-      "firstSeen": "2026-12-20T09:17:45Z",
-      "lastSeen": "2026-12-20T09:17:45Z",
-      "reason": "missing appNewVersion and downloadURL"
     },
     "cisdemdocumentreader": {
       "firstSeen": "2026-11-26T22:21:13Z",
-      "lastSeen": "2026-12-20T07:21:33Z",
-      "reason": "missing appNewVersion"
-    },
-    "citrixworkspace": {
-      "firstSeen": "2026-12-20T09:17:45Z",
-      "lastSeen": "2026-12-20T09:17:45Z",
-      "reason": "missing appNewVersion"
-    },
-    "claricopilot": {
-      "firstSeen": "2026-12-20T09:17:45Z",
-      "lastSeen": "2026-12-20T09:17:45Z",
-      "reason": "missing appNewVersion"
-    },
-    "claudedesktop": {
-      "firstSeen": "2026-12-20T09:17:45Z",
-      "lastSeen": "2026-12-20T09:17:45Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "cleanshotx": {
-      "firstSeen": "2026-12-20T09:17:46Z",
-      "lastSeen": "2026-12-20T09:17:46Z",
+      "lastSeen": "2026-12-20T12:23:49Z",
       "reason": "missing appNewVersion"
     },
     "cleartouchcollage": {
       "firstSeen": "2026-11-26T22:21:16Z",
-      "lastSeen": "2026-12-20T07:21:36Z",
+      "lastSeen": "2026-12-20T12:23:52Z",
       "reason": "label does not set appNewVersion"
     },
     "clevershare2": {
       "firstSeen": "2026-11-26T22:21:17Z",
-      "lastSeen": "2026-12-20T07:21:37Z",
+      "lastSeen": "2026-12-20T12:23:52Z",
       "reason": "missing appNewVersion and downloadURL"
-    },
-    "clickshare": {
-      "firstSeen": "2026-12-20T09:17:46Z",
-      "lastSeen": "2026-12-20T09:17:46Z",
-      "reason": "missing appNewVersion"
-    },
-    "clickup": {
-      "firstSeen": "2026-12-20T09:17:46Z",
-      "lastSeen": "2026-12-20T09:17:46Z",
-      "reason": "missing appNewVersion"
     },
     "clipgrab": {
       "firstSeen": "2026-11-26T22:22:05Z",
-      "lastSeen": "2026-12-20T07:22:11Z",
-      "reason": "missing appNewVersion"
-    },
-    "clipy": {
-      "firstSeen": "2026-12-20T09:17:46Z",
-      "lastSeen": "2026-12-20T09:17:46Z",
-      "reason": "missing appNewVersion"
-    },
-    "clop": {
-      "firstSeen": "2026-12-20T09:17:46Z",
-      "lastSeen": "2026-12-20T09:17:46Z",
-      "reason": "missing appNewVersion"
-    },
-    "closeio": {
-      "firstSeen": "2026-12-20T09:17:46Z",
-      "lastSeen": "2026-12-20T09:17:46Z",
-      "reason": "missing appNewVersion"
-    },
-    "cloudflarewarp": {
-      "firstSeen": "2026-12-20T09:17:46Z",
-      "lastSeen": "2026-12-20T09:17:46Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "cloudtalk": {
-      "firstSeen": "2026-12-20T09:17:46Z",
-      "lastSeen": "2026-12-20T09:17:46Z",
-      "reason": "missing appNewVersion"
-    },
-    "cloudya": {
-      "firstSeen": "2026-12-20T09:17:46Z",
-      "lastSeen": "2026-12-20T09:17:46Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "clue": {
-      "firstSeen": "2026-12-20T09:17:46Z",
-      "lastSeen": "2026-12-20T09:17:46Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "cluefull": {
-      "firstSeen": "2026-12-20T09:17:46Z",
-      "lastSeen": "2026-12-20T09:17:46Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "cmake": {
-      "firstSeen": "2026-12-20T09:17:46Z",
-      "lastSeen": "2026-12-20T09:17:46Z",
-      "reason": "missing appNewVersion"
-    },
-    "cocoapods": {
-      "firstSeen": "2026-12-20T09:17:46Z",
-      "lastSeen": "2026-12-20T09:17:46Z",
-      "reason": "missing appNewVersion"
-    },
-    "coconutbattery": {
-      "firstSeen": "2026-12-20T09:17:46Z",
-      "lastSeen": "2026-12-20T09:17:46Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "codemeter": {
-      "firstSeen": "2026-12-20T09:17:47Z",
-      "lastSeen": "2026-12-20T09:17:47Z",
-      "reason": "missing appNewVersion"
-    },
-    "coderunner": {
-      "firstSeen": "2026-12-20T09:17:47Z",
-      "lastSeen": "2026-12-20T09:17:47Z",
-      "reason": "missing appNewVersion"
-    },
-    "colourcontrastanalyser": {
-      "firstSeen": "2026-12-20T09:17:47Z",
-      "lastSeen": "2026-12-20T09:17:47Z",
-      "reason": "missing appNewVersion"
-    },
-    "comet": {
-      "firstSeen": "2026-12-20T09:17:47Z",
-      "lastSeen": "2026-12-20T09:17:47Z",
-      "reason": "missing appNewVersion"
-    },
-    "comfyui": {
-      "firstSeen": "2026-12-20T09:17:47Z",
-      "lastSeen": "2026-12-20T09:17:47Z",
-      "reason": "missing appNewVersion"
-    },
-    "commandpost": {
-      "firstSeen": "2026-12-20T09:17:47Z",
-      "lastSeen": "2026-12-20T09:17:47Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "conductor": {
-      "firstSeen": "2026-12-20T09:17:47Z",
-      "lastSeen": "2026-12-20T09:17:47Z",
-      "reason": "missing appNewVersion"
-    },
-    "connectfonts": {
-      "firstSeen": "2026-12-20T09:17:47Z",
-      "lastSeen": "2026-12-20T09:17:47Z",
-      "reason": "missing appNewVersion"
-    },
-    "container": {
-      "firstSeen": "2026-12-20T09:17:47Z",
-      "lastSeen": "2026-12-20T09:17:47Z",
-      "reason": "missing appNewVersion"
-    },
-    "containermanager": {
-      "firstSeen": "2026-12-20T09:17:47Z",
-      "lastSeen": "2026-12-20T09:17:47Z",
-      "reason": "missing appNewVersion"
-    },
-    "cormorant": {
-      "firstSeen": "2026-12-20T09:17:47Z",
-      "lastSeen": "2026-12-20T09:17:47Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "cortexcode": {
-      "firstSeen": "2026-12-20T09:17:47Z",
-      "lastSeen": "2026-12-20T09:17:47Z",
-      "reason": "missing appNewVersion"
-    },
-    "coteditor": {
-      "firstSeen": "2026-12-20T09:17:47Z",
-      "lastSeen": "2026-12-20T09:17:47Z",
+      "lastSeen": "2026-12-20T12:24:12Z",
       "reason": "missing appNewVersion"
     },
     "craftmanagerforsketch": {
       "firstSeen": "2026-11-26T22:22:52Z",
-      "lastSeen": "2026-12-20T07:22:58Z",
+      "lastSeen": "2026-12-20T12:24:57Z",
       "reason": "missing appNewVersion"
     },
     "crashplan": {
       "firstSeen": "2026-12-15T02:33:32Z",
-      "lastSeen": "2026-12-20T07:22:59Z",
+      "lastSeen": "2026-12-20T12:24:59Z",
       "reason": "invalid appNewVersion"
-    },
-    "crashplansmb": {
-      "firstSeen": "2026-12-20T09:17:47Z",
-      "lastSeen": "2026-12-20T09:17:47Z",
-      "reason": "missing appNewVersion"
-    },
-    "creativeforcehue": {
-      "firstSeen": "2026-12-20T09:17:47Z",
-      "lastSeen": "2026-12-20T09:17:47Z",
-      "reason": "missing appNewVersion"
-    },
-    "creativeforcekelvin": {
-      "firstSeen": "2026-12-20T09:17:48Z",
-      "lastSeen": "2026-12-20T09:17:48Z",
-      "reason": "missing appNewVersion"
-    },
-    "creativeforceluma": {
-      "firstSeen": "2026-12-20T09:17:48Z",
-      "lastSeen": "2026-12-20T09:17:48Z",
-      "reason": "missing appNewVersion"
-    },
-    "creativeforcetriad": {
-      "firstSeen": "2026-12-20T09:17:48Z",
-      "lastSeen": "2026-12-20T09:17:48Z",
-      "reason": "missing appNewVersion"
-    },
-    "cricutdesignspace": {
-      "firstSeen": "2026-12-20T09:17:48Z",
-      "lastSeen": "2026-12-20T09:17:48Z",
-      "reason": "missing appNewVersion"
-    },
-    "crisp": {
-      "firstSeen": "2026-12-20T09:17:48Z",
-      "lastSeen": "2026-12-20T09:17:48Z",
-      "reason": "missing appNewVersion"
     },
     "cryptomator": {
       "firstSeen": "2026-12-08T16:26:09Z",
-      "lastSeen": "2026-12-20T07:23:16Z",
+      "lastSeen": "2026-12-20T12:25:15Z",
       "reason": "downloadURL not found (HTTP 404)"
-    },
-    "crystalfetch": {
-      "firstSeen": "2026-12-20T09:17:48Z",
-      "lastSeen": "2026-12-20T09:17:48Z",
-      "reason": "missing appNewVersion"
-    },
-    "cursorai": {
-      "firstSeen": "2026-12-20T09:17:48Z",
-      "lastSeen": "2026-12-20T09:17:48Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "cyberduck": {
-      "firstSeen": "2026-12-20T09:17:48Z",
-      "lastSeen": "2026-12-20T09:17:48Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "cycling74max": {
-      "firstSeen": "2026-12-20T09:17:48Z",
-      "lastSeen": "2026-12-20T09:17:48Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "cytoscape": {
-      "firstSeen": "2026-12-20T09:17:48Z",
-      "lastSeen": "2026-12-20T09:17:48Z",
-      "reason": "missing appNewVersion"
-    },
-    "daisydisk": {
-      "firstSeen": "2026-12-20T09:17:48Z",
-      "lastSeen": "2026-12-20T09:17:48Z",
-      "reason": "missing appNewVersion"
-    },
-    "dangerzone": {
-      "firstSeen": "2026-12-20T09:17:48Z",
-      "lastSeen": "2026-12-20T09:17:48Z",
-      "reason": "missing appNewVersion"
-    },
-    "darktable": {
-      "firstSeen": "2026-12-20T09:17:48Z",
-      "lastSeen": "2026-12-20T09:17:48Z",
-      "reason": "missing appNewVersion"
-    },
-    "daruma": {
-      "firstSeen": "2026-12-20T09:17:48Z",
-      "lastSeen": "2026-12-20T09:17:48Z",
-      "reason": "missing appNewVersion"
-    },
-    "davinciresolvestudio": {
-      "firstSeen": "2026-12-20T09:17:49Z",
-      "lastSeen": "2026-12-20T09:17:49Z",
-      "reason": "missing appNewVersion and downloadURL"
     },
     "daylite": {
       "firstSeen": "2026-11-26T22:23:26Z",
-      "lastSeen": "2026-12-20T07:23:33Z",
+      "lastSeen": "2026-12-20T12:25:29Z",
       "reason": "missing appNewVersion"
-    },
-    "dbeaverce": {
-      "firstSeen": "2026-12-20T09:17:49Z",
-      "lastSeen": "2026-12-20T09:17:49Z",
-      "reason": "missing appNewVersion"
-    },
-    "dbeaverteam": {
-      "firstSeen": "2026-12-20T09:17:49Z",
-      "lastSeen": "2026-12-20T09:17:49Z",
-      "reason": "missing appNewVersion"
-    },
-    "dbgate": {
-      "firstSeen": "2026-12-20T09:17:49Z",
-      "lastSeen": "2026-12-20T09:17:49Z",
-      "reason": "missing appNewVersion"
-    },
-    "dbvisualizer": {
-      "firstSeen": "2026-12-20T09:17:49Z",
-      "lastSeen": "2026-12-20T09:17:49Z",
-      "reason": "missing appNewVersion"
-    },
-    "dcpomatic": {
-      "firstSeen": "2026-12-20T09:17:49Z",
-      "lastSeen": "2026-12-20T09:17:49Z",
-      "reason": "missing appNewVersion"
-    },
-    "decimatorucp": {
-      "firstSeen": "2026-12-20T09:17:49Z",
-      "lastSeen": "2026-12-20T09:17:49Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "dedoose": {
-      "firstSeen": "2026-12-20T09:17:49Z",
-      "lastSeen": "2026-12-20T09:17:49Z",
-      "reason": "missing appNewVersion"
-    },
-    "deepl": {
-      "firstSeen": "2026-12-20T09:17:49Z",
-      "lastSeen": "2026-12-20T09:17:49Z",
-      "reason": "missing appNewVersion"
-    },
-    "deezer": {
-      "firstSeen": "2026-12-20T09:17:49Z",
-      "lastSeen": "2026-12-20T09:17:49Z",
-      "reason": "missing appNewVersion"
-    },
-    "defaultfolderx": {
-      "firstSeen": "2026-12-20T09:17:49Z",
-      "lastSeen": "2026-12-20T09:17:49Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "deon": {
-      "firstSeen": "2026-12-20T09:17:49Z",
-      "lastSeen": "2026-12-20T09:17:49Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "deon-cloud": {
-      "firstSeen": "2026-12-20T09:17:49Z",
-      "lastSeen": "2026-12-20T09:17:49Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "deon-onprem": {
-      "firstSeen": "2026-12-20T09:17:49Z",
-      "lastSeen": "2026-12-20T09:17:49Z",
-      "reason": "missing appNewVersion and downloadURL"
     },
     "depnotify": {
       "firstSeen": "2026-11-26T22:24:00Z",
-      "lastSeen": "2026-12-20T07:24:06Z",
+      "lastSeen": "2026-12-20T12:26:00Z",
       "reason": "label does not set appNewVersion"
-    },
-    "deskpad": {
-      "firstSeen": "2026-12-20T09:17:49Z",
-      "lastSeen": "2026-12-20T09:17:49Z",
-      "reason": "missing appNewVersion"
-    },
-    "desktoppr": {
-      "firstSeen": "2026-12-20T09:17:50Z",
-      "lastSeen": "2026-12-20T09:17:50Z",
-      "reason": "missing appNewVersion"
-    },
-    "detectxswift": {
-      "firstSeen": "2026-12-20T09:17:50Z",
-      "lastSeen": "2026-12-20T09:17:50Z",
-      "reason": "missing appNewVersion"
     },
     "determinate": {
       "firstSeen": "2026-11-26T22:24:04Z",
-      "lastSeen": "2026-12-20T07:24:09Z",
+      "lastSeen": "2026-12-20T12:26:04Z",
       "reason": "invalid downloadURL"
-    },
-    "devin": {
-      "firstSeen": "2026-12-20T09:17:50Z",
-      "lastSeen": "2026-12-20T09:17:50Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "devonthink": {
-      "firstSeen": "2026-12-20T09:17:50Z",
-      "lastSeen": "2026-12-20T09:17:50Z",
-      "reason": "invalid appNewVersion"
-    },
-    "dfublasterpro": {
-      "firstSeen": "2026-12-20T09:17:50Z",
-      "lastSeen": "2026-12-20T09:17:50Z",
-      "reason": "missing appNewVersion"
-    },
-    "dia": {
-      "firstSeen": "2026-12-20T09:17:50Z",
-      "lastSeen": "2026-12-20T09:17:50Z",
-      "reason": "missing appNewVersion"
-    },
-    "dialog": {
-      "firstSeen": "2026-12-20T09:17:50Z",
-      "lastSeen": "2026-12-20T09:17:50Z",
-      "reason": "missing appNewVersion"
-    },
-    "dialpad": {
-      "firstSeen": "2026-12-20T09:17:50Z",
-      "lastSeen": "2026-12-20T09:17:50Z",
-      "reason": "missing appNewVersion"
-    },
-    "digiexam": {
-      "firstSeen": "2026-12-20T09:17:50Z",
-      "lastSeen": "2026-12-20T09:17:50Z",
-      "reason": "invalid appNewVersion"
-    },
-    "discord": {
-      "firstSeen": "2026-12-20T09:17:50Z",
-      "lastSeen": "2026-12-20T09:17:50Z",
-      "reason": "invalid appNewVersion"
-    },
-    "discordcanary": {
-      "firstSeen": "2026-12-20T09:17:50Z",
-      "lastSeen": "2026-12-20T09:17:50Z",
-      "reason": "invalid appNewVersion"
-    },
-    "diskdrill": {
-      "firstSeen": "2026-12-20T09:17:50Z",
-      "lastSeen": "2026-12-20T09:17:50Z",
-      "reason": "missing appNewVersion"
-    },
-    "diskspace": {
-      "firstSeen": "2026-12-20T09:17:50Z",
-      "lastSeen": "2026-12-20T09:17:50Z",
-      "reason": "missing appNewVersion"
-    },
-    "displaylinkmanager": {
-      "firstSeen": "2026-12-20T09:17:50Z",
-      "lastSeen": "2026-12-20T09:17:50Z",
-      "reason": "missing appNewVersion"
-    },
-    "displaynote": {
-      "firstSeen": "2026-12-20T09:17:50Z",
-      "lastSeen": "2026-12-20T09:17:50Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "docker": {
-      "firstSeen": "2026-12-20T09:17:51Z",
-      "lastSeen": "2026-12-20T09:17:51Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "dockersbx": {
-      "firstSeen": "2026-12-20T09:17:51Z",
-      "lastSeen": "2026-12-20T09:17:51Z",
-      "reason": "missing appNewVersion"
-    },
-    "dockside": {
-      "firstSeen": "2026-12-20T09:17:51Z",
-      "lastSeen": "2026-12-20T09:17:51Z",
-      "reason": "missing appNewVersion"
-    },
-    "dockutil": {
-      "firstSeen": "2026-12-20T09:17:51Z",
-      "lastSeen": "2026-12-20T09:17:51Z",
-      "reason": "missing appNewVersion"
-    },
-    "doctolib": {
-      "firstSeen": "2026-12-20T09:17:51Z",
-      "lastSeen": "2026-12-20T09:17:51Z",
-      "reason": "missing appNewVersion"
-    },
-    "domzilla-caffeine": {
-      "firstSeen": "2026-12-20T09:17:51Z",
-      "lastSeen": "2026-12-20T09:17:51Z",
-      "reason": "missing appNewVersion"
-    },
-    "dracoon": {
-      "firstSeen": "2026-12-20T09:17:51Z",
-      "lastSeen": "2026-12-20T09:17:51Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "dragonframe2024": {
-      "firstSeen": "2026-12-20T09:17:51Z",
-      "lastSeen": "2026-12-20T09:17:51Z",
-      "reason": "missing appNewVersion"
-    },
-    "dragonframe2025": {
-      "firstSeen": "2026-12-20T09:17:51Z",
-      "lastSeen": "2026-12-20T09:17:51Z",
-      "reason": "missing appNewVersion"
-    },
-    "dragonframe5": {
-      "firstSeen": "2026-12-20T09:17:51Z",
-      "lastSeen": "2026-12-20T09:17:51Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "drawio": {
-      "firstSeen": "2026-12-20T09:17:51Z",
-      "lastSeen": "2026-12-20T09:17:51Z",
-      "reason": "missing appNewVersion"
     },
     "drift": {
       "firstSeen": "2026-11-26T22:25:35Z",
-      "lastSeen": "2026-12-20T07:24:45Z",
+      "lastSeen": "2026-12-20T12:26:37Z",
       "reason": "label does not set appNewVersion"
-    },
-    "dropbox": {
-      "firstSeen": "2026-12-20T09:17:51Z",
-      "lastSeen": "2026-12-20T09:17:51Z",
-      "reason": "missing appNewVersion"
-    },
-    "dropboxenterprise": {
-      "firstSeen": "2026-12-20T09:17:51Z",
-      "lastSeen": "2026-12-20T09:17:51Z",
-      "reason": "missing appNewVersion"
-    },
-    "droplr": {
-      "firstSeen": "2026-12-20T09:17:51Z",
-      "lastSeen": "2026-12-20T09:17:51Z",
-      "reason": "missing appNewVersion"
-    },
-    "drracket": {
-      "firstSeen": "2026-12-20T09:17:51Z",
-      "lastSeen": "2026-12-20T09:17:51Z",
-      "reason": "missing appNewVersion"
-    },
-    "druvainsync": {
-      "firstSeen": "2026-12-20T09:17:52Z",
-      "lastSeen": "2026-12-20T09:17:52Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "druvainsyncgov": {
-      "firstSeen": "2026-12-20T09:17:52Z",
-      "lastSeen": "2026-12-20T09:17:52Z",
-      "reason": "missing appNewVersion and downloadURL"
     },
     "dstny": {
       "firstSeen": "2026-11-26T22:25:47Z",
-      "lastSeen": "2026-12-20T07:24:57Z",
+      "lastSeen": "2026-12-20T12:26:50Z",
       "reason": "label does not set appNewVersion"
-    },
-    "duckduckgo": {
-      "firstSeen": "2026-12-20T09:17:52Z",
-      "lastSeen": "2026-12-20T09:17:52Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "duet": {
-      "firstSeen": "2026-12-20T09:17:52Z",
-      "lastSeen": "2026-12-20T09:17:52Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "duodesktop": {
-      "firstSeen": "2026-12-20T09:17:52Z",
-      "lastSeen": "2026-12-20T09:17:52Z",
-      "reason": "missing appNewVersion"
-    },
-    "dymoconnectdesktop": {
-      "firstSeen": "2026-12-20T09:17:52Z",
-      "lastSeen": "2026-12-20T09:17:52Z",
-      "reason": "resolve failed (exit 14)"
     },
     "dynalist": {
       "firstSeen": "2026-11-26T22:25:53Z",
-      "lastSeen": "2026-12-20T07:25:03Z",
+      "lastSeen": "2026-12-20T12:26:55Z",
       "reason": "missing appNewVersion"
     },
     "easeusdatarecoverywizard": {
       "firstSeen": "2026-11-26T22:25:53Z",
-      "lastSeen": "2026-12-20T07:25:03Z",
+      "lastSeen": "2026-12-20T12:26:55Z",
       "reason": "label does not set appNewVersion"
-    },
-    "eastwestinstallationcenter": {
-      "firstSeen": "2026-12-20T09:17:52Z",
-      "lastSeen": "2026-12-20T09:17:52Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "eastwestopus": {
-      "firstSeen": "2026-12-20T09:17:52Z",
-      "lastSeen": "2026-12-20T09:17:52Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "eastwestplay": {
-      "firstSeen": "2026-12-20T09:17:52Z",
-      "lastSeen": "2026-12-20T09:17:52Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "easyfind": {
-      "firstSeen": "2026-12-14T20:27:30Z",
-      "lastSeen": "2026-12-20T07:25:05Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "eclipseideforcppdevelopers": {
-      "firstSeen": "2026-12-20T09:17:52Z",
-      "lastSeen": "2026-12-20T09:17:52Z",
-      "reason": "missing appNewVersion"
-    },
-    "eclipseideforenterprisejavaandwebdevelopers": {
-      "firstSeen": "2026-12-20T09:17:53Z",
-      "lastSeen": "2026-12-20T09:17:53Z",
-      "reason": "missing appNewVersion"
-    },
-    "eclipseideforjavadevelopers": {
-      "firstSeen": "2026-12-20T09:17:53Z",
-      "lastSeen": "2026-12-20T09:17:53Z",
-      "reason": "missing appNewVersion"
-    },
-    "eclipsetemurin11": {
-      "firstSeen": "2026-12-20T09:17:53Z",
-      "lastSeen": "2026-12-20T09:17:53Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "eclipsetemurin17": {
-      "firstSeen": "2026-12-20T09:17:53Z",
-      "lastSeen": "2026-12-20T09:17:53Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "eclipsetemurin21": {
-      "firstSeen": "2026-12-20T09:17:53Z",
-      "lastSeen": "2026-12-20T09:17:53Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "eclipsetemurin25": {
-      "firstSeen": "2026-12-20T09:17:53Z",
-      "lastSeen": "2026-12-20T09:17:53Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "eclipsetemurin8": {
-      "firstSeen": "2026-12-20T09:17:53Z",
-      "lastSeen": "2026-12-20T09:17:53Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "ecosiabrowser": {
-      "firstSeen": "2026-12-20T09:17:53Z",
-      "lastSeen": "2026-12-20T09:17:53Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "editready": {
-      "firstSeen": "2026-12-20T09:17:53Z",
-      "lastSeen": "2026-12-20T09:17:53Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "edits": {
-      "firstSeen": "2026-12-20T09:17:53Z",
-      "lastSeen": "2026-12-20T09:17:53Z",
-      "reason": "missing appNewVersion and downloadURL"
     },
     "editshare-connect": {
       "firstSeen": "2026-11-26T22:26:35Z",
-      "lastSeen": "2026-12-20T07:25:48Z",
+      "lastSeen": "2026-12-20T12:27:42Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "editshare-flowstory": {
       "firstSeen": "2026-11-26T22:26:35Z",
-      "lastSeen": "2026-12-20T07:25:48Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "egnyte": {
-      "firstSeen": "2026-12-20T09:17:53Z",
-      "lastSeen": "2026-12-20T09:17:53Z",
-      "reason": "missing appNewVersion"
-    },
-    "egnytecore": {
-      "firstSeen": "2026-12-20T09:17:54Z",
-      "lastSeen": "2026-12-20T09:17:54Z",
+      "lastSeen": "2026-12-20T12:27:42Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "egnytewebedit": {
       "firstSeen": "2026-11-26T22:26:36Z",
-      "lastSeen": "2026-12-20T07:25:49Z",
+      "lastSeen": "2026-12-20T12:27:43Z",
       "reason": "label does not set appNewVersion"
-    },
-    "elan": {
-      "firstSeen": "2026-12-20T09:17:54Z",
-      "lastSeen": "2026-12-20T09:17:54Z",
-      "reason": "invalid appNewVersion"
-    },
-    "elasticvue": {
-      "firstSeen": "2026-12-20T09:17:54Z",
-      "lastSeen": "2026-12-20T09:17:54Z",
-      "reason": "missing appNewVersion"
-    },
-    "element": {
-      "firstSeen": "2026-12-20T09:17:54Z",
-      "lastSeen": "2026-12-20T09:17:54Z",
-      "reason": "missing appNewVersion"
-    },
-    "elevate24": {
-      "firstSeen": "2026-12-20T09:17:54Z",
-      "lastSeen": "2026-12-20T09:17:54Z",
-      "reason": "missing appNewVersion"
-    },
-    "elgatocamerahub": {
-      "firstSeen": "2026-12-20T09:17:54Z",
-      "lastSeen": "2026-12-20T09:17:54Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "elgatostreamdeck": {
-      "firstSeen": "2026-12-20T09:17:54Z",
-      "lastSeen": "2026-12-20T09:17:54Z",
-      "reason": "missing appNewVersion"
-    },
-    "elgatostudio": {
-      "firstSeen": "2026-12-20T09:17:54Z",
-      "lastSeen": "2026-12-20T09:17:54Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "emacs": {
-      "firstSeen": "2026-12-20T09:17:54Z",
-      "lastSeen": "2026-12-20T09:17:54Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "emdash": {
-      "firstSeen": "2026-12-20T09:17:54Z",
-      "lastSeen": "2026-12-20T09:17:54Z",
-      "reason": "missing appNewVersion"
     },
     "enpass": {
       "firstSeen": "2026-11-26T22:26:51Z",
-      "lastSeen": "2026-12-20T07:26:06Z",
-      "reason": "missing appNewVersion"
-    },
-    "enteauth": {
-      "firstSeen": "2026-12-20T09:17:54Z",
-      "lastSeen": "2026-12-20T09:17:54Z",
-      "reason": "missing appNewVersion"
-    },
-    "epicgameslauncher": {
-      "firstSeen": "2026-12-20T09:17:54Z",
-      "lastSeen": "2026-12-20T09:17:54Z",
-      "reason": "missing appNewVersion"
-    },
-    "epidemicsound": {
-      "firstSeen": "2026-12-20T09:17:54Z",
-      "lastSeen": "2026-12-20T09:17:54Z",
-      "reason": "missing appNewVersion"
-    },
-    "eposconnect": {
-      "firstSeen": "2026-12-20T09:17:55Z",
-      "lastSeen": "2026-12-20T09:17:55Z",
+      "lastSeen": "2026-12-20T12:27:58Z",
       "reason": "missing appNewVersion"
     },
     "epsonprintlayout": {
       "firstSeen": "2026-11-26T22:27:03Z",
-      "lastSeen": "2026-12-20T07:26:17Z",
+      "lastSeen": "2026-12-20T12:28:11Z",
       "reason": "missing appNewVersion and downloadURL"
-    },
-    "escrowbuddy": {
-      "firstSeen": "2026-12-20T09:17:55Z",
-      "lastSeen": "2026-12-20T09:17:55Z",
-      "reason": "missing appNewVersion"
-    },
-    "espanso": {
-      "firstSeen": "2026-12-20T09:17:55Z",
-      "lastSeen": "2026-12-20T09:17:55Z",
-      "reason": "missing appNewVersion"
     },
     "etrecheck": {
       "firstSeen": "2026-11-26T22:27:06Z",
-      "lastSeen": "2026-12-20T07:26:20Z",
+      "lastSeen": "2026-12-20T12:28:14Z",
       "reason": "label does not set appNewVersion"
     },
     "etssecurebrowser": {
       "firstSeen": "2026-11-26T22:27:06Z",
-      "lastSeen": "2026-12-20T07:26:20Z",
+      "lastSeen": "2026-12-20T12:28:14Z",
       "reason": "label does not set appNewVersion"
-    },
-    "eul": {
-      "firstSeen": "2026-12-20T09:17:55Z",
-      "lastSeen": "2026-12-20T09:17:55Z",
-      "reason": "missing appNewVersion"
     },
     "evercast": {
       "firstSeen": "2026-11-26T22:27:07Z",
-      "lastSeen": "2026-12-20T07:26:21Z",
+      "lastSeen": "2026-12-20T12:28:15Z",
       "reason": "label does not set appNewVersion"
-    },
-    "evernote": {
-      "firstSeen": "2026-12-20T09:17:55Z",
-      "lastSeen": "2026-12-20T09:17:55Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "everweb": {
-      "firstSeen": "2026-12-20T09:17:55Z",
-      "lastSeen": "2026-12-20T09:17:55Z",
-      "reason": "missing appNewVersion"
     },
     "examplify": {
       "firstSeen": "2026-11-26T22:27:09Z",
-      "lastSeen": "2026-12-20T07:26:24Z",
+      "lastSeen": "2026-12-20T12:28:17Z",
       "reason": "missing appNewVersion and downloadURL"
-    },
-    "exelbanstats": {
-      "firstSeen": "2026-12-20T09:17:55Z",
-      "lastSeen": "2026-12-20T09:17:55Z",
-      "reason": "missing appNewVersion"
-    },
-    "exifrenamer": {
-      "firstSeen": "2026-12-20T09:17:55Z",
-      "lastSeen": "2026-12-20T09:17:55Z",
-      "reason": "missing appNewVersion"
-    },
-    "exocharts": {
-      "firstSeen": "2026-12-20T09:17:55Z",
-      "lastSeen": "2026-12-20T09:17:55Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "expressvpn": {
-      "firstSeen": "2026-12-20T09:17:55Z",
-      "lastSeen": "2026-12-20T09:17:55Z",
-      "reason": "missing appNewVersion"
-    },
-    "extensisconnect": {
-      "firstSeen": "2026-12-20T09:17:55Z",
-      "lastSeen": "2026-12-20T09:17:55Z",
-      "reason": "missing appNewVersion"
-    },
-    "fantastical": {
-      "firstSeen": "2026-12-20T09:17:55Z",
-      "lastSeen": "2026-12-20T09:17:55Z",
-      "reason": "missing appNewVersion"
-    },
-    "fastscripts": {
-      "firstSeen": "2026-12-20T09:17:55Z",
-      "lastSeen": "2026-12-20T09:17:55Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "fathom": {
-      "firstSeen": "2026-12-20T09:17:55Z",
-      "lastSeen": "2026-12-20T09:17:55Z",
-      "reason": "missing appNewVersion"
-    },
-    "favro": {
-      "firstSeen": "2026-12-20T09:17:55Z",
-      "lastSeen": "2026-12-20T09:17:55Z",
-      "reason": "missing appNewVersion"
-    },
-    "fellow": {
-      "firstSeen": "2026-12-20T09:17:56Z",
-      "lastSeen": "2026-12-20T09:17:56Z",
-      "reason": "missing appNewVersion"
-    },
-    "ffmpegmartinriedl": {
-      "firstSeen": "2026-12-20T09:17:56Z",
-      "lastSeen": "2026-12-20T09:17:56Z",
-      "reason": "missing appNewVersion"
-    },
-    "ffprobemartinriedl": {
-      "firstSeen": "2026-12-20T09:17:56Z",
-      "lastSeen": "2026-12-20T09:17:56Z",
-      "reason": "missing appNewVersion"
-    },
-    "fiddlereverywhere": {
-      "firstSeen": "2026-12-20T09:17:56Z",
-      "lastSeen": "2026-12-20T09:17:56Z",
-      "reason": "missing appNewVersion"
     },
     "fierycommandworkstation": {
       "firstSeen": "2026-11-26T22:28:30Z",
-      "lastSeen": "2026-12-20T07:27:28Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "figma": {
-      "firstSeen": "2026-12-20T09:17:56Z",
-      "lastSeen": "2026-12-20T09:17:56Z",
-      "reason": "missing appNewVersion"
-    },
-    "filemakerpro": {
-      "firstSeen": "2026-12-20T09:17:56Z",
-      "lastSeen": "2026-12-20T09:17:56Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "filemakerpro20": {
-      "firstSeen": "2026-12-20T09:17:56Z",
-      "lastSeen": "2026-12-20T09:17:56Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "filemakerpro21": {
-      "firstSeen": "2026-12-20T09:17:56Z",
-      "lastSeen": "2026-12-20T09:17:56Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "filemakerpro22": {
-      "firstSeen": "2026-12-20T09:17:56Z",
-      "lastSeen": "2026-12-20T09:17:56Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "filemakerpro26": {
-      "firstSeen": "2026-12-20T09:17:56Z",
-      "lastSeen": "2026-12-20T09:17:56Z",
+      "lastSeen": "2026-12-20T12:29:02Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "fileopen": {
       "firstSeen": "2026-12-03T04:37:39Z",
-      "lastSeen": "2026-12-20T07:27:35Z",
+      "lastSeen": "2026-12-20T12:29:09Z",
       "reason": "label does not set appNewVersion"
-    },
-    "filmlab": {
-      "firstSeen": "2026-12-20T09:17:56Z",
-      "lastSeen": "2026-12-20T09:17:56Z",
-      "reason": "missing appNewVersion"
     },
     "finalcutprocontent": {
       "firstSeen": "2026-11-26T22:28:39Z",
-      "lastSeen": "2026-12-20T07:27:36Z",
+      "lastSeen": "2026-12-20T12:29:09Z",
       "reason": "label does not set appNewVersion"
-    },
-    "finaldraft11": {
-      "firstSeen": "2026-12-20T09:17:56Z",
-      "lastSeen": "2026-12-20T09:17:56Z",
-      "reason": "missing appNewVersion"
-    },
-    "finaldraft12": {
-      "firstSeen": "2026-12-20T09:17:56Z",
-      "lastSeen": "2026-12-20T09:17:56Z",
-      "reason": "missing appNewVersion"
-    },
-    "finaldraft13": {
-      "firstSeen": "2026-12-20T09:17:56Z",
-      "lastSeen": "2026-12-20T09:17:56Z",
-      "reason": "missing appNewVersion"
-    },
-    "findanyfile": {
-      "firstSeen": "2026-12-20T09:17:56Z",
-      "lastSeen": "2026-12-20T09:17:56Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "firecutfordavinciresolve": {
-      "firstSeen": "2026-12-20T09:17:56Z",
-      "lastSeen": "2026-12-20T09:17:56Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "firecutforpremierepro": {
-      "firstSeen": "2026-12-20T09:17:57Z",
-      "lastSeen": "2026-12-20T09:17:57Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "firefox": {
-      "firstSeen": "2026-12-20T09:17:57Z",
-      "lastSeen": "2026-12-20T09:17:57Z",
-      "reason": "missing appNewVersion"
-    },
-    "firefox_da": {
-      "firstSeen": "2026-12-20T09:17:57Z",
-      "lastSeen": "2026-12-20T09:17:57Z",
-      "reason": "missing appNewVersion"
-    },
-    "firefox_intl": {
-      "firstSeen": "2026-12-20T09:17:57Z",
-      "lastSeen": "2026-12-20T09:17:57Z",
-      "reason": "missing appNewVersion"
-    },
-    "firefoxdeveloperedition": {
-      "firstSeen": "2026-12-20T09:17:57Z",
-      "lastSeen": "2026-12-20T09:17:57Z",
-      "reason": "missing appNewVersion"
-    },
-    "firefoxesr": {
-      "firstSeen": "2026-12-20T09:17:57Z",
-      "lastSeen": "2026-12-20T09:17:57Z",
-      "reason": "missing appNewVersion"
-    },
-    "firefoxesrintl": {
-      "firstSeen": "2026-12-20T09:17:57Z",
-      "lastSeen": "2026-12-20T09:17:57Z",
-      "reason": "missing appNewVersion"
-    },
-    "firefoxpkg": {
-      "firstSeen": "2026-12-20T09:17:57Z",
-      "lastSeen": "2026-12-20T09:17:57Z",
-      "reason": "missing appNewVersion"
-    },
-    "firefoxpkg_intl": {
-      "firstSeen": "2026-12-20T09:17:57Z",
-      "lastSeen": "2026-12-20T09:17:57Z",
-      "reason": "missing appNewVersion"
-    },
-    "flexoptixapp": {
-      "firstSeen": "2026-12-20T09:17:57Z",
-      "lastSeen": "2026-12-20T09:17:57Z",
-      "reason": "missing appNewVersion"
-    },
-    "flowjo": {
-      "firstSeen": "2026-12-20T09:17:57Z",
-      "lastSeen": "2026-12-20T09:17:57Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "flstudiomac": {
-      "firstSeen": "2026-12-20T09:17:57Z",
-      "lastSeen": "2026-12-20T09:17:57Z",
-      "reason": "missing appNewVersion"
-    },
-    "flux": {
-      "firstSeen": "2026-12-20T09:17:57Z",
-      "lastSeen": "2026-12-20T09:17:57Z",
-      "reason": "missing appNewVersion"
-    },
-    "flycut": {
-      "firstSeen": "2026-12-20T09:17:57Z",
-      "lastSeen": "2026-12-20T09:17:57Z",
-      "reason": "missing appNewVersion"
-    },
-    "focusritecontrol2": {
-      "firstSeen": "2026-12-20T09:17:58Z",
-      "lastSeen": "2026-12-20T09:17:58Z",
-      "reason": "missing appNewVersion and downloadURL"
     },
     "fontagent10": {
       "firstSeen": "2026-12-15T02:38:33Z",
-      "lastSeen": "2026-12-20T07:28:05Z",
+      "lastSeen": "2026-12-20T12:29:38Z",
       "reason": "invalid downloadURL"
-    },
-    "fontbase": {
-      "firstSeen": "2026-12-20T09:17:58Z",
-      "lastSeen": "2026-12-20T09:17:58Z",
-      "reason": "missing appNewVersion"
     },
     "fontexplorer": {
       "firstSeen": "2026-11-26T22:29:13Z",
-      "lastSeen": "2026-12-20T07:28:06Z",
+      "lastSeen": "2026-12-20T12:29:39Z",
       "reason": "missing appNewVersion"
-    },
-    "foolcat": {
-      "firstSeen": "2026-12-20T09:17:58Z",
-      "lastSeen": "2026-12-20T09:17:58Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "forel": {
-      "firstSeen": "2026-12-20T09:17:58Z",
-      "lastSeen": "2026-12-20T09:17:58Z",
-      "reason": "missing appNewVersion"
-    },
-    "fork": {
-      "firstSeen": "2026-12-20T09:17:58Z",
-      "lastSeen": "2026-12-20T09:17:58Z",
-      "reason": "missing appNewVersion and downloadURL"
     },
     "foxitpdfeditor": {
       "firstSeen": "2026-11-26T22:29:18Z",
-      "lastSeen": "2026-12-20T07:28:11Z",
-      "reason": "missing appNewVersion"
-    },
-    "foxitpdfreader": {
-      "firstSeen": "2026-12-20T09:17:58Z",
-      "lastSeen": "2026-12-20T09:17:58Z",
-      "reason": "missing appNewVersion"
-    },
-    "franz": {
-      "firstSeen": "2026-12-20T09:17:58Z",
-      "lastSeen": "2026-12-20T09:17:58Z",
-      "reason": "missing appNewVersion"
-    },
-    "freeplane": {
-      "firstSeen": "2026-12-20T09:17:58Z",
-      "lastSeen": "2026-12-20T09:17:58Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "front": {
-      "firstSeen": "2026-12-20T09:17:58Z",
-      "lastSeen": "2026-12-20T09:17:58Z",
-      "reason": "missing appNewVersion"
-    },
-    "fsmonitor": {
-      "firstSeen": "2026-12-20T09:17:58Z",
-      "lastSeen": "2026-12-20T09:17:58Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "fujifilmwebcam": {
-      "firstSeen": "2026-12-20T09:17:58Z",
-      "lastSeen": "2026-12-20T09:17:58Z",
-      "reason": "missing downloadURL"
-    },
-    "fxfactory": {
-      "firstSeen": "2026-12-20T09:17:58Z",
-      "lastSeen": "2026-12-20T09:17:58Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "garminaviationdatabasemanager": {
-      "firstSeen": "2026-12-20T09:17:58Z",
-      "lastSeen": "2026-12-20T09:17:58Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "garminbasecamp": {
-      "firstSeen": "2026-12-20T09:17:58Z",
-      "lastSeen": "2026-12-20T09:17:58Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "garminexpress": {
-      "firstSeen": "2026-12-20T09:17:59Z",
-      "lastSeen": "2026-12-20T09:17:59Z",
+      "lastSeen": "2026-12-20T12:29:44Z",
       "reason": "missing appNewVersion"
     },
     "gary": {
       "firstSeen": "2026-12-15T02:39:05Z",
-      "lastSeen": "2026-12-20T07:28:27Z",
+      "lastSeen": "2026-12-20T12:30:00Z",
       "reason": "invalid appNewVersion"
-    },
-    "gather": {
-      "firstSeen": "2026-12-20T09:17:59Z",
-      "lastSeen": "2026-12-20T09:17:59Z",
-      "reason": "missing appNewVersion"
-    },
-    "gather2": {
-      "firstSeen": "2026-12-20T09:17:59Z",
-      "lastSeen": "2026-12-20T09:17:59Z",
-      "reason": "missing appNewVersion"
-    },
-    "gdevelop": {
-      "firstSeen": "2026-12-20T09:17:59Z",
-      "lastSeen": "2026-12-20T09:17:59Z",
-      "reason": "missing appNewVersion"
-    },
-    "geneiousprime": {
-      "firstSeen": "2026-12-20T09:17:59Z",
-      "lastSeen": "2026-12-20T09:17:59Z",
-      "reason": "invalid appNewVersion"
-    },
-    "genesyscloud": {
-      "firstSeen": "2026-12-20T09:17:59Z",
-      "lastSeen": "2026-12-20T09:17:59Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "gentilhomme": {
-      "firstSeen": "2026-12-20T08:30:23Z",
-      "lastSeen": "2026-12-20T08:30:23Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "gephi": {
-      "firstSeen": "2026-12-20T09:17:59Z",
-      "lastSeen": "2026-12-20T09:17:59Z",
-      "reason": "missing appNewVersion"
-    },
-    "gfxcardstatus": {
-      "firstSeen": "2026-12-20T09:17:59Z",
-      "lastSeen": "2026-12-20T09:17:59Z",
-      "reason": "missing appNewVersion"
-    },
-    "ghostty": {
-      "firstSeen": "2026-12-20T09:17:59Z",
-      "lastSeen": "2026-12-20T09:17:59Z",
-      "reason": "missing appNewVersion"
-    },
-    "gimp": {
-      "firstSeen": "2026-12-20T09:17:59Z",
-      "lastSeen": "2026-12-20T09:17:59Z",
-      "reason": "missing appNewVersion"
-    },
-    "gimpdev": {
-      "firstSeen": "2026-12-20T09:17:59Z",
-      "lastSeen": "2026-12-20T09:17:59Z",
-      "reason": "missing appNewVersion"
-    },
-    "gitcredentialmanager": {
-      "firstSeen": "2026-12-20T09:17:59Z",
-      "lastSeen": "2026-12-20T09:17:59Z",
-      "reason": "missing appNewVersion"
-    },
-    "githubcopilotforxcode": {
-      "firstSeen": "2026-12-20T09:17:59Z",
-      "lastSeen": "2026-12-20T09:17:59Z",
-      "reason": "missing appNewVersion"
-    },
-    "githubdesktop": {
-      "firstSeen": "2026-12-20T09:17:59Z",
-      "lastSeen": "2026-12-20T09:17:59Z",
-      "reason": "missing appNewVersion"
-    },
-    "gitkraken": {
-      "firstSeen": "2026-12-20T09:18:00Z",
-      "lastSeen": "2026-12-20T09:18:00Z",
-      "reason": "missing appNewVersion and downloadURL"
-    },
-    "glean": {
-      "firstSeen": "2026-12-20T09:18:00Z",
-      "lastSeen": "2026-12-20T09:18:00Z",
-      "reason": "missing appNewVersion"
-    },
-    "globalprotect62": {
-      "firstSeen": "2026-12-20T09:18:07Z",
-      "lastSeen": "2026-12-20T09:18:07Z",
-      "reason": "resolve failed (exit 14)"
-    },
-    "globalprotect63": {
-      "firstSeen": "2026-12-20T09:18:34Z",
-      "lastSeen": "2026-12-20T09:18:34Z",
-      "reason": "resolve failed (exit 14)"
-    },
-    "globalprotect64": {
-      "firstSeen": "2026-12-20T09:19:34Z",
-      "lastSeen": "2026-12-20T09:19:34Z",
-      "reason": "timed out after 60s"
-    },
-    "globusconnectpersonal": {
-      "firstSeen": "2026-12-20T09:19:54Z",
-      "lastSeen": "2026-12-20T09:19:54Z",
-      "reason": "missing appNewVersion"
     },
     "googlejapaneseinput": {
       "firstSeen": "2026-11-26T22:30:28Z",
-      "lastSeen": "2026-12-20T07:29:18Z",
+      "lastSeen": "2026-12-20T12:30:49Z",
       "reason": "label does not set appNewVersion"
     },
     "googlesoftwareupdate": {
       "firstSeen": "2026-11-26T22:30:28Z",
-      "lastSeen": "2026-12-20T07:29:18Z",
+      "lastSeen": "2026-12-20T12:30:49Z",
       "reason": "label does not set appNewVersion"
     },
     "gosign": {
       "firstSeen": "2026-11-26T22:30:32Z",
-      "lastSeen": "2026-12-20T07:29:22Z",
+      "lastSeen": "2026-12-20T12:30:53Z",
       "reason": "label does not set appNewVersion"
     },
     "gotiengviet": {
       "firstSeen": "2026-11-26T22:30:33Z",
-      "lastSeen": "2026-12-20T07:29:22Z",
+      "lastSeen": "2026-12-20T12:30:53Z",
       "reason": "missing appNewVersion"
     },
     "gotomeeting": {
       "firstSeen": "2026-11-26T22:30:33Z",
-      "lastSeen": "2026-12-20T07:29:22Z",
+      "lastSeen": "2026-12-20T12:30:53Z",
       "reason": "label does not set appNewVersion"
     },
     "gotowebinar": {
       "firstSeen": "2026-11-26T22:30:33Z",
-      "lastSeen": "2026-12-20T07:29:23Z",
+      "lastSeen": "2026-12-20T12:30:53Z",
       "reason": "missing appNewVersion"
     },
     "gpgsuite": {
       "firstSeen": "2026-11-26T22:30:34Z",
-      "lastSeen": "2026-12-20T07:29:24Z",
+      "lastSeen": "2026-12-20T12:30:54Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "grasshopper": {
       "firstSeen": "2026-11-26T22:30:46Z",
-      "lastSeen": "2026-12-20T07:29:35Z",
+      "lastSeen": "2026-12-20T12:31:07Z",
       "reason": "label does not set appNewVersion"
     },
     "guardianbrowser": {
       "firstSeen": "2026-11-26T22:30:48Z",
-      "lastSeen": "2026-12-20T07:29:37Z",
+      "lastSeen": "2026-12-20T12:31:09Z",
       "reason": "label does not set appNewVersion"
     },
     "gyazo": {
       "firstSeen": "2026-11-26T22:30:50Z",
-      "lastSeen": "2026-12-20T07:29:39Z",
+      "lastSeen": "2026-12-20T12:31:11Z",
       "reason": "missing appNewVersion"
     },
     "gyazogif": {
       "firstSeen": "2026-11-26T22:30:50Z",
-      "lastSeen": "2026-12-20T07:29:40Z",
+      "lastSeen": "2026-12-20T12:31:11Z",
       "reason": "missing appNewVersion"
     },
     "hmavpn": {
       "firstSeen": "2026-11-26T22:31:06Z",
-      "lastSeen": "2026-12-20T07:29:56Z",
+      "lastSeen": "2026-12-20T12:31:27Z",
       "reason": "missing appNewVersion"
     },
     "houdahspot": {
       "firstSeen": "2026-11-26T22:31:14Z",
-      "lastSeen": "2026-12-20T07:30:05Z",
+      "lastSeen": "2026-12-20T12:31:34Z",
       "reason": "missing appNewVersion"
     },
     "hpeasystart": {
       "firstSeen": "2026-11-26T22:31:15Z",
-      "lastSeen": "2026-12-20T07:30:06Z",
+      "lastSeen": "2026-12-20T12:31:35Z",
       "reason": "label does not set appNewVersion"
     },
     "hubstaff": {
       "firstSeen": "2026-11-26T22:31:15Z",
-      "lastSeen": "2026-12-20T07:30:07Z",
-      "reason": "missing appNewVersion"
-    },
-    "huddly": {
-      "firstSeen": "2026-12-20T08:32:06Z",
-      "lastSeen": "2026-12-20T08:32:06Z",
+      "lastSeen": "2026-12-20T12:31:36Z",
       "reason": "missing appNewVersion"
     },
     "i1Profiler": {
       "firstSeen": "2026-11-26T22:31:23Z",
-      "lastSeen": "2026-12-20T07:30:20Z",
+      "lastSeen": "2026-12-20T12:31:43Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "ibarcoder": {
       "firstSeen": "2026-11-26T22:31:23Z",
-      "lastSeen": "2026-12-20T07:30:21Z",
+      "lastSeen": "2026-12-20T12:31:44Z",
       "reason": "missing appNewVersion"
     },
     "inetclearreportsdesigner": {
       "firstSeen": "2026-11-26T22:31:39Z",
-      "lastSeen": "2026-12-20T07:30:37Z",
+      "lastSeen": "2026-12-20T12:32:00Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "ipvisionconnect": {
       "firstSeen": "2026-11-26T22:32:01Z",
-      "lastSeen": "2026-12-20T07:30:59Z",
+      "lastSeen": "2026-12-20T12:32:21Z",
       "reason": "missing appNewVersion"
     },
     "iriunwebcam": {
       "firstSeen": "2026-11-26T22:32:02Z",
-      "lastSeen": "2026-12-20T07:30:59Z",
+      "lastSeen": "2026-12-20T12:32:22Z",
       "reason": "invalid downloadURL"
     },
     "izotopeproductportal": {
       "firstSeen": "2026-12-03T21:33:49Z",
-      "lastSeen": "2026-12-20T07:31:09Z",
+      "lastSeen": "2026-12-20T12:32:30Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "jdk20": {
       "firstSeen": "2026-11-26T22:32:40Z",
-      "lastSeen": "2026-12-20T07:31:42Z",
+      "lastSeen": "2026-12-20T12:33:03Z",
       "reason": "label does not set appNewVersion"
     },
     "jumpcloudpasswordmanager": {
       "firstSeen": "2026-11-26T22:33:17Z",
-      "lastSeen": "2026-12-20T07:32:23Z",
+      "lastSeen": "2026-12-20T12:33:41Z",
       "reason": "label does not set appNewVersion"
     },
     "jumpdesktop": {
       "firstSeen": "2026-11-26T22:33:18Z",
-      "lastSeen": "2026-12-20T07:32:23Z",
+      "lastSeen": "2026-12-20T12:33:41Z",
       "reason": "missing appNewVersion"
     },
     "keyshot12": {
       "firstSeen": "2026-12-10T16:38:49Z",
-      "lastSeen": "2026-12-20T07:32:56Z",
+      "lastSeen": "2026-12-20T12:34:09Z",
       "reason": "missing appNewVersion"
     },
     "keyshot2024": {
       "firstSeen": "2026-12-10T16:38:52Z",
-      "lastSeen": "2026-12-20T07:32:57Z",
+      "lastSeen": "2026-12-20T12:34:10Z",
       "reason": "missing appNewVersion"
     },
     "kimplusclientmodul": {
       "firstSeen": "2026-11-26T22:33:56Z",
-      "lastSeen": "2026-12-20T07:33:04Z",
+      "lastSeen": "2026-12-20T12:34:18Z",
       "reason": "missing appNewVersion"
     },
     "klokki": {
       "firstSeen": "2026-11-26T22:33:58Z",
-      "lastSeen": "2026-12-20T07:33:07Z",
+      "lastSeen": "2026-12-20T12:34:20Z",
       "reason": "label does not set appNewVersion"
     },
     "libreofficelanguagepackintl": {
       "firstSeen": "2026-11-26T22:34:54Z",
-      "lastSeen": "2026-12-20T07:34:11Z",
+      "lastSeen": "2026-12-20T12:35:17Z",
       "reason": "label exited without a result (exit 0)"
     },
     "lockdownbrowser": {
       "firstSeen": "2026-12-03T20:40:32Z",
-      "lastSeen": "2026-12-20T07:34:20Z",
+      "lastSeen": "2026-12-20T12:35:26Z",
       "reason": "resolve failed (exit 89)"
     },
     "logitechghub": {
       "firstSeen": "2026-12-13T15:34:19Z",
-      "lastSeen": "2026-12-20T07:34:20Z",
+      "lastSeen": "2026-12-20T12:35:26Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "lsagent": {
       "firstSeen": "2026-11-26T22:35:20Z",
-      "lastSeen": "2026-12-20T07:34:37Z",
+      "lastSeen": "2026-12-20T12:35:41Z",
       "reason": "resolve failed (exit 89)"
     },
     "lucifer": {
       "firstSeen": "2026-11-26T22:35:23Z",
-      "lastSeen": "2026-12-20T07:34:39Z",
+      "lastSeen": "2026-12-20T12:35:43Z",
       "reason": "missing appNewVersion"
     },
     "mackiemasterfader": {
       "firstSeen": "2026-11-26T22:35:31Z",
-      "lastSeen": "2026-12-20T07:34:48Z",
+      "lastSeen": "2026-12-20T12:35:51Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "magictoolbox": {
       "firstSeen": "2026-12-15T02:45:59Z",
-      "lastSeen": "2026-12-20T07:35:06Z",
+      "lastSeen": "2026-12-20T12:36:06Z",
       "reason": "invalid downloadURL"
     },
     "mailtooutlook": {
       "firstSeen": "2026-11-26T22:35:50Z",
-      "lastSeen": "2026-12-20T07:35:10Z",
+      "lastSeen": "2026-12-20T12:36:10Z",
       "reason": "label does not set appNewVersion"
     },
     "meistertask": {
       "firstSeen": "2026-11-26T22:36:21Z",
-      "lastSeen": "2026-12-20T07:35:41Z",
+      "lastSeen": "2026-12-20T12:36:41Z",
       "reason": "missing appNewVersion"
     },
     "merlinproject": {
       "firstSeen": "2026-12-18T13:35:30Z",
-      "lastSeen": "2026-12-20T07:35:46Z",
+      "lastSeen": "2026-12-20T12:36:44Z",
       "reason": "invalid appNewVersion"
     },
     "microsoftexcelreset": {
       "firstSeen": "2026-11-26T22:36:38Z",
-      "lastSeen": "2026-12-20T07:36:01Z",
+      "lastSeen": "2026-12-20T12:36:58Z",
       "reason": "label does not set appNewVersion"
     },
     "microsoftlicensereset": {
       "firstSeen": "2026-11-26T22:36:39Z",
-      "lastSeen": "2026-12-20T07:36:03Z",
+      "lastSeen": "2026-12-20T12:36:59Z",
       "reason": "label does not set appNewVersion"
     },
     "microsoftofficebusinesspro": {
       "firstSeen": "2026-12-15T02:46:57Z",
-      "lastSeen": "2026-12-20T07:36:05Z",
+      "lastSeen": "2026-12-20T12:37:01Z",
       "reason": "invalid appNewVersion"
     },
     "microsoftofficefactoryreset": {
       "firstSeen": "2026-11-26T22:36:42Z",
-      "lastSeen": "2026-12-20T07:36:05Z",
+      "lastSeen": "2026-12-20T12:37:01Z",
       "reason": "label does not set appNewVersion"
     },
     "microsoftofficeremoval": {
       "firstSeen": "2026-11-26T22:36:42Z",
-      "lastSeen": "2026-12-20T07:36:05Z",
+      "lastSeen": "2026-12-20T12:37:01Z",
       "reason": "label does not set appNewVersion"
     },
     "microsoftonedrivereset": {
       "firstSeen": "2026-11-26T22:36:45Z",
-      "lastSeen": "2026-12-20T07:36:08Z",
+      "lastSeen": "2026-12-20T12:37:05Z",
       "reason": "label does not set appNewVersion"
     },
     "microsoftonenotereset": {
       "firstSeen": "2026-11-26T22:36:47Z",
-      "lastSeen": "2026-12-20T07:36:10Z",
+      "lastSeen": "2026-12-20T12:37:08Z",
       "reason": "label does not set appNewVersion"
     },
     "microsoftoutlookdataremoval": {
       "firstSeen": "2026-11-26T22:36:48Z",
-      "lastSeen": "2026-12-20T07:36:12Z",
+      "lastSeen": "2026-12-20T12:37:09Z",
       "reason": "label does not set appNewVersion"
     },
     "microsoftoutlookreset": {
       "firstSeen": "2026-11-26T22:36:48Z",
-      "lastSeen": "2026-12-20T07:36:12Z",
+      "lastSeen": "2026-12-20T12:37:09Z",
       "reason": "label does not set appNewVersion"
     },
     "microsoftpowerpointreset": {
       "firstSeen": "2026-11-26T22:36:49Z",
-      "lastSeen": "2026-12-20T07:36:12Z",
+      "lastSeen": "2026-12-20T12:37:10Z",
       "reason": "label does not set appNewVersion"
     },
     "microsoftsharepointplugin": {
       "firstSeen": "2026-11-26T22:36:53Z",
-      "lastSeen": "2026-12-20T07:36:16Z",
+      "lastSeen": "2026-12-20T12:37:14Z",
       "reason": "label does not set appNewVersion"
     },
     "microsoftskypeforbusinessremovaltool": {
       "firstSeen": "2026-11-26T22:36:54Z",
-      "lastSeen": "2026-12-20T07:36:17Z",
+      "lastSeen": "2026-12-20T12:37:15Z",
       "reason": "label does not set appNewVersion"
     },
     "microsoftteamsreset": {
       "firstSeen": "2026-11-26T22:36:55Z",
-      "lastSeen": "2026-12-20T07:36:18Z",
+      "lastSeen": "2026-12-20T12:37:16Z",
       "reason": "label does not set appNewVersion"
     },
     "microsoftwordreset": {
       "firstSeen": "2026-11-26T22:36:59Z",
-      "lastSeen": "2026-12-20T07:36:23Z",
+      "lastSeen": "2026-12-20T12:37:19Z",
       "reason": "label does not set appNewVersion"
     },
     "minecraftedu": {
       "firstSeen": "2026-11-26T22:37:02Z",
-      "lastSeen": "2026-12-20T07:36:27Z",
+      "lastSeen": "2026-12-20T12:37:24Z",
       "reason": "missing appNewVersion"
     },
     "miniconda": {
       "firstSeen": "2026-11-26T22:37:02Z",
-      "lastSeen": "2026-12-20T07:36:27Z",
+      "lastSeen": "2026-12-20T12:37:24Z",
       "reason": "label does not set appNewVersion"
     },
     "miro": {
       "firstSeen": "2026-11-26T22:37:04Z",
-      "lastSeen": "2026-12-20T07:36:29Z",
+      "lastSeen": "2026-12-20T12:37:25Z",
       "reason": "label does not set appNewVersion"
     },
     "mmhmm": {
       "firstSeen": "2026-11-26T22:37:11Z",
-      "lastSeen": "2026-12-20T07:36:38Z",
+      "lastSeen": "2026-12-20T12:37:33Z",
       "reason": "missing appNewVersion"
     },
     "mmhmm-studio": {
       "firstSeen": "2026-11-26T22:37:11Z",
-      "lastSeen": "2026-12-20T07:36:38Z",
+      "lastSeen": "2026-12-20T12:37:33Z",
       "reason": "missing appNewVersion"
     },
     "mobirise": {
       "firstSeen": "2026-11-26T22:37:13Z",
-      "lastSeen": "2026-12-20T07:36:40Z",
+      "lastSeen": "2026-12-20T12:37:36Z",
       "reason": "label does not set appNewVersion"
     },
     "mochakeyboard": {
       "firstSeen": "2026-11-26T22:37:14Z",
-      "lastSeen": "2026-12-20T07:36:41Z",
+      "lastSeen": "2026-12-20T12:37:37Z",
       "reason": "missing appNewVersion"
     },
     "mochatelnet": {
       "firstSeen": "2026-11-26T22:37:14Z",
-      "lastSeen": "2026-12-20T07:36:42Z",
+      "lastSeen": "2026-12-20T12:37:37Z",
       "reason": "missing appNewVersion"
     },
     "mochatn3270": {
       "firstSeen": "2026-11-26T22:37:15Z",
-      "lastSeen": "2026-12-20T07:36:43Z",
+      "lastSeen": "2026-12-20T12:37:38Z",
       "reason": "missing appNewVersion"
     },
     "mochatn3812": {
       "firstSeen": "2026-11-26T22:37:16Z",
-      "lastSeen": "2026-12-20T07:36:43Z",
+      "lastSeen": "2026-12-20T12:37:39Z",
       "reason": "missing appNewVersion"
     },
     "mochatn5250": {
       "firstSeen": "2026-11-26T22:37:16Z",
-      "lastSeen": "2026-12-20T07:36:44Z",
+      "lastSeen": "2026-12-20T12:37:39Z",
       "reason": "missing appNewVersion"
     },
     "namiral": {
       "firstSeen": "2026-11-26T22:37:39Z",
-      "lastSeen": "2026-12-20T07:37:08Z",
+      "lastSeen": "2026-12-20T12:38:03Z",
       "reason": "label does not set appNewVersion"
     },
     "nomachine": {
       "firstSeen": "2026-11-26T22:38:03Z",
-      "lastSeen": "2026-12-20T07:37:32Z",
+      "lastSeen": "2026-12-20T12:38:26Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "nordlayer": {
       "firstSeen": "2026-11-26T22:38:03Z",
-      "lastSeen": "2026-12-20T07:37:32Z",
+      "lastSeen": "2026-12-20T12:38:26Z",
       "reason": "label does not set appNewVersion"
     },
     "nova": {
       "firstSeen": "2026-12-15T02:48:30Z",
-      "lastSeen": "2026-12-20T07:37:37Z",
+      "lastSeen": "2026-12-20T12:38:30Z",
       "reason": "invalid appNewVersion"
     },
     "nweasecuretestingbrowser": {
       "firstSeen": "2026-11-26T22:38:16Z",
-      "lastSeen": "2026-12-20T07:37:46Z",
+      "lastSeen": "2026-12-20T12:38:38Z",
       "reason": "missing appNewVersion"
     },
     "obsbotwebcam": {
       "firstSeen": "2026-11-26T22:38:21Z",
-      "lastSeen": "2026-12-20T07:37:51Z",
+      "lastSeen": "2026-12-20T12:38:43Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "obsioscamera": {
       "firstSeen": "2026-11-26T22:38:22Z",
-      "lastSeen": "2026-12-20T07:37:52Z",
+      "lastSeen": "2026-12-20T12:38:45Z",
       "reason": "missing appNewVersion"
     },
     "odrive": {
       "firstSeen": "2026-11-26T22:38:22Z",
-      "lastSeen": "2026-12-20T07:37:53Z",
+      "lastSeen": "2026-12-20T12:38:45Z",
       "reason": "label does not set appNewVersion"
     },
     "onionshare": {
       "firstSeen": "2026-11-26T22:38:36Z",
-      "lastSeen": "2026-12-20T07:38:07Z",
+      "lastSeen": "2026-12-20T12:38:59Z",
       "reason": "missing appNewVersion"
     },
     "openeid": {
       "firstSeen": "2026-12-02T09:45:28Z",
-      "lastSeen": "2026-12-20T07:38:18Z",
+      "lastSeen": "2026-12-20T12:39:10Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "openvpnconnect": {
       "firstSeen": "2026-11-26T22:38:52Z",
-      "lastSeen": "2026-12-20T07:38:26Z",
+      "lastSeen": "2026-12-20T12:39:17Z",
       "reason": "label does not set appNewVersion"
     },
     "orion": {
       "firstSeen": "2026-11-26T22:39:02Z",
-      "lastSeen": "2026-12-20T07:38:37Z",
+      "lastSeen": "2026-12-20T12:39:28Z",
       "reason": "label does not set appNewVersion"
     },
     "outsystemsservicestudio": {
       "firstSeen": "2026-11-26T22:39:12Z",
-      "lastSeen": "2026-12-20T07:38:47Z",
+      "lastSeen": "2026-12-20T12:39:37Z",
       "reason": "missing appNewVersion"
     },
     "pingplotter": {
       "firstSeen": "2026-11-26T22:39:37Z",
-      "lastSeen": "2026-12-20T07:39:15Z",
+      "lastSeen": "2026-12-20T12:40:04Z",
       "reason": "missing appNewVersion"
     },
     "pitch": {
       "firstSeen": "2026-11-26T22:39:38Z",
-      "lastSeen": "2026-12-20T07:39:16Z",
+      "lastSeen": "2026-12-20T12:40:05Z",
       "reason": "label does not set appNewVersion"
     },
     "portingkit": {
       "firstSeen": "2026-11-26T22:39:54Z",
-      "lastSeen": "2026-12-20T07:39:33Z",
+      "lastSeen": "2026-12-20T12:40:21Z",
       "reason": "missing appNewVersion"
     },
     "proctortrack": {
       "firstSeen": "2026-11-26T22:40:13Z",
-      "lastSeen": "2026-12-20T07:39:54Z",
+      "lastSeen": "2026-12-20T12:40:40Z",
       "reason": "label does not set appNewVersion"
     },
     "projectplace": {
       "firstSeen": "2026-11-26T22:40:13Z",
-      "lastSeen": "2026-12-20T07:39:54Z",
+      "lastSeen": "2026-12-20T12:40:40Z",
       "reason": "label does not set appNewVersion"
     },
     "promiseutility": {
       "firstSeen": "2026-11-26T22:40:13Z",
-      "lastSeen": "2026-12-20T07:39:54Z",
+      "lastSeen": "2026-12-20T12:40:40Z",
       "reason": "label does not set appNewVersion"
     },
     "proofpointautoupdater": {
       "firstSeen": "2026-11-26T22:40:13Z",
-      "lastSeen": "2026-12-20T07:39:54Z",
+      "lastSeen": "2026-12-20T12:40:40Z",
       "reason": "label does not set appNewVersion"
     },
     "quickbooksonline": {
       "firstSeen": "2026-11-26T22:40:39Z",
-      "lastSeen": "2026-12-20T07:40:24Z",
+      "lastSeen": "2026-12-20T12:41:09Z",
       "reason": "label does not set appNewVersion"
     },
     "rawtherapee": {
       "firstSeen": "2026-11-26T22:40:51Z",
-      "lastSeen": "2026-12-20T07:40:37Z",
+      "lastSeen": "2026-12-20T12:41:21Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "realvnconedemandassist": {
       "firstSeen": "2026-11-26T22:40:54Z",
-      "lastSeen": "2026-12-20T07:40:39Z",
+      "lastSeen": "2026-12-20T12:41:23Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "reflector4": {
       "firstSeen": "2026-11-26T22:41:08Z",
-      "lastSeen": "2026-12-20T07:40:55Z",
+      "lastSeen": "2026-12-20T12:41:38Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "resiliosynchome": {
       "firstSeen": "2026-11-26T22:41:11Z",
-      "lastSeen": "2026-12-20T07:40:59Z",
+      "lastSeen": "2026-12-20T12:41:42Z",
       "reason": "label does not set appNewVersion"
     },
     "ricohpsprinters": {
       "firstSeen": "2026-11-26T22:41:15Z",
-      "lastSeen": "2026-12-20T07:41:03Z",
+      "lastSeen": "2026-12-20T12:41:45Z",
       "reason": "label does not set appNewVersion"
     },
     "ringcentralclassicapp": {
       "firstSeen": "2026-11-26T22:41:18Z",
-      "lastSeen": "2026-12-20T07:41:06Z",
+      "lastSeen": "2026-12-20T12:41:49Z",
       "reason": "label does not set appNewVersion"
     },
     "ringcentralmeetings": {
       "firstSeen": "2026-11-26T22:41:18Z",
-      "lastSeen": "2026-12-20T07:41:06Z",
+      "lastSeen": "2026-12-20T12:41:49Z",
       "reason": "label does not set appNewVersion"
     },
     "ringcentralphone": {
       "firstSeen": "2026-11-26T22:41:18Z",
-      "lastSeen": "2026-12-20T07:41:06Z",
+      "lastSeen": "2026-12-20T12:41:49Z",
       "reason": "label does not set appNewVersion"
-    },
-    "rodecentral": {
-      "firstSeen": "2026-12-20T07:41:14Z",
-      "lastSeen": "2026-12-20T07:41:14Z",
-      "reason": "missing appNewVersion"
     },
     "rodeconnect": {
       "firstSeen": "2026-11-26T22:41:24Z",
-      "lastSeen": "2026-12-20T07:41:14Z",
+      "lastSeen": "2026-12-20T12:41:55Z",
       "reason": "missing appNewVersion"
     },
     "rodeunify": {
       "firstSeen": "2026-11-26T22:41:25Z",
-      "lastSeen": "2026-12-20T07:41:15Z",
+      "lastSeen": "2026-12-20T12:41:56Z",
       "reason": "missing appNewVersion"
     },
     "rogueamoebaaudiohijack4": {
       "firstSeen": "2026-11-26T22:41:25Z",
-      "lastSeen": "2026-12-20T07:41:16Z",
+      "lastSeen": "2026-12-20T12:41:57Z",
       "reason": "missing appNewVersion"
     },
     "rogueamoebafission2": {
       "firstSeen": "2026-11-26T22:41:26Z",
-      "lastSeen": "2026-12-20T07:41:17Z",
+      "lastSeen": "2026-12-20T12:41:57Z",
       "reason": "missing appNewVersion"
     },
     "rogueamoebaloopback2": {
       "firstSeen": "2026-11-26T22:41:27Z",
-      "lastSeen": "2026-12-20T07:41:17Z",
+      "lastSeen": "2026-12-20T12:41:58Z",
       "reason": "missing appNewVersion"
     },
     "rogueamoebasoundsource5": {
       "firstSeen": "2026-11-26T22:41:27Z",
-      "lastSeen": "2026-12-20T07:41:18Z",
+      "lastSeen": "2026-12-20T12:41:58Z",
       "reason": "missing appNewVersion"
     },
     "salesforcesfdx": {
       "firstSeen": "2026-11-26T22:41:34Z",
-      "lastSeen": "2026-12-20T07:41:27Z",
+      "lastSeen": "2026-12-20T12:42:07Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "sassafraskeyaccess": {
       "firstSeen": "2026-11-26T22:41:36Z",
-      "lastSeen": "2026-12-20T07:41:28Z",
+      "lastSeen": "2026-12-20T12:42:09Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "scenebuilder": {
       "firstSeen": "2026-11-26T22:41:39Z",
-      "lastSeen": "2026-12-20T07:41:32Z",
+      "lastSeen": "2026-12-20T12:42:13Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "screencloudplayer": {
       "firstSeen": "2026-11-26T22:41:45Z",
-      "lastSeen": "2026-12-20T07:41:36Z",
+      "lastSeen": "2026-12-20T12:42:18Z",
       "reason": "missing appNewVersion"
     },
     "screenflick": {
       "firstSeen": "2026-11-26T22:41:45Z",
-      "lastSeen": "2026-12-20T07:41:36Z",
+      "lastSeen": "2026-12-20T12:42:18Z",
       "reason": "label does not set appNewVersion"
     },
     "sidekick": {
       "firstSeen": "2026-11-26T22:42:05Z",
-      "lastSeen": "2026-12-20T07:42:04Z",
+      "lastSeen": "2026-12-20T12:42:46Z",
       "reason": "missing appNewVersion"
     },
     "sirimote": {
       "firstSeen": "2026-11-26T22:42:11Z",
-      "lastSeen": "2026-12-20T07:42:11Z",
+      "lastSeen": "2026-12-20T12:42:52Z",
       "reason": "label does not set appNewVersion"
     },
     "smartsvn": {
       "firstSeen": "2026-11-27T12:53:49Z",
-      "lastSeen": "2026-12-20T07:42:28Z",
+      "lastSeen": "2026-12-20T12:43:08Z",
       "reason": "missing appNewVersion"
     },
     "sococo": {
       "firstSeen": "2026-11-26T22:42:36Z",
-      "lastSeen": "2026-12-20T07:42:39Z",
+      "lastSeen": "2026-12-20T12:43:18Z",
       "reason": "missing appNewVersion"
     },
     "sonos": {
       "firstSeen": "2026-11-26T22:42:47Z",
-      "lastSeen": "2026-12-20T07:42:49Z",
+      "lastSeen": "2026-12-20T12:43:28Z",
       "reason": "label does not set appNewVersion"
     },
     "soundly": {
       "firstSeen": "2026-11-26T22:42:49Z",
-      "lastSeen": "2026-12-20T07:42:51Z",
+      "lastSeen": "2026-12-20T12:43:30Z",
       "reason": "label does not set appNewVersion"
     },
     "soundly-placeit": {
       "firstSeen": "2026-11-26T22:42:49Z",
-      "lastSeen": "2026-12-20T07:42:51Z",
+      "lastSeen": "2026-12-20T12:43:30Z",
       "reason": "label does not set appNewVersion"
     },
     "soundlyshapeit": {
       "firstSeen": "2026-11-26T22:42:49Z",
-      "lastSeen": "2026-12-20T07:42:51Z",
+      "lastSeen": "2026-12-20T12:43:30Z",
       "reason": "label does not set appNewVersion"
     },
     "splashtopsos": {
       "firstSeen": "2026-11-26T22:42:58Z",
-      "lastSeen": "2026-12-20T07:42:58Z",
+      "lastSeen": "2026-12-20T12:43:43Z",
       "reason": "label does not set appNewVersion"
     },
     "sqlpropostgres": {
       "firstSeen": "2026-11-26T22:43:04Z",
-      "lastSeen": "2026-12-20T07:43:06Z",
+      "lastSeen": "2026-12-20T12:43:49Z",
       "reason": "label does not set appNewVersion"
     },
     "sqlprostudio": {
       "firstSeen": "2026-11-26T22:43:04Z",
-      "lastSeen": "2026-12-20T07:43:06Z",
+      "lastSeen": "2026-12-20T12:43:49Z",
       "reason": "label does not set appNewVersion"
     },
     "steelseriesengine": {
       "firstSeen": "2026-11-26T22:43:19Z",
-      "lastSeen": "2026-12-20T07:43:22Z",
+      "lastSeen": "2026-12-20T12:44:05Z",
       "reason": "missing appNewVersion"
     },
     "suitestudio": {
       "firstSeen": "2026-11-26T22:44:01Z",
-      "lastSeen": "2026-12-20T07:44:07Z",
+      "lastSeen": "2026-12-20T12:44:40Z",
       "reason": "label does not set appNewVersion"
     },
     "surfdrive": {
       "firstSeen": "2026-11-26T22:44:15Z",
-      "lastSeen": "2026-12-20T07:44:22Z",
+      "lastSeen": "2026-12-20T12:44:53Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "swiftruntimeforcommandlinetools": {
       "firstSeen": "2026-11-26T22:44:19Z",
-      "lastSeen": "2026-12-20T07:44:34Z",
+      "lastSeen": "2026-12-20T12:44:58Z",
       "reason": "label does not set appNewVersion"
     },
     "symantecvipaccess": {
       "firstSeen": "2026-11-26T22:44:19Z",
-      "lastSeen": "2026-12-20T07:44:34Z",
+      "lastSeen": "2026-12-20T12:44:58Z",
       "reason": "label does not set appNewVersion"
     },
     "sync": {
       "firstSeen": "2026-11-26T22:44:21Z",
-      "lastSeen": "2026-12-20T07:44:36Z",
+      "lastSeen": "2026-12-20T12:45:00Z",
       "reason": "missing appNewVersion"
     },
     "taskpaper": {
       "firstSeen": "2026-11-26T22:44:40Z",
-      "lastSeen": "2026-12-20T07:45:07Z",
+      "lastSeen": "2026-12-20T12:45:20Z",
       "reason": "label does not set appNewVersion"
     },
     "teamviewer": {
       "firstSeen": "2026-11-26T22:44:41Z",
-      "lastSeen": "2026-12-20T07:45:08Z",
+      "lastSeen": "2026-12-20T12:45:21Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "teamviewerhostcustom": {
       "firstSeen": "2026-11-26T22:44:42Z",
-      "lastSeen": "2026-12-20T07:45:09Z",
+      "lastSeen": "2026-12-20T12:45:22Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "teamviewerqscustom": {
       "firstSeen": "2026-11-26T22:44:44Z",
-      "lastSeen": "2026-12-20T07:45:11Z",
+      "lastSeen": "2026-12-20T12:45:24Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "thunderbird_intl": {
       "firstSeen": "2026-11-26T22:45:55Z",
-      "lastSeen": "2026-12-20T07:46:23Z",
+      "lastSeen": "2026-12-20T12:46:17Z",
       "reason": "missing appNewVersion"
     },
     "tidal": {
       "firstSeen": "2026-11-26T22:45:58Z",
-      "lastSeen": "2026-12-20T07:46:26Z",
+      "lastSeen": "2026-12-20T12:46:20Z",
       "reason": "missing appNewVersion"
     },
     "toonboomharmony2024": {
       "firstSeen": "2026-11-26T22:46:06Z",
-      "lastSeen": "2026-12-20T07:46:36Z",
+      "lastSeen": "2026-12-20T12:46:28Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "toonboomharmonypremium2025": {
       "firstSeen": "2026-11-26T22:46:08Z",
-      "lastSeen": "2026-12-20T07:46:38Z",
+      "lastSeen": "2026-12-20T12:46:29Z",
       "reason": "downloadURL not found (HTTP 404)"
     },
     "toonboomstoryboardpro2024": {
       "firstSeen": "2026-11-26T22:46:10Z",
-      "lastSeen": "2026-12-20T07:46:43Z",
+      "lastSeen": "2026-12-20T12:46:35Z",
       "reason": "invalid downloadURL"
     },
     "torbrowser": {
       "firstSeen": "2026-11-26T22:46:18Z",
-      "lastSeen": "2026-12-20T07:46:55Z",
+      "lastSeen": "2026-12-20T12:46:46Z",
       "reason": "missing appNewVersion"
     },
     "trapcode": {
       "firstSeen": "2026-11-26T22:46:37Z",
-      "lastSeen": "2026-12-20T07:47:16Z",
+      "lastSeen": "2026-12-20T12:47:07Z",
       "reason": "missing appNewVersion"
     },
     "tunnelbear": {
       "firstSeen": "2026-11-26T22:46:44Z",
-      "lastSeen": "2026-12-20T07:47:22Z",
+      "lastSeen": "2026-12-20T12:47:13Z",
       "reason": "label does not set appNewVersion"
     },
     "tuple": {
       "firstSeen": "2026-11-26T22:46:45Z",
-      "lastSeen": "2026-12-20T07:47:24Z",
+      "lastSeen": "2026-12-20T12:47:15Z",
       "reason": "missing appNewVersion"
     },
     "ultracompare": {
       "firstSeen": "2026-11-26T22:46:56Z",
-      "lastSeen": "2026-12-20T07:47:35Z",
+      "lastSeen": "2026-12-20T12:47:27Z",
       "reason": "missing appNewVersion"
     },
     "ultraedit": {
       "firstSeen": "2026-11-26T22:46:56Z",
-      "lastSeen": "2026-12-20T07:47:35Z",
+      "lastSeen": "2026-12-20T12:47:27Z",
       "reason": "missing appNewVersion"
     },
     "umbrellaroamingclient": {
       "firstSeen": "2026-11-26T22:46:56Z",
-      "lastSeen": "2026-12-20T07:47:35Z",
+      "lastSeen": "2026-12-20T12:47:27Z",
       "reason": "label does not set appNewVersion"
     },
     "uniconverter": {
       "firstSeen": "2026-11-26T22:46:56Z",
-      "lastSeen": "2026-12-20T07:47:35Z",
+      "lastSeen": "2026-12-20T12:47:27Z",
       "reason": "label does not set appNewVersion"
     },
     "uviportal": {
       "firstSeen": "2026-12-15T02:58:24Z",
-      "lastSeen": "2026-12-20T07:48:09Z",
+      "lastSeen": "2026-12-20T12:47:57Z",
       "reason": "invalid appNewVersion"
     },
     "uviworkstation": {
       "firstSeen": "2026-12-15T02:58:26Z",
-      "lastSeen": "2026-12-20T07:48:11Z",
+      "lastSeen": "2026-12-20T12:47:59Z",
       "reason": "invalid appNewVersion"
     },
     "vanilla": {
       "firstSeen": "2026-11-26T22:47:31Z",
-      "lastSeen": "2026-12-20T07:48:14Z",
+      "lastSeen": "2026-12-20T12:48:02Z",
       "reason": "label does not set appNewVersion"
     },
     "vernierspectralanalysis": {
       "firstSeen": "2026-11-26T22:47:57Z",
-      "lastSeen": "2026-12-20T07:48:21Z",
+      "lastSeen": "2026-12-20T12:48:08Z",
       "reason": "missing appNewVersion"
     },
     "vpntracker365": {
       "firstSeen": "2026-11-26T22:48:28Z",
-      "lastSeen": "2026-12-20T07:48:49Z",
+      "lastSeen": "2026-12-20T12:48:37Z",
       "reason": "missing appNewVersion"
     },
     "wallyezflash": {
       "firstSeen": "2026-11-26T22:48:34Z",
-      "lastSeen": "2026-12-20T07:48:55Z",
+      "lastSeen": "2026-12-20T12:48:43Z",
       "reason": "label does not set appNewVersion"
     },
     "webexmeetings": {
       "firstSeen": "2026-11-26T22:48:42Z",
-      "lastSeen": "2026-12-20T07:49:04Z",
+      "lastSeen": "2026-12-20T12:48:50Z",
       "reason": "label does not set appNewVersion"
     },
     "webextoolsremoval": {
       "firstSeen": "2026-11-26T22:48:42Z",
-      "lastSeen": "2026-12-20T07:49:04Z",
+      "lastSeen": "2026-12-20T12:48:50Z",
       "reason": "label does not set appNewVersion"
-    },
-    "webexvdiplugin": {
-      "firstSeen": "2026-12-20T07:49:06Z",
-      "lastSeen": "2026-12-20T07:49:06Z",
-      "reason": "missing appNewVersion"
     },
     "weprint": {
       "firstSeen": "2026-11-26T22:48:49Z",
-      "lastSeen": "2026-12-20T07:49:09Z",
+      "lastSeen": "2026-12-20T12:48:59Z",
       "reason": "missing appNewVersion"
     },
     "wordservice": {
       "firstSeen": "2026-11-26T22:49:33Z",
-      "lastSeen": "2026-12-20T07:49:53Z",
+      "lastSeen": "2026-12-20T12:49:30Z",
       "reason": "missing appNewVersion"
     },
     "workplacechat": {
       "firstSeen": "2026-11-26T22:49:34Z",
-      "lastSeen": "2026-12-20T07:49:54Z",
+      "lastSeen": "2026-12-20T12:49:31Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "xeroxphaser7800": {
       "firstSeen": "2026-11-26T22:49:41Z",
-      "lastSeen": "2026-12-20T07:50:02Z",
+      "lastSeen": "2026-12-20T12:49:38Z",
       "reason": "label does not set appNewVersion"
     },
     "xeroxworkcentre7800": {
       "firstSeen": "2026-12-15T14:57:47Z",
-      "lastSeen": "2026-12-20T07:50:03Z",
+      "lastSeen": "2026-12-20T12:49:38Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "zappy": {
       "firstSeen": "2026-11-26T22:49:52Z",
-      "lastSeen": "2026-12-20T07:50:15Z",
+      "lastSeen": "2026-12-20T12:49:49Z",
       "reason": "label does not set appNewVersion"
     },
     "zeplin": {
       "firstSeen": "2026-11-26T22:49:59Z",
-      "lastSeen": "2026-12-20T07:50:22Z",
+      "lastSeen": "2026-12-20T12:49:56Z",
       "reason": "missing appNewVersion"
     },
     "zipwhip": {
       "firstSeen": "2026-11-26T22:50:02Z",
-      "lastSeen": "2026-12-20T07:50:26Z",
+      "lastSeen": "2026-12-20T12:50:00Z",
       "reason": "missing appNewVersion"
     },
     "zoapi": {
       "firstSeen": "2026-11-26T22:50:02Z",
-      "lastSeen": "2026-12-20T07:50:26Z",
+      "lastSeen": "2026-12-20T12:50:00Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "zohoworkdrive": {
       "firstSeen": "2026-11-26T22:50:02Z",
-      "lastSeen": "2026-12-20T07:50:26Z",
+      "lastSeen": "2026-12-20T12:50:00Z",
       "reason": "label does not set appNewVersion"
     },
     "zohoworkdrivegenie": {
       "firstSeen": "2026-11-26T22:50:02Z",
-      "lastSeen": "2026-12-20T07:50:26Z",
+      "lastSeen": "2026-12-20T12:50:00Z",
       "reason": "label does not set appNewVersion"
     },
     "zohoworkdrivetruesync": {
       "firstSeen": "2026-11-26T22:50:02Z",
-      "lastSeen": "2026-12-20T07:50:26Z",
+      "lastSeen": "2026-12-20T12:50:00Z",
       "reason": "label does not set appNewVersion"
     },
     "zoomoutlookpluginremoval": {
       "firstSeen": "2026-11-26T22:50:06Z",
-      "lastSeen": "2026-12-20T07:50:32Z",
+      "lastSeen": "2026-12-20T12:50:05Z",
       "reason": "label does not set appNewVersion"
     }
   },
   "labelsHash": "bce4ce25513c5fd4e15ea52ce576211e5a8006e7f6ab545c5b1684429b7f50c9",
-  "lastFullRetry": "2026-12-20T07:50:57Z"
+  "lastFullRetry": "2026-12-20T12:50:26Z"
 }
