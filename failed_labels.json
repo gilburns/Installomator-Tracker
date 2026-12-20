@@ -215,6 +215,11 @@
       "lastSeen": "2026-12-20T02:25:52Z",
       "reason": "downloadURL not found (HTTP 404)"
     },
+    "cursorai": {
+      "firstSeen": "2026-12-20T04:24:18Z",
+      "lastSeen": "2026-12-20T04:24:18Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "daylite": {
       "firstSeen": "2026-11-26T22:23:26Z",
       "lastSeen": "2026-12-20T02:26:09Z",

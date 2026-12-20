@@ -20,5 +20,16 @@
     "name": "TeX Live Utility",
     "timeStamp": "2026-10-02T06:43:32Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.61",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/amaxwell/tlutility/releases/download/1.61/TeX.Live.Utility.app-1.61.zip",
+    "expectedTeamID": "966Z24PX4J",
+    "label": "texliveutility",
+    "name": "TeX Live Utility",
+    "timeStamp": "2026-12-20T04:46:06Z",
+    "type": "zip"
   }
 ]
