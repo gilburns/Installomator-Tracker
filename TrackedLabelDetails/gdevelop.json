@@ -185,5 +185,16 @@
     "name": "GDevelop 5",
     "timeStamp": "2026-12-10T10:34:02Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "5.7.290",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/4ian/GDevelop/releases/download/v5.7.290/GDevelop-5-5.7.290-universal.dmg",
+    "expectedTeamID": "5CG65LEVUK",
+    "label": "gdevelop",
+    "name": "GDevelop 5",
+    "timeStamp": "2026-12-21T12:40:36Z",
+    "type": "dmg"
   }
 ]

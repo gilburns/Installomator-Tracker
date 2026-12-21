@@ -13,12 +13,22 @@
     "appName": "",
     "appNewVersion": "1.18.17",
     "blockingProcesses": [],
+    "expectedTeamID": "LE95XJ5KXM",
+    "label": "epidemicsound",
+    "name": "Epidemic Sound",
+    "timeStamp": "2026-11-10T16:28:21Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.18.18",
+    "blockingProcesses": [],
     "downloadURL": "https://storage.googleapis.com/es-plugin-builds/desktop/darwin/arm64/latest/Epidemic%20Sound-arm64.dmg",
     "downloadURLi386": "https://storage.googleapis.com/es-plugin-builds/desktop/darwin/x64/latest/Epidemic%20Sound-x64.dmg",
     "expectedTeamID": "LE95XJ5KXM",
     "label": "epidemicsound",
     "name": "Epidemic Sound",
-    "timeStamp": "2026-11-10T16:28:21Z",
+    "timeStamp": "2026-12-21T12:38:05Z",
     "type": "dmg"
   }
 ]

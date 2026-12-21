@@ -165,6 +165,11 @@
       "lastSeen": "2026-12-21T08:26:31Z",
       "reason": "missing appNewVersion"
     },
+    "capcut": {
+      "firstSeen": "2026-12-21T12:28:47Z",
+      "lastSeen": "2026-12-21T12:28:47Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "cardpresso": {
       "firstSeen": "2026-11-26T22:19:53Z",
       "lastSeen": "2026-12-21T08:26:51Z",
@@ -844,6 +849,11 @@
       "firstSeen": "2026-11-26T22:41:36Z",
       "lastSeen": "2026-12-21T08:48:29Z",
       "reason": "missing appNewVersion and downloadURL"
+    },
+    "scaleft": {
+      "firstSeen": "2026-12-21T12:58:01Z",
+      "lastSeen": "2026-12-21T12:58:01Z",
+      "reason": "downloadURL not found (HTTP 404)"
     },
     "scenebuilder": {
       "firstSeen": "2026-11-26T22:41:39Z",

@@ -152,5 +152,16 @@
     "name": "FL Studio",
     "timeStamp": "2026-12-15T09:34:28Z",
     "type": "pkgInDmg"
+  },
+  {
+    "appName": "FL Studio 2026.app",
+    "appNewVersion": "26.2.3.5744",
+    "blockingProcesses": [],
+    "downloadURL": "https://install.image-line.com/flstudio/flstudio_mac_26.2.3.5744.dmg",
+    "expectedTeamID": "N68WEP5ZZZ",
+    "label": "flstudiomac",
+    "name": "FL Studio",
+    "timeStamp": "2026-12-21T12:39:47Z",
+    "type": "pkgInDmg"
   }
 ]
