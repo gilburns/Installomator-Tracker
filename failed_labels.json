@@ -1060,6 +1060,11 @@
       "lastSeen": "2026-12-21T08:54:56Z",
       "reason": "label does not set appNewVersion"
     },
+    "webex": {
+      "firstSeen": "2026-12-21T11:57:36Z",
+      "lastSeen": "2026-12-21T11:57:36Z",
+      "reason": "missing appNewVersion"
+    },
     "webexmeetings": {
       "firstSeen": "2026-11-26T22:48:42Z",
       "lastSeen": "2026-12-21T08:55:04Z",
