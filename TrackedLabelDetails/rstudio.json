@@ -130,5 +130,16 @@
     "name": "RStudio",
     "timeStamp": "2026-12-16T21:46:40Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2026.12.1+304",
+    "blockingProcesses": [],
+    "downloadURL": "https://s3.amazonaws.com/rstudio-desktop/electron/macos/RStudio-2026.12.1-304.dmg",
+    "expectedTeamID": "FYF2F5GFX4",
+    "label": "rstudio",
+    "name": "RStudio",
+    "timeStamp": "2026-12-21T21:38:55Z",
+    "type": "dmg"
   }
 ]
