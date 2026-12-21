@@ -53,5 +53,16 @@
     "name": "Mockoon",
     "timeStamp": "2026-12-04T09:46:26Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "9.12.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/mockoon/mockoon/releases/download/v9.12.0/mockoon.setup.9.12.0.universal.dmg",
+    "expectedTeamID": "8443RQQKK6",
+    "label": "mockoon",
+    "name": "Mockoon",
+    "timeStamp": "2026-12-21T14:35:49Z",
+    "type": "dmg"
   }
 ]

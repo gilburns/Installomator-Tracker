@@ -20,5 +20,16 @@
     "name": "Blueshift",
     "timeStamp": "2026-12-17T05:31:38Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.8.3",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/Jamf-Concepts/blueshift/releases/download/v1.8.3/Blueshift-1.8.3.dmg",
+    "expectedTeamID": "483DWKW443",
+    "label": "jamfblueshift",
+    "name": "Blueshift",
+    "timeStamp": "2026-12-21T14:30:44Z",
+    "type": "dmg"
   }
 ]

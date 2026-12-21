@@ -37,5 +37,18 @@
     "name": "Quarto",
     "timeStamp": "2026-11-02T12:34:11Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.11.10",
+    "blockingProcesses": [
+      "NONE"
+    ],
+    "downloadURL": "https://github.com/quarto-dev/quarto-cli/releases/download/v1.11.10/quarto-1.11.10-macos.pkg",
+    "expectedTeamID": "FYF2F5GFX4",
+    "label": "quarto",
+    "name": "Quarto",
+    "timeStamp": "2026-12-21T14:39:15Z",
+    "type": "pkg"
   }
 ]
