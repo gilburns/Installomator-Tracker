@@ -42,5 +42,16 @@
     "name": "Synology Active Backup for Business Agent",
     "timeStamp": "2026-11-18T06:55:00Z",
     "type": "pkgInDmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "5568",
+    "blockingProcesses": [],
+    "downloadURL": "https://global.download.synology.com/download/Utility/ActiveBackupBusinessAgent/3.2.4-5568/Mac/x86_64/Synology%20Active%20Backup%20for%20Business%20Agent-3.2.4-5568.dmg",
+    "expectedTeamID": "X85BAK35Y4",
+    "label": "synologyactivebackupforbusinessagent",
+    "name": "Synology Active Backup for Business Agent",
+    "timeStamp": "2026-12-21T08:51:17Z",
+    "type": "pkgInDmg"
   }
 ]

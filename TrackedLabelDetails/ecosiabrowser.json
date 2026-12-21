@@ -273,5 +273,16 @@
     "name": "Ecosia Browser",
     "timeStamp": "2026-12-17T10:24:58Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "159.3.8154.9",
+    "blockingProcesses": [],
+    "downloadURL": "https://df02732b5e02e1517101f7db3543d01b.eu.r2.cloudflarestorage.com/browser-app-cms-repo-eco/144548e4-670e-46ef-be30-8d14ad305f19/build/159.3.8154.9/EcosiaBrowser-159.3.8154.9_uni.dmg?X-Amz-Expires=86400&X-Amz-Algorithm=AWS4-HMAC-SHA256&X-Amz-Credential=bd9f723203c25e6c74c81a9c651b8e34%2F20261221%2Fauto%2Fs3%2Faws4_request&X-Amz-Date=20261221T083255Z&X-Amz-SignedHeaders=host&X-Amz-Signature=94ef38ae7bab47b007b80a1f9181f92c06cb298a9ddf41d2eae47aa75d9dd926",
+    "expectedTeamID": "33YMRSYD2L",
+    "label": "ecosiabrowser",
+    "name": "Ecosia Browser",
+    "timeStamp": "2026-12-21T08:32:56Z",
+    "type": "dmg"
   }
 ]

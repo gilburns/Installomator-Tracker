@@ -20,5 +20,16 @@
     "name": "ItsPaint",
     "timeStamp": "2026-11-24T08:35:13Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.26.02",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/joshlin2201/itspaint/releases/download/v0.26.0-2/ItsPaint-0.26.0-2.dmg",
+    "expectedTeamID": "H87MY889P5",
+    "label": "itspaint",
+    "name": "ItsPaint",
+    "timeStamp": "2026-12-21T08:38:10Z",
+    "type": "dmg"
   }
 ]
