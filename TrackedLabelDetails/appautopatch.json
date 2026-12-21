@@ -108,5 +108,16 @@
     "name": "App Auto-Patch",
     "timeStamp": "2026-11-11T20:18:26Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.7.8",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/App-Auto-Patch/App-Auto-Patch/releases/download/Version_3.7.8/AppAutoPatch-3.7.8.pkg",
+    "expectedTeamID": "4XSYV3BTMX",
+    "label": "appautopatch",
+    "name": "App Auto-Patch",
+    "timeStamp": "2026-12-21T20:17:46Z",
+    "type": "pkg"
   }
 ]
