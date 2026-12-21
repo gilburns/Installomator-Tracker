@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-19T01:38:43Z",
-      "updatedAt": "2026-12-20T19:30:36Z",
+      "updatedAt": "2026-12-21T19:28:44Z",
       "baseBranch": "main",
       "headBranch": "simdesktop",
       "headRepository": "waleedlatif1/Installomator",
@@ -27,7 +27,9 @@
           "submittedAt": "2026-12-19T18:10:02Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "4d30dcc1803e148a2cc44c3b856890031c6ec5f2",
