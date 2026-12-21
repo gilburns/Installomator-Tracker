@@ -140,6 +140,11 @@
       "lastSeen": "2026-12-20T22:19:58Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blender": {
+      "firstSeen": "2026-12-21T01:24:48Z",
+      "lastSeen": "2026-12-21T01:24:48Z",
+      "reason": "missing appNewVersion"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2026-12-20T22:20:54Z",
