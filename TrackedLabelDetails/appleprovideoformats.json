@@ -1,0 +1,13 @@
+[
+  {
+    "appName": "",
+    "appNewVersion": "3.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://updates.cdn-apple.com/2026/macos/093-49977-20260928-24e45874-36c5-4df8-a966-73371cd563b3/ProVideoFormats.dmg",
+    "expectedTeamID": "Software Update",
+    "label": "appleprovideoformats",
+    "name": "ProVideoFormats",
+    "timeStamp": "2026-12-21T16:18:15Z",
+    "type": "pkgInDmg"
+  }
+]
