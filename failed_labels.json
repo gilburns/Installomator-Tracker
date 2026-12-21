@@ -110,6 +110,11 @@
       "lastSeen": "2026-12-21T03:21:13Z",
       "reason": "label does not set appNewVersion"
     },
+    "atlassiancompanion": {
+      "firstSeen": "2026-12-21T04:20:19Z",
+      "lastSeen": "2026-12-21T04:20:19Z",
+      "reason": "missing downloadURL"
+    },
     "avertouch": {
       "firstSeen": "2026-11-26T22:17:52Z",
       "lastSeen": "2026-12-21T03:21:33Z",
