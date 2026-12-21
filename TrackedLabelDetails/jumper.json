@@ -152,5 +152,16 @@
     "name": "Jumper",
     "timeStamp": "2026-12-13T20:35:44Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2026.12.20",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.getjumper.io/jumper-2026.12.20-build-3797.dmg",
+    "expectedTeamID": "PP557RNS84",
+    "label": "jumper",
+    "name": "Jumper",
+    "timeStamp": "2026-12-21T00:55:12Z",
+    "type": "dmg"
   }
 ]
