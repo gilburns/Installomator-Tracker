@@ -1286,5 +1286,19 @@
     "name": "Claude",
     "timeStamp": "2026-12-18T19:20:39Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "19.39161.7",
+    "blockingProcesses": [
+      "Claude",
+      "Claude Helper"
+    ],
+    "downloadURL": "https://downloads.claude.ai/releases/darwin/universal/19.39161.7/Claude-8886f361d995f1da5d3c7526d77094a0002371a4.zip",
+    "expectedTeamID": "Q6L2SF6YDW",
+    "label": "claudedesktop",
+    "name": "Claude",
+    "timeStamp": "2026-12-21T18:23:33Z",
+    "type": "zip"
   }
 ]

@@ -31,5 +31,16 @@
     "name": "NoMachine",
     "timeStamp": "2026-07-30T18:47:12Z",
     "type": "pkgInDmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "10.3.10",
+    "blockingProcesses": [],
+    "downloadURL": "https://web9001.nomachine.com/download/10.3/MacOSX/nomachine-personal-edition_10.3.10_1.dmg",
+    "expectedTeamID": "493C5JZAGR",
+    "label": "nomachine",
+    "name": "NoMachine",
+    "timeStamp": "2026-12-21T18:40:04Z",
+    "type": "pkgInDmg"
   }
 ]
