@@ -94,5 +94,17 @@
     "name": "Krisp",
     "timeStamp": "2026-11-23T11:31:40Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.21",
+    "blockingProcesses": [],
+    "downloadURL": "https://cdn.krisp.ai/mp/mn/3.21/mac/Krisp_3.21.4_arm64.pkg",
+    "downloadURLi386": "https://cdn.krisp.ai/mp/mn/3.21/mac/Krisp_3.21.4_x64.pkg",
+    "expectedTeamID": "U5R26XM5Z2",
+    "label": "krisp",
+    "name": "Krisp",
+    "timeStamp": "2026-12-21T15:31:45Z",
+    "type": "pkg"
   }
 ]

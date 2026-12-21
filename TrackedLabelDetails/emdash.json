@@ -298,5 +298,17 @@
     "name": "Emdash",
     "timeStamp": "2026-12-21T02:31:09Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.2.22",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/generalaction/emdash/releases/download/v1.2.22/emdash-arm64.dmg",
+    "downloadURLi386": "https://github.com/generalaction/emdash/releases/download/v1.2.22/emdash-x64.dmg",
+    "expectedTeamID": "2AZ6648627",
+    "label": "emdash",
+    "name": "Emdash",
+    "timeStamp": "2026-12-21T15:25:19Z",
+    "type": "dmg"
   }
 ]
