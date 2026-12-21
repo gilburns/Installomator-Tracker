@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-17T23:17:20Z",
-      "updatedAt": "2026-12-18T02:56:08Z",
+      "updatedAt": "2026-12-21T17:46:30Z",
       "baseBranch": "main",
       "headBranch": "fix/nomachine-download-page",
       "headRepository": "perkolatte/Installomator",
@@ -27,7 +27,9 @@
           "submittedAt": "2026-12-18T02:55:55Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "ef10ff1b1c312e15a05be691ce0218bca22c0d15",

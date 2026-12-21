@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-12T11:47:08Z",
-      "updatedAt": "2026-12-14T16:04:48Z",
+      "updatedAt": "2026-12-21T17:42:51Z",
       "baseBranch": "main",
       "headBranch": "patch-1",
       "headRepository": "sfkmk/Installomator",
@@ -28,17 +28,18 @@
         }
       ],
       "requestedReviewers": [
-        "uurazzle"
+        "uurazzle",
+        "gilburns"
       ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "33eb741d821f96fc8fa8b5b6ce56474281c95f36",
-      "commitCount": 1,
+      "headCommit": "d6f408e83d7e72167f9efdcd617c823e65f78313",
+      "commitCount": 2,
       "commentCount": 0,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
-        "additions": 6,
+        "additions": 3,
         "deletions": 1
       },
       "labelsInPR": [
