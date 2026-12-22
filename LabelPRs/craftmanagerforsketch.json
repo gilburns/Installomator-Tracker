@@ -1,0 +1,41 @@
+{
+  "label": "craftmanagerforsketch",
+  "labelFile": "fragments/labels/craftmanagerforsketch.sh",
+  "pullRequests": [
+    {
+      "number": 3793,
+      "title": "Disable craftmanagerforsketch, the InVision download host is gone",
+      "url": "https://github.com/Installomator/Installomator/pull/3793",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-22T01:19:41Z",
+      "updatedAt": "2026-12-22T01:19:41Z",
+      "baseBranch": "main",
+      "headBranch": "craftmanagerforsketch-disable",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "63df7bddb069b0c982fad50b3500c701a982d6e4",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "DISABLED",
+        "additions": 0,
+        "deletions": 0,
+        "path": "fragments/disabled/craftmanagerforsketch.sh",
+        "previousPath": "fragments/labels/craftmanagerforsketch.sh"
+      },
+      "labelsInPR": [
+        "craftmanagerforsketch"
+      ]
+    }
+  ]
+}

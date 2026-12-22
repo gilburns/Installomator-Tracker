@@ -1,0 +1,39 @@
+{
+  "label": "finalcutprocontent",
+  "labelFile": "fragments/labels/finalcutprocontent.sh",
+  "pullRequests": [
+    {
+      "number": 3796,
+      "title": "finalcutprocontent: add appNewVersion from the Software Update catalog",
+      "url": "https://github.com/Installomator/Installomator/pull/3796",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-22T01:47:12Z",
+      "updatedAt": "2026-12-22T01:47:12Z",
+      "baseBranch": "main",
+      "headBranch": "finalcutprocontent-version",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "3e1fe7dda0c3e0cd3868da93b4b31066d0356441",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 3,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "finalcutprocontent"
+      ]
+    }
+  ]
+}

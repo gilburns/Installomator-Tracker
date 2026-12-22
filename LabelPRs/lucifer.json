@@ -1,0 +1,41 @@
+{
+  "label": "lucifer",
+  "labelFile": "fragments/labels/lucifer.sh",
+  "pullRequests": [
+    {
+      "number": 3795,
+      "title": "Disable lucifer.sh",
+      "url": "https://github.com/Installomator/Installomator/pull/3795",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-22T01:42:20Z",
+      "updatedAt": "2026-12-22T01:42:20Z",
+      "baseBranch": "main",
+      "headBranch": "lucifer-disable",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "5e3b006427aa23c11f879eaa62faa9be82dd9427",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "DISABLED",
+        "additions": 0,
+        "deletions": 0,
+        "path": "fragments/disabled/lucifer.sh",
+        "previousPath": "fragments/labels/lucifer.sh"
+      },
+      "labelsInPR": [
+        "lucifer"
+      ]
+    }
+  ]
+}
