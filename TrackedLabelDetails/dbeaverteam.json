@@ -58,5 +58,17 @@
     "name": "DBeaverTeam",
     "timeStamp": "2026-12-07T17:23:52Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "26.3.0.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.dbeaver.net/team/26.3.0.1/dbeaver-te-26.3.0.1-macos-aarch64.dmg",
+    "downloadURLi386": "https://downloads.dbeaver.net/team/26.3.0.1/dbeaver-te-26.3.0.1-macos-x86_64.dmg",
+    "expectedTeamID": "42B6MDKMW8",
+    "label": "dbeaverteam",
+    "name": "DBeaverTeam",
+    "timeStamp": "2026-12-22T18:25:40Z",
+    "type": "dmg"
   }
 ]

@@ -770,6 +770,21 @@
       "lastSeen": "2026-12-22T16:41:36Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "redgiant": {
+      "firstSeen": "2026-12-22T18:41:58Z",
+      "lastSeen": "2026-12-22T18:41:58Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
+    "redshift": {
+      "firstSeen": "2026-12-22T18:42:31Z",
+      "lastSeen": "2026-12-22T18:42:31Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
+    "redshiftlite": {
+      "firstSeen": "2026-12-22T18:42:36Z",
+      "lastSeen": "2026-12-22T18:42:36Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "reflector4": {
       "firstSeen": "2026-11-26T22:41:08Z",
       "lastSeen": "2026-12-22T16:41:53Z",
