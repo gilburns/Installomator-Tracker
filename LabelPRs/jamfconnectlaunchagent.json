@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-22T01:00:38Z",
-      "updatedAt": "2026-12-22T02:23:39Z",
+      "updatedAt": "2026-12-22T19:19:43Z",
       "baseBranch": "main",
       "headBranch": "jamfconnectlaunchagent-disable-deprecated",
       "headRepository": "turquoise-turtle/Installomator",
@@ -27,7 +27,9 @@
           "submittedAt": "2026-12-22T02:12:14Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "3784de2bf63016f23dedaf4d95caf7882082faca",
