@@ -346,5 +346,17 @@
     "name": "Kiro",
     "timeStamp": "2026-12-18T20:35:05Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.7.76",
+    "blockingProcesses": [],
+    "downloadURL": "https://prod.download.desktop.kiro.dev/releases/stable/darwin-arm64/signed/1.7.76/kiro-ide-1.7.76-stable-darwin-arm64.zip",
+    "downloadURLi386": "https://prod.download.desktop.kiro.dev/releases/stable/darwin-x64/signed/1.7.76/kiro-ide-1.7.76-stable-darwin-x64.zip",
+    "expectedTeamID": "94KV3E626L",
+    "label": "kiro",
+    "name": "Kiro",
+    "timeStamp": "2026-12-22T17:31:22Z",
+    "type": "zip"
   }
 ]
