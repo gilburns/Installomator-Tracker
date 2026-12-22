@@ -20,5 +20,16 @@
     "name": "MDM Reporting Tool",
     "timeStamp": "2026-12-10T15:39:47Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.1.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/MDMMagic/MDM-Reporting-Tool/releases/download/1.1.0/MDMReportingTool-1.1.0.pkg",
+    "expectedTeamID": "HFUN8K236G",
+    "label": "mdmreportingtool",
+    "name": "MDM Reporting Tool",
+    "timeStamp": "2026-12-22T11:32:37Z",
+    "type": "pkg"
   }
 ]
