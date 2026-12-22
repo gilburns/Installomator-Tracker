@@ -130,5 +130,16 @@
     "name": "Amazon Quick",
     "timeStamp": "2026-12-09T17:18:30Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.2.5120",
+    "blockingProcesses": [],
+    "downloadURL": "https://desktop.downloads.quick.aws.com/darwin/arm64/quick-external-cloud/Amazon%20Quick-1.2.5120-arm64.pkg",
+    "expectedTeamID": "94KV3E626L",
+    "label": "amazonquick",
+    "name": "Amazon Quick",
+    "timeStamp": "2026-12-22T00:33:47Z",
+    "type": "pkg"
   }
 ]
