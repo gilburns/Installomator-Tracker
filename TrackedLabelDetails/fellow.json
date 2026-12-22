@@ -152,5 +152,16 @@
     "name": "Fellow",
     "timeStamp": "2026-12-14T22:28:23Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "5.7.40",
+    "blockingProcesses": [],
+    "downloadURL": "https://cdn.fellow.app/desktop/5.7.40/darwin/stable/universal/Fellow-5.7.40-universal.dmg",
+    "expectedTeamID": "2NF46HY8D8",
+    "label": "fellow",
+    "name": "Fellow",
+    "timeStamp": "2026-12-22T23:25:32Z",
+    "type": "dmg"
   }
 ]
