@@ -130,5 +130,16 @@
     "name": "Rectangle",
     "timeStamp": "2026-12-16T05:44:27Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.0.7",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/rxhanson/Rectangle/releases/download/v2.0.7/Rectangle2.0.7.dmg",
+    "expectedTeamID": "XSYZ3E4B7D",
+    "label": "rectangle",
+    "name": "Rectangle",
+    "timeStamp": "2026-12-22T21:37:22Z",
+    "type": "dmg"
   }
 ]
