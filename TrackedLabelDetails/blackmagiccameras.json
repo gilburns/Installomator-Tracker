@@ -50,5 +50,18 @@
     "name": "Blackmagic Cameras",
     "timeStamp": "2026-11-10T05:19:50Z",
     "type": "pkgInDmgInZip"
+  },
+  {
+    "appName": "Blackmagic Cameras/Blackmagic Camera Setup.app",
+    "appNewVersion": "10.4",
+    "blockingProcesses": [
+      "Blackmagic Camera Setup"
+    ],
+    "downloadURL": "https://sw.blackmagicdesign.com/CinemaCamera/v10.4/Blackmagic_Camera_Setup_Macintosh_10.4.zip?Key-Pair-Id=APKAJTKA3ZJMJRQITVEA&Signature=nNjLaxGxvsZuZI2811eMPLt4We6csoJw3nQZzdvcAX5WvCkorLuH/BaEWEmFqbc/ahkxS2rHU+fXbtDXJVhFX6LtbCQvT94wa+JmO+O+k9ZEj+L9rsI19QYU10oQHCcXXyyq8KuNi6sDKdxrODowusPAZqWhlgS1x3stzqj3JNKqg/n/GsvLCfHS7pzzibJCCAGBDmP4n9TytbGvCmjYmXW2HZyfjOpljBh+aibDNU2lnD6jPeHOMS7M8K7R9Dj/Y1pIazj0vYRyTgE2vrWlvQt4LjdC/ZokAwY4Yl0+BET0RMlxeY/RXjimqzgppS6auvmpONWBXSy4Qb3nGTmRnw==&Expires=1797927551",
+    "expectedTeamID": "9ZGFBWLSYP",
+    "label": "blackmagiccameras",
+    "name": "Blackmagic Cameras",
+    "timeStamp": "2026-12-22T05:19:11Z",
+    "type": "pkgInDmgInZip"
   }
 ]
