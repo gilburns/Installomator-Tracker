@@ -42,5 +42,16 @@
     "name": "Parallels Client",
     "timeStamp": "2026-12-15T15:45:18Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "22.0.28283",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.parallels.com/ras/v22/22.0.1.28283/RasClient-Mac-NoSandbox-22.0.1-28283.pkg",
+    "expectedTeamID": "4C6364ACXT",
+    "label": "parallelsrasclient",
+    "name": "Parallels Client",
+    "timeStamp": "2026-12-22T09:37:49Z",
+    "type": "pkg"
   }
 ]
