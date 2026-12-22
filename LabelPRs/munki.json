@@ -12,14 +12,24 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-22T05:28:47Z",
-      "updatedAt": "2026-12-22T05:28:47Z",
+      "updatedAt": "2026-12-22T23:32:36Z",
       "baseBranch": "main",
       "headBranch": "munki-receipt-version",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [],
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-22T23:32:36Z"
+        }
+      ],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "e6a58ff53f64e7a56ca82b34dac7b939b3588ccb",
