@@ -346,5 +346,17 @@
     "name": "OpenCode",
     "timeStamp": "2026-12-20T07:38:15Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.6.7",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-desktop-mac-arm64.dmg",
+    "downloadURLi386": "https://github.com/anomalyco/opencode/releases/download/v2.6.7/opencode-desktop-mac-x64.dmg",
+    "expectedTeamID": "5NZ4Q7NXJ4",
+    "label": "opencodedesktop",
+    "name": "OpenCode",
+    "timeStamp": "2026-12-22T10:36:11Z",
+    "type": "dmg"
   }
 ]
