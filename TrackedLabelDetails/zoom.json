@@ -64,5 +64,16 @@
     "name": "zoom.us",
     "timeStamp": "2026-10-31T18:33:49Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "7.3.0.93366",
+    "blockingProcesses": [],
+    "downloadURL": "https://cdn.zoom.us/prod/7.3.0.93366/ZoomInstallerIT.pkg",
+    "expectedTeamID": "BJ4HAAB9B3",
+    "label": "zoom",
+    "name": "zoom.us",
+    "timeStamp": "2026-12-22T15:49:23Z",
+    "type": "pkg"
   }
 ]
