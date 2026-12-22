@@ -1,0 +1,39 @@
+{
+  "label": "airtable",
+  "labelFile": "fragments/labels/airtable.sh",
+  "pullRequests": [
+    {
+      "number": 3797,
+      "title": "Update airtable.sh",
+      "url": "https://github.com/Installomator/Installomator/pull/3797",
+      "author": {
+        "login": "gilburns",
+        "url": "https://github.com/gilburns"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-22T04:20:05Z",
+      "updatedAt": "2026-12-22T04:20:05Z",
+      "baseBranch": "main",
+      "headBranch": "FixAirtable",
+      "headRepository": "gilburns/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "e34d01e4499b506ebb323d2f93ef306956cde2d6",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 5,
+        "deletions": 2
+      },
+      "labelsInPR": [
+        "airtable"
+      ]
+    }
+  ]
+}
