@@ -10,6 +10,11 @@
       "lastSeen": "2026-12-22T01:17:57Z",
       "reason": "missing appNewVersion"
     },
+    "adium": {
+      "firstSeen": "2026-12-22T04:17:17Z",
+      "lastSeen": "2026-12-22T04:17:17Z",
+      "reason": "missing appNewVersion"
+    },
     "adobeconnect": {
       "firstSeen": "2026-11-26T22:16:11Z",
       "lastSeen": "2026-12-22T01:17:59Z",
@@ -299,6 +304,11 @@
       "firstSeen": "2026-11-26T22:27:09Z",
       "lastSeen": "2026-12-22T01:27:30Z",
       "reason": "missing appNewVersion and downloadURL"
+    },
+    "exifrenamer": {
+      "firstSeen": "2026-12-22T04:28:03Z",
+      "lastSeen": "2026-12-22T04:28:03Z",
+      "reason": "timed out after 60s"
     },
     "fierycommandworkstation": {
       "firstSeen": "2026-11-26T22:28:30Z",
