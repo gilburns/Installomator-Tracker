@@ -96,5 +96,19 @@
     "name": "LibreOffice",
     "timeStamp": "2026-11-12T12:40:12Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "26.8.4.1",
+    "blockingProcesses": [
+      "soffice"
+    ],
+    "downloadURL": "https://download.documentfoundation.org/libreoffice/stable/26.8.4/mac/aarch64/LibreOffice_26.8.4_MacOS_aarch64.dmg",
+    "downloadURLi386": "https://download.documentfoundation.org/libreoffice/stable/26.8.4/mac/x86_64/LibreOffice_26.8.4_MacOS_x86-64.dmg",
+    "expectedTeamID": "7P5S3ZLCN7",
+    "label": "libreoffice",
+    "name": "LibreOffice",
+    "timeStamp": "2026-12-22T12:36:41Z",
+    "type": "dmg"
   }
 ]

@@ -53,5 +53,16 @@
     "name": "TeamViewerHost",
     "timeStamp": "2026-12-15T14:53:06Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "15.85.6",
+    "blockingProcesses": [],
+    "downloadURL": "https://dl.teamviewer.com/download/version_15x/update/15.85.6/TeamViewerHost.pkg",
+    "expectedTeamID": "H7UGFBUGV6",
+    "label": "teamviewerhost",
+    "name": "TeamViewerHost",
+    "timeStamp": "2026-12-22T12:46:37Z",
+    "type": "pkg"
   }
 ]

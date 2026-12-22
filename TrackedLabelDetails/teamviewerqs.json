@@ -33,11 +33,21 @@
     "appName": "",
     "appNewVersion": "15.85.3",
     "blockingProcesses": [],
-    "downloadURL": "https://dl.teamviewer.com/download/version_15x/TeamViewerQS.dmg",
     "expectedTeamID": "H7UGFBUGV6",
     "label": "teamviewerqs",
     "name": "TeamViewerQS",
     "timeStamp": "2026-12-15T15:53:03Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "15.85.6",
+    "blockingProcesses": [],
+    "downloadURL": "https://dl.teamviewer.com/download/version_15x/TeamViewerQS.dmg",
+    "expectedTeamID": "H7UGFBUGV6",
+    "label": "teamviewerqs",
+    "name": "TeamViewerQS",
+    "timeStamp": "2026-12-22T12:46:38Z",
     "type": "dmg"
   }
 ]

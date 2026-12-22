@@ -33,11 +33,21 @@
     "appName": "",
     "appNewVersion": "0.3.41",
     "blockingProcesses": [],
-    "downloadURL": "https://snapapp.im/downloads/snapapp-mac.zip",
     "expectedTeamID": "ZX9KHY6763",
     "label": "snapapp",
     "name": "SnapApp",
     "timeStamp": "2026-12-19T13:39:49Z",
+    "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.3.42",
+    "blockingProcesses": [],
+    "downloadURL": "https://snapapp.im/downloads/snapapp-mac.zip",
+    "expectedTeamID": "ZX9KHY6763",
+    "label": "snapapp",
+    "name": "SnapApp",
+    "timeStamp": "2026-12-22T12:44:39Z",
     "type": "zip"
   }
 ]
