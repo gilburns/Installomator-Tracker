@@ -12,19 +12,27 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-22T01:47:12Z",
-      "updatedAt": "2026-12-22T01:47:12Z",
+      "updatedAt": "2026-12-22T02:37:11Z",
       "baseBranch": "main",
       "headBranch": "finalcutprocontent-version",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-22T02:37:11Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "3e1fe7dda0c3e0cd3868da93b4b31066d0356441",
-      "commitCount": 1,
-      "commentCount": 0,
+      "headCommit": "3fbd9be8959c593012190b08d6d7384d07b46cc8",
+      "commitCount": 2,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
