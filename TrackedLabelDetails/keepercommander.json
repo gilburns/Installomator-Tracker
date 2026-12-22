@@ -34,5 +34,17 @@
     "name": "Keeper Commander",
     "timeStamp": "2026-12-17T06:40:25Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "v18.2.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/Keeper-Security/Commander/releases/download/v18.2.1/keeper-commander-mac-arm64-v18.2.1.pkg",
+    "downloadURLi386": "https://github.com/Keeper-Security/Commander/releases/download/v18.2.1/keeper-commander-mac-x86_64-v18.2.1.pkg",
+    "expectedTeamID": "234QNB7GCA",
+    "label": "keepercommander",
+    "name": "Keeper Commander",
+    "timeStamp": "2026-12-22T22:30:23Z",
+    "type": "pkg"
   }
 ]
