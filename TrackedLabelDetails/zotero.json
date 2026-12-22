@@ -152,5 +152,16 @@
     "name": "Zotero",
     "timeStamp": "2026-12-16T21:55:41Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "11.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.zotero.org/client/release/11.0/Zotero-11.0.dmg",
+    "expectedTeamID": "8LAYR367YV",
+    "label": "zotero",
+    "name": "Zotero",
+    "timeStamp": "2026-12-22T01:50:11Z",
+    "type": "dmg"
   }
 ]
