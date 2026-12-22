@@ -43,11 +43,21 @@
     "appName": "",
     "appNewVersion": "1.130.0",
     "blockingProcesses": [],
-    "downloadURL": "https://desktop-release.canva.com/Canva-latest.dmg",
     "expectedTeamID": "5HD2ARTBFS",
     "label": "canva",
     "name": "Canva",
     "timeStamp": "2026-12-15T01:26:45Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.130.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://desktop-release.canva.com/Canva-latest.dmg",
+    "expectedTeamID": "5HD2ARTBFS",
+    "label": "canva",
+    "name": "Canva",
+    "timeStamp": "2026-12-22T02:23:29Z",
     "type": "dmg"
   }
 ]
