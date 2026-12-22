@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-21T03:14:30Z",
-      "updatedAt": "2026-12-22T02:23:52Z",
+      "updatedAt": "2026-12-22T18:41:34Z",
       "baseBranch": "main",
       "headBranch": "ghostty-appname",
       "headRepository": "turquoise-turtle/Installomator",
@@ -27,7 +27,9 @@
           "submittedAt": "2026-12-22T02:17:43Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "6dbadfb4012ab6507fef9924285b00c1f3569b7f",
