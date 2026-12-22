@@ -190,6 +190,11 @@
       "lastSeen": "2026-12-22T01:23:33Z",
       "reason": "missing appNewVersion"
     },
+    "commandpost": {
+      "firstSeen": "2026-12-22T03:23:43Z",
+      "lastSeen": "2026-12-22T03:23:43Z",
+      "reason": "downloadURL not found (HTTP 404)"
+    },
     "craftmanagerforsketch": {
       "firstSeen": "2026-11-26T22:22:52Z",
       "lastSeen": "2026-12-22T01:24:20Z",
