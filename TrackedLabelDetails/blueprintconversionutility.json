@@ -9,5 +9,16 @@
     "name": "Blueprint Conversion Utility",
     "timeStamp": "2026-12-16T05:18:53Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.5.14",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/jawheelr/Blueprint-Conversion-Utility/releases/download/v3.5.14/Blueprint-Conversion-Utility-3.5.14.pkg",
+    "expectedTeamID": "PU669FP3N7",
+    "label": "blueprintconversionutility",
+    "name": "Blueprint Conversion Utility",
+    "timeStamp": "2026-12-23T14:20:38Z",
+    "type": "pkg"
   }
 ]
