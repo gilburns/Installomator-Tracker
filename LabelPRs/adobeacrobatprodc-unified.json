@@ -1,0 +1,39 @@
+{
+  "label": "adobeacrobatprodc-unified",
+  "labelFile": "fragments/labels/adobeacrobatprodc-unified.sh",
+  "pullRequests": [
+    {
+      "number": 3803,
+      "title": "New app label: Adobe Acrobat Pro DC - Unified Installer",
+      "url": "https://github.com/Installomator/Installomator/pull/3803",
+      "author": {
+        "login": "klou",
+        "url": "https://github.com/klou"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-23T23:10:39Z",
+      "updatedAt": "2026-12-23T23:10:39Z",
+      "baseBranch": "main",
+      "headBranch": "adobeacrobatprodc-unified",
+      "headRepository": "klou/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "00f23a2762c82c63d9c8da752893ceef602260c8",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 13,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "adobeacrobatprodc-unified"
+      ]
+    }
+  ]
+}
