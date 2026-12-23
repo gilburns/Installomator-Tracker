@@ -20,5 +20,16 @@
     "name": "Sim",
     "timeStamp": "2026-12-22T23:41:00Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.9.91",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/simstudioai/sim/releases/download/v0.9.91/Sim-0.9.91-universal.pkg",
+    "expectedTeamID": "6WS3G9X5U5",
+    "label": "simdesktop",
+    "name": "Sim",
+    "timeStamp": "2026-12-23T21:39:54Z",
+    "type": "pkg"
   }
 ]
