@@ -150,6 +150,11 @@
       "lastSeen": "2026-12-23T00:36:27Z",
       "reason": "missing appNewVersion"
     },
+    "bruno": {
+      "firstSeen": "2026-12-23T02:23:06Z",
+      "lastSeen": "2026-12-23T02:23:06Z",
+      "reason": "missing appNewVersion"
+    },
     "cardpresso": {
       "firstSeen": "2026-11-26T22:19:53Z",
       "lastSeen": "2026-12-23T00:37:11Z",
@@ -224,6 +229,11 @@
       "firstSeen": "2026-11-26T22:24:00Z",
       "lastSeen": "2026-12-23T00:40:57Z",
       "reason": "label does not set appNewVersion"
+    },
+    "deskpad": {
+      "firstSeen": "2026-12-23T02:27:51Z",
+      "lastSeen": "2026-12-23T02:27:51Z",
+      "reason": "missing appNewVersion"
     },
     "determinate": {
       "firstSeen": "2026-11-26T22:24:04Z",
