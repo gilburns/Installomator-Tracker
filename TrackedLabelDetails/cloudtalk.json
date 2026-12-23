@@ -86,5 +86,16 @@
     "name": "CloudTalk Phone",
     "timeStamp": "2026-12-09T01:24:14Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "6.2.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://cloudtalk-phone-distribution.s3.amazonaws.com/CloudTalk-Phone-6.2.0-mac.dmg",
+    "expectedTeamID": "7SQQD5UJAM",
+    "label": "cloudtalk",
+    "name": "CloudTalk Phone",
+    "timeStamp": "2026-12-23T17:20:46Z",
+    "type": "dmg"
   }
 ]
