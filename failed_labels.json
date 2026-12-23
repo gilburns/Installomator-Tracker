@@ -425,6 +425,11 @@
       "lastSeen": "2026-12-23T00:47:22Z",
       "reason": "missing appNewVersion"
     },
+    "huddly": {
+      "firstSeen": "2026-12-23T03:30:18Z",
+      "lastSeen": "2026-12-23T03:30:18Z",
+      "reason": "missing appNewVersion"
+    },
     "i1Profiler": {
       "firstSeen": "2026-11-26T22:31:23Z",
       "lastSeen": "2026-12-23T00:47:29Z",
@@ -1044,6 +1049,11 @@
       "firstSeen": "2026-11-26T22:48:34Z",
       "lastSeen": "2026-12-23T01:04:41Z",
       "reason": "label does not set appNewVersion"
+    },
+    "webex": {
+      "firstSeen": "2026-12-23T03:46:39Z",
+      "lastSeen": "2026-12-23T03:46:39Z",
+      "reason": "missing appNewVersion"
     },
     "webexmeetings": {
       "firstSeen": "2026-11-26T22:48:42Z",
