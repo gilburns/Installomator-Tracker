@@ -12,14 +12,24 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-23T17:54:26Z",
-      "updatedAt": "2026-12-23T17:54:26Z",
+      "updatedAt": "2026-12-23T20:19:45Z",
       "baseBranch": "main",
       "headBranch": "fix/3799-royaltsx-feed",
       "headRepository": "perkolatte/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [],
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-23T20:19:45Z"
+        }
+      ],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "44181779139e5122c04bef579cf1b26c476d42fa",
