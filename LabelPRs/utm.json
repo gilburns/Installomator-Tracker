@@ -12,24 +12,27 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-12T11:47:08Z",
-      "updatedAt": "2026-12-22T00:52:05Z",
+      "updatedAt": "2026-12-23T22:05:53Z",
       "baseBranch": "main",
       "headBranch": "patch-1",
       "headRepository": "sfkmk/Installomator",
       "prLabels": [
         "application"
       ],
-      "reviewDecision": "REVIEW_REQUIRED",
+      "reviewDecision": "CHANGES_REQUESTED",
       "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "CHANGES_REQUESTED",
+          "submittedAt": "2026-12-23T22:05:52Z"
+        },
         {
           "reviewer": "gilburns",
           "state": "APPROVED",
           "submittedAt": "2026-12-22T00:52:05Z"
         }
       ],
-      "requestedReviewers": [
-        "uurazzle"
-      ],
+      "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "d6f408e83d7e72167f9efdcd617c823e65f78313",
