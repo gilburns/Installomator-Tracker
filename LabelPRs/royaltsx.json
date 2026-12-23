@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-23T17:54:26Z",
-      "updatedAt": "2026-12-23T20:19:45Z",
+      "updatedAt": "2026-12-23T20:55:57Z",
       "baseBranch": "main",
       "headBranch": "fix/3799-royaltsx-feed",
       "headRepository": "perkolatte/Installomator",
@@ -34,7 +34,7 @@
       "checksState": "SUCCESS",
       "headCommit": "44181779139e5122c04bef579cf1b26c476d42fa",
       "commitCount": 1,
-      "commentCount": 0,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",

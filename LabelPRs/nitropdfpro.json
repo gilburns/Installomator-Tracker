@@ -12,19 +12,19 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-23T16:01:56Z",
-      "updatedAt": "2026-12-23T20:29:01Z",
+      "updatedAt": "2026-12-23T21:00:10Z",
       "baseBranch": "main",
       "headBranch": "patch-1",
       "headRepository": "Dominickw29/Installomator",
       "prLabels": [
         "application"
       ],
-      "reviewDecision": "CHANGES_REQUESTED",
+      "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [
         {
           "reviewer": "uurazzle",
-          "state": "CHANGES_REQUESTED",
-          "submittedAt": "2026-12-23T20:10:57Z"
+          "state": "APPROVED",
+          "submittedAt": "2026-12-23T21:00:10Z"
         }
       ],
       "requestedReviewers": [
