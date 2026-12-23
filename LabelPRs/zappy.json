@@ -1,0 +1,43 @@
+{
+  "label": "zappy",
+  "labelFile": "fragments/labels/zappy.sh",
+  "pullRequests": [
+    {
+      "number": 3800,
+      "title": "Disable zappy.sh",
+      "url": "https://github.com/Installomator/Installomator/pull/3800",
+      "author": {
+        "login": "gilburns",
+        "url": "https://github.com/gilburns"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-23T04:48:30Z",
+      "updatedAt": "2026-12-23T04:48:54Z",
+      "baseBranch": "main",
+      "headBranch": "DisableZappy",
+      "headRepository": "gilburns/Installomator",
+      "prLabels": [
+        "application"
+      ],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "af7b1ed13501c73be4d49d5dbe694eba90a959a3",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "DISABLED",
+        "additions": 0,
+        "deletions": 0,
+        "path": "fragments/disabled/zappy.sh",
+        "previousPath": "fragments/labels/zappy.sh"
+      },
+      "labelsInPR": [
+        "zappy"
+      ]
+    }
+  ]
+}
