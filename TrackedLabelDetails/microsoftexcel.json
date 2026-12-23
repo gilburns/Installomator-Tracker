@@ -322,5 +322,18 @@
     "name": "Microsoft Excel",
     "timeStamp": "2026-12-16T19:35:55Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "16.118.26121929",
+    "blockingProcesses": [
+      "Microsoft Excel"
+    ],
+    "downloadURL": "https://res.public.onecdn.static.microsoft/mro1cdnstorage/C1297A47-86C4-4C1F-97FA-950631F94777/MacAutoupdate/Microsoft_Excel_16.118.26121929_Installer.pkg",
+    "expectedTeamID": "UBF8T346G9",
+    "label": "microsoftexcel",
+    "name": "Microsoft Excel",
+    "timeStamp": "2026-12-23T22:33:50Z",
+    "type": "pkg"
   }
 ]
