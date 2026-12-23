@@ -195,6 +195,16 @@
       "lastSeen": "2026-12-23T00:39:42Z",
       "reason": "downloadURL not found (HTTP 404)"
     },
+    "container": {
+      "firstSeen": "2026-12-23T01:22:46Z",
+      "lastSeen": "2026-12-23T01:22:46Z",
+      "reason": "missing appNewVersion"
+    },
+    "coteditor": {
+      "firstSeen": "2026-12-23T01:23:32Z",
+      "lastSeen": "2026-12-23T01:23:32Z",
+      "reason": "missing appNewVersion"
+    },
     "crashplan": {
       "firstSeen": "2026-12-15T02:33:32Z",
       "lastSeen": "2026-12-23T00:39:53Z",
@@ -300,6 +310,11 @@
       "lastSeen": "2026-12-23T00:44:38Z",
       "reason": "label does not set appNewVersion"
     },
+    "finalcutprocontent": {
+      "firstSeen": "2026-12-23T01:28:15Z",
+      "lastSeen": "2026-12-23T01:28:15Z",
+      "reason": "missing downloadURL"
+    },
     "fontagent10": {
       "firstSeen": "2026-12-15T02:38:33Z",
       "lastSeen": "2026-12-23T00:45:19Z",
@@ -308,6 +323,11 @@
     "fontexplorer": {
       "firstSeen": "2026-11-26T22:29:13Z",
       "lastSeen": "2026-12-23T00:45:20Z",
+      "reason": "missing appNewVersion"
+    },
+    "forel": {
+      "firstSeen": "2026-12-23T01:29:35Z",
+      "lastSeen": "2026-12-23T01:29:35Z",
       "reason": "missing appNewVersion"
     },
     "foxitpdfeditor": {
@@ -494,6 +514,11 @@
       "firstSeen": "2026-11-26T22:35:50Z",
       "lastSeen": "2026-12-23T00:52:01Z",
       "reason": "label does not set appNewVersion"
+    },
+    "mdmreportingtool": {
+      "firstSeen": "2026-12-23T01:37:04Z",
+      "lastSeen": "2026-12-23T01:37:04Z",
+      "reason": "missing appNewVersion"
     },
     "meistertask": {
       "firstSeen": "2026-11-26T22:36:21Z",
@@ -825,6 +850,11 @@
       "lastSeen": "2026-12-23T00:59:14Z",
       "reason": "missing appNewVersion"
     },
+    "sonicvisualiser": {
+      "firstSeen": "2026-12-23T01:43:39Z",
+      "lastSeen": "2026-12-23T01:43:39Z",
+      "reason": "missing appNewVersion"
+    },
     "sonos": {
       "firstSeen": "2026-11-26T22:42:47Z",
       "lastSeen": "2026-12-23T00:59:23Z",
@@ -934,6 +964,11 @@
       "firstSeen": "2026-11-26T22:46:10Z",
       "lastSeen": "2026-12-23T01:02:31Z",
       "reason": "invalid downloadURL"
+    },
+    "tophat": {
+      "firstSeen": "2026-12-23T01:47:28Z",
+      "lastSeen": "2026-12-23T01:47:28Z",
+      "reason": "missing appNewVersion"
     },
     "torbrowser": {
       "firstSeen": "2026-11-26T22:46:18Z",
