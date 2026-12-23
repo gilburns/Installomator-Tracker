@@ -383,5 +383,16 @@
     "name": "Markdown Preview",
     "timeStamp": "2026-12-18T11:35:03Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.0.79",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/pluk-inc/markdown-preview/releases/download/v0.0.79/Markdown-Preview.dmg",
+    "expectedTeamID": "5P3TSMNV42",
+    "label": "markdownpreview",
+    "name": "Markdown Preview",
+    "timeStamp": "2026-12-23T04:34:50Z",
+    "type": "dmg"
   }
 ]

@@ -915,6 +915,11 @@
       "lastSeen": "2026-12-23T01:00:32Z",
       "reason": "label does not set appNewVersion"
     },
+    "sunsama": {
+      "firstSeen": "2026-12-23T04:42:21Z",
+      "lastSeen": "2026-12-23T04:42:21Z",
+      "reason": "missing appNewVersion"
+    },
     "surfdrive": {
       "firstSeen": "2026-11-26T22:44:15Z",
       "lastSeen": "2026-12-23T01:00:46Z",
