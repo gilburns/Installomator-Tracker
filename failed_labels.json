@@ -640,6 +640,11 @@
       "lastSeen": "2026-12-23T06:44:26Z",
       "reason": "label does not set appNewVersion"
     },
+    "nomachine": {
+      "firstSeen": "2026-12-23T10:35:53Z",
+      "lastSeen": "2026-12-23T10:35:53Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "nordlayer": {
       "firstSeen": "2026-11-26T22:38:03Z",
       "lastSeen": "2026-12-23T06:44:52Z",

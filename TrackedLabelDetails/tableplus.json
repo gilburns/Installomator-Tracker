@@ -207,5 +207,16 @@
     "name": "TablePlus",
     "timeStamp": "2026-12-11T19:44:04Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "868",
+    "blockingProcesses": [],
+    "downloadURL": "https://files.tableplus.com/macos/868/TablePlus.dmg",
+    "expectedTeamID": "3X57WP8E8V",
+    "label": "tableplus",
+    "name": "TablePlus",
+    "timeStamp": "2026-12-23T10:41:52Z",
+    "type": "dmg"
   }
 ]
