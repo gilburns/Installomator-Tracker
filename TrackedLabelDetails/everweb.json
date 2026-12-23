@@ -13,11 +13,21 @@
     "appName": "",
     "appNewVersion": "4.7.0",
     "blockingProcesses": [],
-    "downloadURL": "https://www.ragesw.com/files/everweb/everweb.dmg",
     "expectedTeamID": "A95T4TFRZ2",
     "label": "everweb",
     "name": "EverWeb",
     "timeStamp": "2026-11-27T11:27:24Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "5.0.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://www.ragesw.com/files/everweb/everweb.dmg",
+    "expectedTeamID": "A95T4TFRZ2",
+    "label": "everweb",
+    "name": "EverWeb",
+    "timeStamp": "2026-12-23T15:25:28Z",
     "type": "dmg"
   }
 ]
