@@ -37,5 +37,18 @@
     "name": "Blackmagic Converters",
     "timeStamp": "2026-11-05T02:25:44Z",
     "type": "pkgInDmgInZip"
+  },
+  {
+    "appName": "Blackmagic Converters/Converters Setup.app",
+    "appNewVersion": "12.4.3",
+    "blockingProcesses": [
+      "Converters Setup"
+    ],
+    "downloadURL": "https://sw.blackmagicdesign.com/Converters/v12.4.3/Blackmagic_Converters_Macintosh_12.4.3.zip?Key-Pair-Id=APKAJTKA3ZJMJRQITVEA&Signature=dhZFqLCwRmpCqny+21s9FHJkEoBDYhhkBi9jF8loA0L9TKGJmqqBM6h+tvfs2KuRVhhcBSiu8nPtuWHu4ttF0FDXQhciY2cJ/SnR7goWrHqGb6wWuWZREfqPoJEhSx6W9+ICNFKK7c3N2bJaHae4ogHKMVd8NC5YUWM5SxQlk3BPpwYb/5jxPhZqUlsDKeRx69BAgb5ZEDG+kkPs/QjNXmGbWiuk1VBx/C9piT1RXFakeJLySkP9Qje/Z0T1+/le31LAbvH2We8mag/eKd/sl6HYlnFK1e82y72ljO2G6uq8FgAPUIhnAWDuXnSKKLRz77Mcf5/OGSIoavL4mUFc7g==&Expires=1797996929",
+    "expectedTeamID": "9ZGFBWLSYP",
+    "label": "blackmagicconverters",
+    "name": "Blackmagic Converters",
+    "timeStamp": "2026-12-23T00:35:29Z",
+    "type": "pkgInDmgInZip"
   }
 ]

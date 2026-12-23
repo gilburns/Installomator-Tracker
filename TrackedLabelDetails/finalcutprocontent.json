@@ -1,0 +1,13 @@
+[
+  {
+    "appName": "",
+    "appNewVersion": "1.0.0.0.1.1769503355",
+    "blockingProcesses": [],
+    "downloadURL": "https://updates.cdn-apple.com/2026/macos/047-27206-20260127-B8A8F7B3-33D3-4F33-8268-5172BF55FFA4/FCPContent.dmg",
+    "expectedTeamID": "Software Update",
+    "label": "finalcutprocontent",
+    "name": "FCPContent",
+    "timeStamp": "2026-12-23T00:44:40Z",
+    "type": "pkgInDmg"
+  }
+]
