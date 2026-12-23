@@ -118,5 +118,17 @@
     "name": "RubyMine",
     "timeStamp": "2026-12-17T20:33:57Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2026.3.2.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.jetbrains.com/ruby/RubyMine-2026.3.2.1-aarch64.dmg",
+    "downloadURLi386": "https://download.jetbrains.com/ruby/RubyMine-2026.3.2.1.dmg",
+    "expectedTeamID": "2ZEFAR8TH3",
+    "label": "jetbrainsrubymine",
+    "name": "RubyMine",
+    "timeStamp": "2026-12-23T11:30:38Z",
+    "type": "dmg"
   }
 ]

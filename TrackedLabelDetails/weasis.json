@@ -64,5 +64,16 @@
     "name": "Weasis",
     "timeStamp": "2026-11-20T08:44:21Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.8.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/nroduit/Weasis/releases/download/v4.8.2/Weasis-4.8.2-aarch64.pkg",
+    "expectedTeamID": "T52M998N47",
+    "label": "weasis",
+    "name": "Weasis",
+    "timeStamp": "2026-12-23T11:45:38Z",
+    "type": "pkg"
   }
 ]
