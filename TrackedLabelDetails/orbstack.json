@@ -58,5 +58,17 @@
     "name": "OrbStack",
     "timeStamp": "2026-10-23T18:23:20Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.3.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://cdn-updates.orbstack.dev/arm64/OrbStack_v2.3.0_25366_arm64.dmg",
+    "downloadURLi386": "https://cdn-updates.orbstack.dev/amd64/OrbStack_v2.3.0_25366_amd64.dmg",
+    "expectedTeamID": "HUAQ24HBR6",
+    "label": "orbstack",
+    "name": "OrbStack",
+    "timeStamp": "2026-12-24T20:37:06Z",
+    "type": "dmg"
   }
 ]
