@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-12T11:47:08Z",
-      "updatedAt": "2026-12-24T00:01:17Z",
+      "updatedAt": "2026-12-24T09:22:33Z",
       "baseBranch": "main",
       "headBranch": "patch-1",
       "headRepository": "sfkmk/Installomator",
@@ -27,7 +27,10 @@
           "submittedAt": "2026-12-23T22:05:52Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "uurazzle",
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "7798a5886ff33d06a534dbcd7088e9b5d9f564cc",
