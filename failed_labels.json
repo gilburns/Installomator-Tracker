@@ -160,6 +160,11 @@
       "lastSeen": "2026-12-24T07:19:59Z",
       "reason": "missing appNewVersion"
     },
+    "capcut": {
+      "firstSeen": "2026-12-24T11:17:52Z",
+      "lastSeen": "2026-12-24T11:17:52Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "cardpresso": {
       "firstSeen": "2026-11-26T22:19:53Z",
       "lastSeen": "2026-12-24T07:20:41Z",
