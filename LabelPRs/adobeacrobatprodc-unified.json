@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-23T23:10:39Z",
-      "updatedAt": "2026-12-23T23:10:39Z",
+      "updatedAt": "2026-12-24T16:49:08Z",
       "baseBranch": "main",
       "headBranch": "adobeacrobatprodc-unified",
       "headRepository": "klou/Installomator",
@@ -24,7 +24,7 @@
       "checksState": "SUCCESS",
       "headCommit": "00f23a2762c82c63d9c8da752893ceef602260c8",
       "commitCount": 1,
-      "commentCount": 0,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "ADDED",
