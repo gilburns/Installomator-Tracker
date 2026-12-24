@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-24T01:38:58Z",
-      "updatedAt": "2026-12-24T01:38:58Z",
+      "updatedAt": "2026-12-24T20:28:08Z",
       "baseBranch": "main",
       "headBranch": "main",
       "headRepository": "remioapp/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-24T20:23:36Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",

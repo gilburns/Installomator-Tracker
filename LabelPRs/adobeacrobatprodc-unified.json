@@ -12,11 +12,13 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-23T23:10:39Z",
-      "updatedAt": "2026-12-24T16:49:08Z",
+      "updatedAt": "2026-12-24T20:27:55Z",
       "baseBranch": "main",
       "headBranch": "adobeacrobatprodc-unified",
       "headRepository": "klou/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [],
       "requestedReviewers": [],
