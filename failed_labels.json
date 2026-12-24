@@ -130,6 +130,11 @@
       "lastSeen": "2026-12-24T12:23:47Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blackmagicatemswitchers": {
+      "firstSeen": "2026-12-24T13:18:29Z",
+      "lastSeen": "2026-12-24T13:18:29Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2026-12-24T12:24:48Z",
