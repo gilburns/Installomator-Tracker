@@ -1,0 +1,39 @@
+{
+  "label": "remiohost",
+  "labelFile": "fragments/labels/remiohost.sh",
+  "pullRequests": [
+    {
+      "number": 3804,
+      "title": "New label: remiohost (Remio Host)",
+      "url": "https://github.com/Installomator/Installomator/pull/3804",
+      "author": {
+        "login": "remioapp",
+        "url": "https://github.com/remioapp"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-24T01:38:58Z",
+      "updatedAt": "2026-12-24T01:38:58Z",
+      "baseBranch": "main",
+      "headBranch": "main",
+      "headRepository": "remioapp/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "6b0097db331ec29b5ac5ea3dc0d9068118c68000",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 7,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "remiohost"
+      ]
+    }
+  ]
+}
