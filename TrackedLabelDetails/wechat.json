@@ -449,5 +449,16 @@
     "name": "WeChat",
     "timeStamp": "2026-12-17T13:52:44Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.2.2.13",
+    "blockingProcesses": [],
+    "downloadURL": "https://dldir1v6.qq.com/weixin/Universal/Mac/xWeChatMac_universal_4.2.2.13_270861.dmg?t=1798103659",
+    "expectedTeamID": "5A4RE8SF68",
+    "label": "wechat",
+    "name": "WeChat",
+    "timeStamp": "2026-12-24T09:45:25Z",
+    "type": "dmg"
   }
 ]

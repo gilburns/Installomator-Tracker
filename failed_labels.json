@@ -80,6 +80,11 @@
       "lastSeen": "2026-12-24T07:18:13Z",
       "reason": "missing appNewVersion"
     },
+    "arduinoide": {
+      "firstSeen": "2026-12-24T09:18:16Z",
+      "lastSeen": "2026-12-24T09:18:16Z",
+      "reason": "missing appNewVersion"
+    },
     "arq7": {
       "firstSeen": "2026-11-26T22:17:34Z",
       "lastSeen": "2026-12-24T07:18:17Z",
@@ -459,6 +464,11 @@
       "firstSeen": "2026-11-26T22:33:58Z",
       "lastSeen": "2026-12-24T07:32:28Z",
       "reason": "label does not set appNewVersion"
+    },
+    "libreoffice": {
+      "firstSeen": "2026-12-24T09:32:52Z",
+      "lastSeen": "2026-12-24T09:32:52Z",
+      "reason": "missing appNewVersion"
     },
     "libreofficelanguagepackintl": {
       "firstSeen": "2026-11-26T22:34:54Z",
