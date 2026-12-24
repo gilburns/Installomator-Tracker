@@ -41,5 +41,16 @@
     "name": "Royal TSX",
     "timeStamp": "2026-12-11T17:45:42Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "26.0.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://royaltsx-v26.royalapps.com/app/updates/dl/royaltsx_26.0.1001.0.dmg",
+    "expectedTeamID": "VXP8K9EDP6",
+    "label": "royaltsx",
+    "name": "Royal TSX",
+    "timeStamp": "2026-12-24T19:38:57Z",
+    "type": "dmg"
   }
 ]

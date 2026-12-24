@@ -83,11 +83,23 @@
     "blockingProcesses": [
       "NONE"
     ],
-    "downloadURL": "https://github.com/macadmins/munki-builds/releases/download/v7.4.3.5906/munkitools-7.4.3.5906.pkg",
     "expectedTeamID": "T4SK8ZXCXG",
     "label": "munki",
     "name": "Munki",
     "timeStamp": "2026-12-17T23:36:01Z",
+    "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "7.4.3",
+    "blockingProcesses": [
+      "NONE"
+    ],
+    "downloadURL": "https://github.com/macadmins/munki-builds/releases/download/v7.4.3.5906/munkitools-7.4.3.5906.pkg",
+    "expectedTeamID": "T4SK8ZXCXG",
+    "label": "munki",
+    "name": "Munki",
+    "timeStamp": "2026-12-24T19:34:50Z",
     "type": "pkg"
   }
 ]
