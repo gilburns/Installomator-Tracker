@@ -125,6 +125,11 @@
       "lastSeen": "2026-12-25T04:20:32Z",
       "reason": "label does not set appNewVersion"
     },
+    "bitwarden": {
+      "firstSeen": "2026-12-25T07:19:08Z",
+      "lastSeen": "2026-12-25T07:19:08Z",
+      "reason": "missing appNewVersion"
+    },
     "blackhole64": {
       "firstSeen": "2026-11-26T22:18:38Z",
       "lastSeen": "2026-12-25T04:21:05Z",
