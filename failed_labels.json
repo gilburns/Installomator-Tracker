@@ -485,6 +485,11 @@
       "lastSeen": "2026-12-24T23:31:10Z",
       "reason": "label does not set appNewVersion"
     },
+    "launchcontrol": {
+      "firstSeen": "2026-12-25T00:50:13Z",
+      "lastSeen": "2026-12-25T00:50:13Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "libreofficelanguagepackintl": {
       "firstSeen": "2026-11-26T22:34:54Z",
       "lastSeen": "2026-12-24T23:32:10Z",
