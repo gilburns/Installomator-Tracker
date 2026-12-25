@@ -1,0 +1,39 @@
+{
+  "label": "pdfsqueezer",
+  "labelFile": "fragments/labels/pdfsqueezer.sh",
+  "pullRequests": [
+    {
+      "number": 3806,
+      "title": "feat: add pdfsqueezer label",
+      "url": "https://github.com/Installomator/Installomator/pull/3806",
+      "author": {
+        "login": "beliven-valentino-cossar",
+        "url": "https://github.com/beliven-valentino-cossar"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-25T22:56:27Z",
+      "updatedAt": "2026-12-25T23:12:18Z",
+      "baseBranch": "main",
+      "headBranch": "feat/pdfsqueezer-label",
+      "headRepository": "beliven-valentino-cossar/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "9cdb178c880418999c40b5591f19fb3d8565461d",
+      "commitCount": 2,
+      "commentCount": 1,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 11,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "pdfsqueezer"
+      ]
+    }
+  ]
+}

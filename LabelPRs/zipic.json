@@ -1,0 +1,39 @@
+{
+  "label": "zipic",
+  "labelFile": "fragments/labels/zipic.sh",
+  "pullRequests": [
+    {
+      "number": 3810,
+      "title": "feat: add zipic label",
+      "url": "https://github.com/Installomator/Installomator/pull/3810",
+      "author": {
+        "login": "beliven-valentino-cossar",
+        "url": "https://github.com/beliven-valentino-cossar"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-25T22:56:50Z",
+      "updatedAt": "2026-12-25T22:56:50Z",
+      "baseBranch": "main",
+      "headBranch": "feat/zipic-label",
+      "headRepository": "beliven-valentino-cossar/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "efa7e936e34cb978b02514a61e52b29e32a213de",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 7,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "zipic"
+      ]
+    }
+  ]
+}

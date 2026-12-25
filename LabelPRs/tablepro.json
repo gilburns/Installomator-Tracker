@@ -1,0 +1,39 @@
+{
+  "label": "tablepro",
+  "labelFile": "fragments/labels/tablepro.sh",
+  "pullRequests": [
+    {
+      "number": 3811,
+      "title": "feat: add tablepro label",
+      "url": "https://github.com/Installomator/Installomator/pull/3811",
+      "author": {
+        "login": "beliven-valentino-cossar",
+        "url": "https://github.com/beliven-valentino-cossar"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-25T22:56:56Z",
+      "updatedAt": "2026-12-25T22:56:56Z",
+      "baseBranch": "main",
+      "headBranch": "feat/tablepro-label",
+      "headRepository": "beliven-valentino-cossar/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "73caa4b84521100f4121347fca0089163ecec15f",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 12,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "tablepro"
+      ]
+    }
+  ]
+}

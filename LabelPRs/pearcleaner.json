@@ -1,0 +1,39 @@
+{
+  "label": "pearcleaner",
+  "labelFile": "fragments/labels/pearcleaner.sh",
+  "pullRequests": [
+    {
+      "number": 3807,
+      "title": "feat: add pearcleaner label",
+      "url": "https://github.com/Installomator/Installomator/pull/3807",
+      "author": {
+        "login": "beliven-valentino-cossar",
+        "url": "https://github.com/beliven-valentino-cossar"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-25T22:56:33Z",
+      "updatedAt": "2026-12-25T22:56:33Z",
+      "baseBranch": "main",
+      "headBranch": "feat/pearcleaner-label",
+      "headRepository": "beliven-valentino-cossar/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "ec888789517983c11c84e7d1333ffe1146446bd7",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 8,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "pearcleaner"
+      ]
+    }
+  ]
+}

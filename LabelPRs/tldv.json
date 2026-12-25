@@ -1,0 +1,39 @@
+{
+  "label": "tldv",
+  "labelFile": "fragments/labels/tldv.sh",
+  "pullRequests": [
+    {
+      "number": 3812,
+      "title": "feat: add tldv label",
+      "url": "https://github.com/Installomator/Installomator/pull/3812",
+      "author": {
+        "login": "beliven-valentino-cossar",
+        "url": "https://github.com/beliven-valentino-cossar"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-25T22:57:02Z",
+      "updatedAt": "2026-12-25T22:57:02Z",
+      "baseBranch": "main",
+      "headBranch": "feat/tldv-label",
+      "headRepository": "beliven-valentino-cossar/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "a42c78247da30d49d5eef26110dc2a4959a76a26",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 11,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "tldv"
+      ]
+    }
+  ]
+}

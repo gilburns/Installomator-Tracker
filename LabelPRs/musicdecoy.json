@@ -1,0 +1,39 @@
+{
+  "label": "musicdecoy",
+  "labelFile": "fragments/labels/musicdecoy.sh",
+  "pullRequests": [
+    {
+      "number": 3809,
+      "title": "feat: add musicdecoy label",
+      "url": "https://github.com/Installomator/Installomator/pull/3809",
+      "author": {
+        "login": "beliven-valentino-cossar",
+        "url": "https://github.com/beliven-valentino-cossar"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-25T22:56:45Z",
+      "updatedAt": "2026-12-25T22:56:45Z",
+      "baseBranch": "main",
+      "headBranch": "feat/musicdecoy-label",
+      "headRepository": "beliven-valentino-cossar/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "d21e8f5b4fd46874bae606eb5de1f52f4fba03c9",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 7,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "musicdecoy"
+      ]
+    }
+  ]
+}

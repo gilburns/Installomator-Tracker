@@ -1,0 +1,39 @@
+{
+  "label": "viz",
+  "labelFile": "fragments/labels/viz.sh",
+  "pullRequests": [
+    {
+      "number": 3808,
+      "title": "feat: add viz label",
+      "url": "https://github.com/Installomator/Installomator/pull/3808",
+      "author": {
+        "login": "beliven-valentino-cossar",
+        "url": "https://github.com/beliven-valentino-cossar"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-25T22:56:39Z",
+      "updatedAt": "2026-12-25T22:56:39Z",
+      "baseBranch": "main",
+      "headBranch": "feat/viz-label",
+      "headRepository": "beliven-valentino-cossar/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "78a9a0a03bfb171d2362d69fbb91c9ff376c2a70",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 8,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "viz"
+      ]
+    }
+  ]
+}
