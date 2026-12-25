@@ -1,0 +1,39 @@
+{
+  "label": "tunnelblickstable",
+  "labelFile": "fragments/labels/tunnelblickstable.sh",
+  "pullRequests": [
+    {
+      "number": 3805,
+      "title": "feat: add tunnelblickstable label",
+      "url": "https://github.com/Installomator/Installomator/pull/3805",
+      "author": {
+        "login": "beliven-valentino-cossar",
+        "url": "https://github.com/beliven-valentino-cossar"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-25T21:42:25Z",
+      "updatedAt": "2026-12-25T21:42:25Z",
+      "baseBranch": "main",
+      "headBranch": "feat/tunnelblickstable-label",
+      "headRepository": "beliven-valentino-cossar/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "f885fcccedb19a72fcadb1f7a87910b9bf0a0fd8",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 10,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "tunnelblickstable"
+      ]
+    }
+  ]
+}
