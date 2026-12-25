@@ -385,6 +385,11 @@
       "lastSeen": "2026-12-25T19:27:43Z",
       "reason": "missing appNewVersion"
     },
+    "hazel": {
+      "firstSeen": "2026-12-25T20:28:25Z",
+      "lastSeen": "2026-12-25T20:28:25Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "hmavpn": {
       "firstSeen": "2026-11-26T22:31:06Z",
       "lastSeen": "2026-12-25T19:28:01Z",
