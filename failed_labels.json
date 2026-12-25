@@ -945,6 +945,11 @@
       "lastSeen": "2026-12-24T23:41:59Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "tesseraremote": {
+      "firstSeen": "2026-12-25T01:42:39Z",
+      "lastSeen": "2026-12-25T01:42:39Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "thunderbird_intl": {
       "firstSeen": "2026-11-26T22:45:55Z",
       "lastSeen": "2026-12-24T23:42:51Z",
