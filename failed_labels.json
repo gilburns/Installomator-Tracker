@@ -355,6 +355,11 @@
       "lastSeen": "2026-12-25T09:28:50Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "gram": {
+      "firstSeen": "2026-12-25T10:27:22Z",
+      "lastSeen": "2026-12-25T10:27:22Z",
+      "reason": "missing appNewVersion"
+    },
     "grasshopper": {
       "firstSeen": "2026-11-26T22:30:46Z",
       "lastSeen": "2026-12-25T09:29:07Z",
