@@ -130,6 +130,11 @@
       "lastSeen": "2026-12-24T23:17:43Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blackmagicdesktopvideo": {
+      "firstSeen": "2026-12-25T02:22:57Z",
+      "lastSeen": "2026-12-25T02:22:57Z",
+      "reason": "missing appNewVersion"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2026-12-24T23:18:12Z",

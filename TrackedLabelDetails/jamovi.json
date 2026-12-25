@@ -43,11 +43,21 @@
     "appName": "",
     "appNewVersion": "28.21.0.0",
     "blockingProcesses": [],
-    "downloadURL": "https://www.jamovi.org/404.html",
     "expectedTeamID": "9NCBP559AB",
     "label": "jamovi",
     "name": "jamovi",
     "timeStamp": "2026-12-05T21:29:32Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "28.23.0.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://www.jamovi.org/404.html",
+    "expectedTeamID": "9NCBP559AB",
+    "label": "jamovi",
+    "name": "jamovi",
+    "timeStamp": "2026-12-25T02:35:29Z",
     "type": "dmg"
   }
 ]
