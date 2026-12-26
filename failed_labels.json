@@ -45,6 +45,11 @@
       "lastSeen": "2026-12-26T00:34:29Z",
       "reason": "label does not set appNewVersion"
     },
+    "appleprovideoformats": {
+      "firstSeen": "2026-12-26T03:18:01Z",
+      "lastSeen": "2026-12-26T03:18:01Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "applesfarabic": {
       "firstSeen": "2026-11-26T22:17:18Z",
       "lastSeen": "2026-12-26T00:34:30Z",
