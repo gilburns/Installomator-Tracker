@@ -445,6 +445,11 @@
       "lastSeen": "2026-12-26T10:29:28Z",
       "reason": "missing appNewVersion"
     },
+    "kage": {
+      "firstSeen": "2026-12-26T13:28:29Z",
+      "lastSeen": "2026-12-26T13:28:29Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "keyshot12": {
       "firstSeen": "2026-12-10T16:38:49Z",
       "lastSeen": "2026-12-26T10:29:57Z",
