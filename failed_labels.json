@@ -130,6 +130,11 @@
       "lastSeen": "2026-12-26T10:16:33Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blackmagiccameras": {
+      "firstSeen": "2026-12-26T11:16:27Z",
+      "lastSeen": "2026-12-26T11:16:27Z",
+      "reason": "missing appNewVersion"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2026-12-26T10:17:09Z",
