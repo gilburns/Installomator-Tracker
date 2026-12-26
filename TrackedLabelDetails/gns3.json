@@ -53,5 +53,16 @@
     "name": "GNS3",
     "timeStamp": "2026-12-06T04:30:42Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.2.64",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/GNS3/gns3-gui/releases/download/v2.2.64/GNS3-2.2.64.dmg",
+    "expectedTeamID": "5C3VHX9RG5",
+    "label": "gns3",
+    "name": "GNS3",
+    "timeStamp": "2026-12-26T05:26:56Z",
+    "type": "dmg"
   }
 ]
