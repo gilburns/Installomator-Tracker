@@ -152,5 +152,16 @@
     "name": "Mole",
     "timeStamp": "2026-12-26T10:33:21Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.26.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://cdn.tw93.fun/mole/Mole-1.26.2.dmg",
+    "expectedTeamID": "5EH69Y5X38",
+    "label": "mole",
+    "name": "Mole",
+    "timeStamp": "2026-12-26T14:32:59Z",
+    "type": "dmg"
   }
 ]
