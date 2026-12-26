@@ -140,6 +140,11 @@
       "lastSeen": "2026-12-26T15:16:29Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blackmagicconverters": {
+      "firstSeen": "2026-12-26T19:16:49Z",
+      "lastSeen": "2026-12-26T19:16:49Z",
+      "reason": "missing appNewVersion"
+    },
     "blender": {
       "firstSeen": "2026-12-26T15:16:55Z",
       "lastSeen": "2026-12-26T15:16:55Z",
@@ -413,6 +418,11 @@
     "hubstaff": {
       "firstSeen": "2026-11-26T22:31:15Z",
       "lastSeen": "2026-12-26T15:27:48Z",
+      "reason": "missing appNewVersion"
+    },
+    "huddly": {
+      "firstSeen": "2026-12-26T19:27:04Z",
+      "lastSeen": "2026-12-26T19:27:04Z",
       "reason": "missing appNewVersion"
     },
     "i1Profiler": {
