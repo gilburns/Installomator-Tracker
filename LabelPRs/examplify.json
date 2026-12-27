@@ -1,0 +1,39 @@
+{
+  "label": "examplify",
+  "labelFile": "fragments/labels/examplify.sh",
+  "pullRequests": [
+    {
+      "number": 3836,
+      "title": "examplify: read version from the vendor's latest redirect",
+      "url": "https://github.com/Installomator/Installomator/pull/3836",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-27T16:18:30Z",
+      "updatedAt": "2026-12-27T16:18:30Z",
+      "baseBranch": "main",
+      "headBranch": "examplify-lookup",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "7a7fbe7b6565039764d4556918351c92471f8219",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 3,
+        "deletions": 5
+      },
+      "labelsInPR": [
+        "examplify"
+      ]
+    }
+  ]
+}

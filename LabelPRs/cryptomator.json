@@ -1,0 +1,39 @@
+{
+  "label": "cryptomator",
+  "labelFile": "fragments/labels/cryptomator.sh",
+  "pullRequests": [
+    {
+      "number": 3831,
+      "title": "cryptomator: fix the Apple silicon download URL",
+      "url": "https://github.com/Installomator/Installomator/pull/3831",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-27T15:52:12Z",
+      "updatedAt": "2026-12-27T15:52:12Z",
+      "baseBranch": "main",
+      "headBranch": "cryptomator-arm64-url",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "5ab00031be2fb330ddef43be4fe553bc7505bb08",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 2,
+        "deletions": 2
+      },
+      "labelsInPR": [
+        "cryptomator"
+      ]
+    }
+  ]
+}

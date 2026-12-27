@@ -1,0 +1,39 @@
+{
+  "label": "desktoppr",
+  "labelFile": "fragments/labels/desktoppr.sh",
+  "pullRequests": [
+    {
+      "number": 3838,
+      "title": "desktoppr: take appNewVersion from the pkg file name",
+      "url": "https://github.com/Installomator/Installomator/pull/3838",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-27T16:30:35Z",
+      "updatedAt": "2026-12-27T16:30:35Z",
+      "baseBranch": "main",
+      "headBranch": "desktoppr-fix",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "b4948c8b8770bb377e3b670866fb3b9ece970a25",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 1,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "desktoppr"
+      ]
+    }
+  ]
+}
