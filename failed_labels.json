@@ -225,6 +225,11 @@
       "lastSeen": "2026-12-26T20:23:39Z",
       "reason": "label does not set appNewVersion"
     },
+    "dymoconnectdesktop": {
+      "firstSeen": "2026-12-27T00:43:55Z",
+      "lastSeen": "2026-12-27T00:43:55Z",
+      "reason": "resolve failed (exit 14)"
+    },
     "dynalist": {
       "firstSeen": "2026-11-26T22:25:53Z",
       "lastSeen": "2026-12-26T20:23:44Z",
@@ -509,6 +514,11 @@
       "firstSeen": "2026-12-18T13:35:30Z",
       "lastSeen": "2026-12-26T20:34:23Z",
       "reason": "invalid appNewVersion"
+    },
+    "mestrenova": {
+      "firstSeen": "2026-12-27T00:54:55Z",
+      "lastSeen": "2026-12-27T00:54:55Z",
+      "reason": "downloadURL not found (HTTP 404)"
     },
     "microsoftexcelreset": {
       "firstSeen": "2026-11-26T22:36:38Z",
