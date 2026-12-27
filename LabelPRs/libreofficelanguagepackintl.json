@@ -1,0 +1,39 @@
+{
+  "label": "libreofficelanguagepackintl",
+  "labelFile": "fragments/labels/libreofficelanguagepackintl.sh",
+  "pullRequests": [
+    {
+      "number": 3827,
+      "title": "libreofficelanguagepackintl: pick the right language pack",
+      "url": "https://github.com/Installomator/Installomator/pull/3827",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-27T14:23:24Z",
+      "updatedAt": "2026-12-27T14:23:24Z",
+      "baseBranch": "main",
+      "headBranch": "libreofficelanguagepackintl-locales",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "bec09aacfbd01265716318a97d4fe03e78c5b71c",
+      "commitCount": 2,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 17,
+        "deletions": 10
+      },
+      "labelsInPR": [
+        "libreofficelanguagepackintl"
+      ]
+    }
+  ]
+}
