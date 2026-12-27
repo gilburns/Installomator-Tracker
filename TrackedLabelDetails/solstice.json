@@ -10,5 +10,17 @@
     "name": "Mersive Solstice",
     "timeStamp": "2026-10-19T18:38:05Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "6.3.5",
+    "blockingProcesses": [],
+    "downloadURL": "https://mersive.com/downloads/SolsticeClient-6.3.5.dmg",
+    "downloadURLi386": "https://mersive.com/downloads/SolsticeClient-6.3.dmg",
+    "expectedTeamID": "63B5A5WDNG",
+    "label": "solstice",
+    "name": "Mersive Solstice",
+    "timeStamp": "2026-12-27T20:40:34Z",
+    "type": "dmg"
   }
 ]
