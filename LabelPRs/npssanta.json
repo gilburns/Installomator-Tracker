@@ -1,0 +1,39 @@
+{
+  "label": "npssanta",
+  "labelFile": "fragments/labels/npssanta.sh",
+  "pullRequests": [
+    {
+      "number": 3825,
+      "title": "npssanta: drop packageID so the app version is compared",
+      "url": "https://github.com/Installomator/Installomator/pull/3825",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-27T13:00:43Z",
+      "updatedAt": "2026-12-27T13:00:43Z",
+      "baseBranch": "main",
+      "headBranch": "npssanta-drop-packageid",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "9b2a5e34092e5ab3d15101bca06ee49aff98ee73",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 0,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "npssanta"
+      ]
+    }
+  ]
+}
