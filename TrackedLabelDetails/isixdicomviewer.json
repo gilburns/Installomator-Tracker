@@ -334,5 +334,17 @@
     "name": "IsiX DICOM Viewer",
     "timeStamp": "2026-12-26T17:27:59Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "6.2.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/ThalesMMS/IsiX-DICOM-Viewer-macOS/releases/download/v6.2.2/IsiX-DICOM-Viewer-6.2.2-Apple-Silicon-Macs.zip",
+    "downloadURLi386": "https://github.com/ThalesMMS/IsiX-DICOM-Viewer-macOS/releases/download/v6.2.2/IsiX-DICOM-Viewer-6.2.2-Intel-Macs.zip",
+    "expectedTeamID": "H4Q6WN7NV5",
+    "label": "isixdicomviewer",
+    "name": "IsiX DICOM Viewer",
+    "timeStamp": "2026-12-27T13:27:31Z",
+    "type": "zip"
   }
 ]

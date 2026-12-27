@@ -76,5 +76,16 @@
     "name": "OrcaSlicer",
     "timeStamp": "2026-12-14T20:40:11Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.5.5",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/OrcaSlicer/OrcaSlicer/releases/download/v2.5.5/OrcaSlicer_Mac_universal_V2.5.5.dmg",
+    "expectedTeamID": "XQK7C38HH5",
+    "label": "orcaslicer",
+    "name": "OrcaSlicer",
+    "timeStamp": "2026-12-27T13:33:58Z",
+    "type": "dmg"
   }
 ]
