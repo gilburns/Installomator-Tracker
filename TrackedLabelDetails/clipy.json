@@ -42,5 +42,16 @@
     "name": "Clipy",
     "timeStamp": "2026-11-15T10:20:38Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.0.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/Clipy/Clipy/releases/download/2.0.0/Clipy_2.0.0.dmg",
+    "expectedTeamID": "BBCHAJ584H",
+    "label": "clipy",
+    "name": "Clipy",
+    "timeStamp": "2026-12-27T12:25:09Z",
+    "type": "dmg"
   }
 ]
