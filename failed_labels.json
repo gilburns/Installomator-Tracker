@@ -130,6 +130,11 @@
       "lastSeen": "2026-12-27T01:18:14Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blackmagiccameras": {
+      "firstSeen": "2026-12-27T03:20:53Z",
+      "lastSeen": "2026-12-27T03:20:53Z",
+      "reason": "missing appNewVersion"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2026-12-27T01:18:45Z",
@@ -1019,6 +1024,11 @@
       "firstSeen": "2026-11-26T22:48:42Z",
       "lastSeen": "2026-12-27T01:47:09Z",
       "reason": "label does not set appNewVersion"
+    },
+    "webexvdiplugin": {
+      "firstSeen": "2026-12-27T03:47:09Z",
+      "lastSeen": "2026-12-27T03:47:09Z",
+      "reason": "missing appNewVersion"
     },
     "weprint": {
       "firstSeen": "2026-11-26T22:48:49Z",
