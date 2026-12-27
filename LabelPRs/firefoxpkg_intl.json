@@ -1,0 +1,39 @@
+{
+  "label": "firefoxpkg_intl",
+  "labelFile": "fragments/labels/firefoxpkg_intl.sh",
+  "pullRequests": [
+    {
+      "number": 3822,
+      "title": "firefoxpkg_intl: pick the right language build",
+      "url": "https://github.com/Installomator/Installomator/pull/3822",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-27T12:25:39Z",
+      "updatedAt": "2026-12-27T12:25:39Z",
+      "baseBranch": "main",
+      "headBranch": "firefoxpkg_intl-language",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "756349af102455ffd08ed4335c36517ce695c8bf",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 24,
+        "deletions": 13
+      },
+      "labelsInPR": [
+        "firefoxpkg_intl"
+      ]
+    }
+  ]
+}

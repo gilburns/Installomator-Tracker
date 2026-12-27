@@ -1,0 +1,39 @@
+{
+  "label": "thunderbird_intl",
+  "labelFile": "fragments/labels/thunderbird_intl.sh",
+  "pullRequests": [
+    {
+      "number": 3821,
+      "title": "thunderbird_intl: fix the version lookup and language detection",
+      "url": "https://github.com/Installomator/Installomator/pull/3821",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-27T11:55:39Z",
+      "updatedAt": "2026-12-27T12:13:10Z",
+      "baseBranch": "main",
+      "headBranch": "thunderbird_intl-location-case",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "1c4ff4cf7ea82d2f4957333483e387dec5cf5258",
+      "commitCount": 3,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 22,
+        "deletions": 12
+      },
+      "labelsInPR": [
+        "thunderbird_intl"
+      ]
+    }
+  ]
+}
