@@ -166,5 +166,19 @@
     "name": "iTerm",
     "timeStamp": "2026-12-12T06:41:22Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.7.11",
+    "blockingProcesses": [
+      "iTerm",
+      "iTerm2"
+    ],
+    "downloadURL": "https://iterm2.com/downloads/stable/iTerm2-3_7_11.zip",
+    "expectedTeamID": "H7V7XYVQ7D",
+    "label": "iterm2",
+    "name": "iTerm",
+    "timeStamp": "2026-12-27T02:34:06Z",
+    "type": "zip"
   }
 ]
