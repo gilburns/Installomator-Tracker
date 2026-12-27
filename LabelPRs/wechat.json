@@ -1,0 +1,39 @@
+{
+  "label": "wechat",
+  "labelFile": "fragments/labels/wechat.sh",
+  "pullRequests": [
+    {
+      "number": 3819,
+      "title": "wechat: use WeChatBundleVersion as versionKey",
+      "url": "https://github.com/Installomator/Installomator/pull/3819",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-27T01:43:39Z",
+      "updatedAt": "2026-12-27T01:43:39Z",
+      "baseBranch": "main",
+      "headBranch": "wechat-version-key",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "3a77476042738d1b21ef0a0463f0c7e1081211f6",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 1,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "wechat"
+      ]
+    }
+  ]
+}
