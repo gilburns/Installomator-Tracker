@@ -97,5 +97,16 @@
     "name": "Hidden Bar",
     "timeStamp": "2026-12-17T22:31:29Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.15.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/consolelabs/hidden/releases/download/v1.15.0/Hidden-Bar-macos.zip",
+    "expectedTeamID": "W777S7V8TN",
+    "label": "hiddenbar",
+    "name": "Hidden Bar",
+    "timeStamp": "2026-12-27T01:29:14Z",
+    "type": "zip"
   }
 ]
