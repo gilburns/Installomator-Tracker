@@ -1,0 +1,39 @@
+{
+  "label": "nextcloud",
+  "labelFile": "fragments/labels/nextcloud.sh",
+  "pullRequests": [
+    {
+      "number": 3829,
+      "title": "nextcloud: use [0-9.]* in archiveName so the GitHub page fallback matches",
+      "url": "https://github.com/Installomator/Installomator/pull/3829",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-27T15:11:32Z",
+      "updatedAt": "2026-12-27T15:11:32Z",
+      "baseBranch": "main",
+      "headBranch": "nextcloud-archivename",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "b51f776de4ae64da47e6897eed53996d8d292d57",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 1,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "nextcloud"
+      ]
+    }
+  ]
+}
