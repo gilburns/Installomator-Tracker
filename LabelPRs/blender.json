@@ -1,0 +1,39 @@
+{
+  "label": "blender",
+  "labelFile": "fragments/labels/blender.sh",
+  "pullRequests": [
+    {
+      "number": 3850,
+      "title": "blender: set appNewVersion on Intel",
+      "url": "https://github.com/Installomator/Installomator/pull/3850",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-28T01:41:28Z",
+      "updatedAt": "2026-12-28T01:41:28Z",
+      "baseBranch": "main",
+      "headBranch": "blender-intel-version",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "b04a00f581e8ec5c9d78c27a1b70c32c3d12c055",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 2,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "blender"
+      ]
+    }
+  ]
+}

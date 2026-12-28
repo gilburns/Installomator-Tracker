@@ -1,0 +1,39 @@
+{
+  "label": "claudedesktop",
+  "labelFile": "fragments/labels/claudedesktop.sh",
+  "pullRequests": [
+    {
+      "number": 3851,
+      "title": "claudedesktop: download the arm64 build on Apple silicon",
+      "url": "https://github.com/Installomator/Installomator/pull/3851",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-28T01:47:39Z",
+      "updatedAt": "2026-12-28T01:47:39Z",
+      "baseBranch": "main",
+      "headBranch": "claudedesktop-arm64-download",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "07ed101927ba846e34b2f619696c95f9295a685f",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 5,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "claudedesktop"
+      ]
+    }
+  ]
+}
