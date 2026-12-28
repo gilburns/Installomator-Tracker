@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-27T16:18:30Z",
-      "updatedAt": "2026-12-27T16:18:30Z",
+      "updatedAt": "2026-12-28T11:03:28Z",
       "baseBranch": "main",
       "headBranch": "examplify-lookup",
       "headRepository": "turquoise-turtle/Installomator",
@@ -22,14 +22,14 @@
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "7a7fbe7b6565039764d4556918351c92471f8219",
-      "commitCount": 1,
+      "headCommit": "4b4edea5771705152c3630f61f412673af08070f",
+      "commitCount": 2,
       "commentCount": 0,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
         "additions": 3,
-        "deletions": 5
+        "deletions": 6
       },
       "labelsInPR": [
         "examplify"
