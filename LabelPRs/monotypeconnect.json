@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-28T13:05:55Z",
-      "updatedAt": "2026-12-28T13:05:55Z",
+      "updatedAt": "2026-12-28T19:06:23Z",
       "baseBranch": "main",
       "headBranch": "monotypeconnect-extensisconnect-alias",
       "headRepository": "turquoise-turtle/Installomator",
@@ -24,7 +24,7 @@
       "checksState": "SUCCESS",
       "headCommit": "f1ba144562a46221727bca9127beec07d13b2201",
       "commitCount": 1,
-      "commentCount": 0,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
