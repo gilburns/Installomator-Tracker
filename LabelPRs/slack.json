@@ -1,0 +1,39 @@
+{
+  "label": "slack",
+  "labelFile": "fragments/labels/slack.sh",
+  "pullRequests": [
+    {
+      "number": 3852,
+      "title": "slack: download the arm64 pkg on Apple silicon",
+      "url": "https://github.com/Installomator/Installomator/pull/3852",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-28T01:50:37Z",
+      "updatedAt": "2026-12-28T01:50:37Z",
+      "baseBranch": "main",
+      "headBranch": "slack-arm64-download",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "be65ec0d64fc4104ff9c34efa20636d9fc1d8cdb",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 6,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "slack"
+      ]
+    }
+  ]
+}
