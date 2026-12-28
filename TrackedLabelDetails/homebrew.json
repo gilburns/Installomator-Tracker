@@ -416,5 +416,16 @@
     "name": "Homebrew",
     "timeStamp": "2026-12-21T20:31:00Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "7.0.23",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/Homebrew/brew/releases/download/7.0.23/Homebrew.pkg",
+    "expectedTeamID": "927JGANW46",
+    "label": "homebrew",
+    "name": "Homebrew",
+    "timeStamp": "2026-12-28T14:30:08Z",
+    "type": "pkg"
   }
 ]
