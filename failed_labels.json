@@ -235,6 +235,21 @@
       "lastSeen": "2026-12-27T21:22:39Z",
       "reason": "label does not set appNewVersion"
     },
+    "eclipseideforcppdevelopers": {
+      "firstSeen": "2026-12-28T00:45:39Z",
+      "lastSeen": "2026-12-28T00:45:39Z",
+      "reason": "missing appNewVersion"
+    },
+    "eclipseideforenterprisejavaandwebdevelopers": {
+      "firstSeen": "2026-12-28T00:45:40Z",
+      "lastSeen": "2026-12-28T00:45:40Z",
+      "reason": "missing appNewVersion"
+    },
+    "eclipseideforjavadevelopers": {
+      "firstSeen": "2026-12-28T00:45:41Z",
+      "lastSeen": "2026-12-28T00:45:41Z",
+      "reason": "missing appNewVersion"
+    },
     "editshare-connect": {
       "firstSeen": "2026-11-26T22:26:35Z",
       "lastSeen": "2026-12-27T21:23:18Z",
@@ -913,6 +928,11 @@
     "teamviewerqscustom": {
       "firstSeen": "2026-11-26T22:44:44Z",
       "lastSeen": "2026-12-27T21:40:58Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
+    "tesseraremote": {
+      "firstSeen": "2026-12-28T01:03:45Z",
+      "lastSeen": "2026-12-28T01:03:45Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "thunderbird_intl": {
