@@ -1,0 +1,39 @@
+{
+  "label": "opencode",
+  "labelFile": "fragments/labels/opencode.sh",
+  "pullRequests": [
+    {
+      "number": 3857,
+      "title": "opencode: add opencodedesktop as an alias",
+      "url": "https://github.com/Installomator/Installomator/pull/3857",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-28T12:45:54Z",
+      "updatedAt": "2026-12-28T12:45:54Z",
+      "baseBranch": "main",
+      "headBranch": "opencode-opencodedesktop-alias",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "ce132b49607ccad961fd2b86bb061cb984ee4041",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 2,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "opencode"
+      ]
+    }
+  ]
+}

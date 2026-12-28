@@ -1,0 +1,41 @@
+{
+  "label": "opencodedesktop",
+  "labelFile": "fragments/labels/opencodedesktop.sh",
+  "pullRequests": [
+    {
+      "number": 3858,
+      "title": "opencodedesktop: disable the label, opencode installs the same app",
+      "url": "https://github.com/Installomator/Installomator/pull/3858",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-28T12:47:19Z",
+      "updatedAt": "2026-12-28T12:47:19Z",
+      "baseBranch": "main",
+      "headBranch": "opencodedesktop-disable",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "98fbbeecada7baf8210a526a419f70fd0508f282",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "DISABLED",
+        "additions": 0,
+        "deletions": 0,
+        "path": "fragments/disabled/opencodedesktop.sh",
+        "previousPath": "fragments/labels/opencodedesktop.sh"
+      },
+      "labelsInPR": [
+        "opencodedesktop"
+      ]
+    }
+  ]
+}
