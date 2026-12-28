@@ -1,0 +1,39 @@
+{
+  "label": "scenebuilder",
+  "labelFile": "fragments/labels/scenebuilder.sh",
+  "pullRequests": [
+    {
+      "number": 3844,
+      "title": "scenebuilder: use the GitHub release, 27.0.0 has no Intel build",
+      "url": "https://github.com/Installomator/Installomator/pull/3844",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-28T00:42:02Z",
+      "updatedAt": "2026-12-28T00:42:02Z",
+      "baseBranch": "main",
+      "headBranch": "scenebuilder-github-release",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "2c0d078dfaafdb02547b12779fe68a50949f5f8e",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 5,
+        "deletions": 4
+      },
+      "labelsInPR": [
+        "scenebuilder"
+      ]
+    }
+  ]
+}

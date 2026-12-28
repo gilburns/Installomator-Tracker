@@ -1,0 +1,39 @@
+{
+  "label": "plexmediaserver",
+  "labelFile": "fragments/labels/plexmediaserver.sh",
+  "pullRequests": [
+    {
+      "number": 3841,
+      "title": "plexmediaserver: use CFBundleVersion as versionKey",
+      "url": "https://github.com/Installomator/Installomator/pull/3841",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-28T00:14:46Z",
+      "updatedAt": "2026-12-28T00:14:46Z",
+      "baseBranch": "main",
+      "headBranch": "plexmediaserver-versionkey",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "aa8209e086ec333ed429d85915da49d8cc02ae69",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 1,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "plexmediaserver"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,41 @@
+{
+  "label": "realvncondemandassist",
+  "labelFile": "fragments/labels/realvncondemandassist.sh",
+  "pullRequests": [
+    {
+      "number": 3847,
+      "title": "realvncondemandassist: rename the label file to match the label name",
+      "url": "https://github.com/Installomator/Installomator/pull/3847",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-28T01:05:14Z",
+      "updatedAt": "2026-12-28T01:05:14Z",
+      "baseBranch": "main",
+      "headBranch": "realvncondemandassist-rename-file",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "8614bd047ddfe0ae3c9756b14b259df333c6558e",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "RENAMED",
+        "additions": 0,
+        "deletions": 1,
+        "path": "fragments/labels/realvncondemandassist.sh",
+        "previousPath": "fragments/labels/realvnconedemandassist.sh"
+      },
+      "labelsInPR": [
+        "realvncondemandassist"
+      ]
+    }
+  ]
+}

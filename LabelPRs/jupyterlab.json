@@ -1,0 +1,39 @@
+{
+  "label": "jupyterlab",
+  "labelFile": "fragments/labels/jupyterlab.sh",
+  "pullRequests": [
+    {
+      "number": 3842,
+      "title": "jupyterlab: use latest.yml for appNewVersion and indent with spaces",
+      "url": "https://github.com/Installomator/Installomator/pull/3842",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-28T00:29:50Z",
+      "updatedAt": "2026-12-28T00:29:50Z",
+      "baseBranch": "main",
+      "headBranch": "jupyterlab-indent",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "d4467e613d3e05642ca7d82377fdd5fba0beeba3",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 6,
+        "deletions": 8
+      },
+      "labelsInPR": [
+        "jupyterlab"
+      ]
+    }
+  ]
+}

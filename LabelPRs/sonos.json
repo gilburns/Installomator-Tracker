@@ -1,0 +1,39 @@
+{
+  "label": "sonos",
+  "labelFile": "fragments/labels/sonos.sh",
+  "pullRequests": [
+    {
+      "number": 3846,
+      "title": "sonos: add appNewVersion from the download redirect",
+      "url": "https://github.com/Installomator/Installomator/pull/3846",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-28T01:00:37Z",
+      "updatedAt": "2026-12-28T01:00:37Z",
+      "baseBranch": "main",
+      "headBranch": "sonos-appnewversion",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "b49b6279ed64fb295786c082ba079ab2d013a2cb",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 3,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "sonos"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,39 @@
+{
+  "label": "splashtopbusiness",
+  "labelFile": "fragments/labels/splashtopbusiness.sh",
+  "pullRequests": [
+    {
+      "number": 3845,
+      "title": "splashtopbusiness: fetch only the first byte when resolving the dmg URL",
+      "url": "https://github.com/Installomator/Installomator/pull/3845",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-28T00:44:33Z",
+      "updatedAt": "2026-12-28T00:44:33Z",
+      "baseBranch": "main",
+      "headBranch": "splashtopbusiness-range-lookup",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "cb2011fa061f784a10b82048cbf259f7c3612554",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 1,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "splashtopbusiness"
+      ]
+    }
+  ]
+}
