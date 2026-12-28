@@ -130,6 +130,11 @@
       "lastSeen": "2026-12-28T17:17:14Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blender": {
+      "firstSeen": "2026-12-28T18:20:56Z",
+      "lastSeen": "2026-12-28T18:20:56Z",
+      "reason": "missing appNewVersion"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2026-12-28T17:18:09Z",
@@ -218,6 +223,11 @@
     "determinate": {
       "firstSeen": "2026-11-26T22:24:04Z",
       "lastSeen": "2026-12-28T17:23:11Z",
+      "reason": "invalid downloadURL"
+    },
+    "displaylinkmanager": {
+      "firstSeen": "2026-12-28T18:26:07Z",
+      "lastSeen": "2026-12-28T18:26:07Z",
       "reason": "invalid downloadURL"
     },
     "dstny": {
@@ -393,6 +403,11 @@
     "hubstaff": {
       "firstSeen": "2026-11-26T22:31:15Z",
       "lastSeen": "2026-12-28T17:29:17Z",
+      "reason": "missing appNewVersion"
+    },
+    "huddly": {
+      "firstSeen": "2026-12-28T18:31:33Z",
+      "lastSeen": "2026-12-28T18:31:33Z",
       "reason": "missing appNewVersion"
     },
     "i1Profiler": {
