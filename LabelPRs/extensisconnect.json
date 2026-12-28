@@ -1,0 +1,41 @@
+{
+  "label": "extensisconnect",
+  "labelFile": "fragments/labels/extensisconnect.sh",
+  "pullRequests": [
+    {
+      "number": 3860,
+      "title": "extensisconnect: disable the label, monotypeconnect installs the same…",
+      "url": "https://github.com/Installomator/Installomator/pull/3860",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-28T13:07:13Z",
+      "updatedAt": "2026-12-28T13:07:13Z",
+      "baseBranch": "main",
+      "headBranch": "extensisconnect-disable",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "537b243e867ec5f56211621c73f9e799a574af3a",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "DISABLED",
+        "additions": 0,
+        "deletions": 0,
+        "path": "fragments/disabled/extensisconnect.sh",
+        "previousPath": "fragments/labels/extensisconnect.sh"
+      },
+      "labelsInPR": [
+        "extensisconnect"
+      ]
+    }
+  ]
+}

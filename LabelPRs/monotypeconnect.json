@@ -1,0 +1,39 @@
+{
+  "label": "monotypeconnect",
+  "labelFile": "fragments/labels/monotypeconnect.sh",
+  "pullRequests": [
+    {
+      "number": 3859,
+      "title": "monotypeconnect: add extensisconnect as an alias and fix the version lookup",
+      "url": "https://github.com/Installomator/Installomator/pull/3859",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-28T13:05:55Z",
+      "updatedAt": "2026-12-28T13:05:55Z",
+      "baseBranch": "main",
+      "headBranch": "monotypeconnect-extensisconnect-alias",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "f1ba144562a46221727bca9127beec07d13b2201",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 3,
+        "deletions": 2
+      },
+      "labelsInPR": [
+        "monotypeconnect"
+      ]
+    }
+  ]
+}
