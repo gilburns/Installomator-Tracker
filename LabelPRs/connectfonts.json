@@ -1,0 +1,41 @@
+{
+  "label": "connectfonts",
+  "labelFile": "fragments/labels/connectfonts.sh",
+  "pullRequests": [
+    {
+      "number": 3863,
+      "title": "disable connectfonts: the app updates itself into Monotype Connect",
+      "url": "https://github.com/Installomator/Installomator/pull/3863",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-28T21:13:49Z",
+      "updatedAt": "2026-12-28T21:13:49Z",
+      "baseBranch": "main",
+      "headBranch": "connectfonts-disable",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "40931eab64ebc248e1faf46e3826308b9194166b",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "DISABLED",
+        "additions": 0,
+        "deletions": 0,
+        "path": "fragments/disabled/connectfonts.sh",
+        "previousPath": "fragments/labels/connectfonts.sh"
+      },
+      "labelsInPR": [
+        "connectfonts"
+      ]
+    }
+  ]
+}
