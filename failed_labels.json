@@ -125,6 +125,11 @@
       "lastSeen": "2026-12-28T12:23:35Z",
       "reason": "label does not set appNewVersion"
     },
+    "bitrix24": {
+      "firstSeen": "2026-12-28T15:18:18Z",
+      "lastSeen": "2026-12-28T15:18:18Z",
+      "reason": "missing appNewVersion"
+    },
     "blackhole64": {
       "firstSeen": "2026-11-26T22:18:38Z",
       "lastSeen": "2026-12-28T12:24:08Z",
@@ -895,6 +900,11 @@
       "lastSeen": "2026-12-28T12:48:52Z",
       "reason": "missing appNewVersion"
     },
+    "synologyactiveprotectagent": {
+      "firstSeen": "2026-12-28T15:46:17Z",
+      "lastSeen": "2026-12-28T15:46:17Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "taskpaper": {
       "firstSeen": "2026-11-26T22:44:40Z",
       "lastSeen": "2026-12-28T12:49:12Z",
@@ -909,6 +919,11 @@
       "firstSeen": "2026-11-26T22:44:42Z",
       "lastSeen": "2026-12-28T12:49:14Z",
       "reason": "missing appNewVersion and downloadURL"
+    },
+    "teamviewerqs": {
+      "firstSeen": "2026-12-28T15:47:19Z",
+      "lastSeen": "2026-12-28T15:47:19Z",
+      "reason": "missing appNewVersion"
     },
     "teamviewerqscustom": {
       "firstSeen": "2026-11-26T22:44:44Z",
