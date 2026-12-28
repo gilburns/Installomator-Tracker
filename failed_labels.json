@@ -240,6 +240,11 @@
       "lastSeen": "2026-12-28T07:30:45Z",
       "reason": "label does not set appNewVersion"
     },
+    "easyfind": {
+      "firstSeen": "2026-12-28T09:29:16Z",
+      "lastSeen": "2026-12-28T09:29:16Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "editshare-connect": {
       "firstSeen": "2026-11-26T22:26:35Z",
       "lastSeen": "2026-12-28T07:31:23Z",
