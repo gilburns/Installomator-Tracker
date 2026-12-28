@@ -43,11 +43,21 @@
     "appName": "",
     "appNewVersion": "3.7.2",
     "blockingProcesses": [],
-    "downloadURL": "https://downloads.imazing.com/mac/iMazing/iMazing3forMac.dmg",
     "expectedTeamID": "J5PR93692Y",
     "label": "imazing3",
     "name": "iMazing",
     "timeStamp": "2026-12-22T15:30:46Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.7.3",
+    "blockingProcesses": [],
+    "downloadURL": "https://downloads.imazing.com/mac/iMazing/iMazing3forMac.dmg",
+    "expectedTeamID": "J5PR93692Y",
+    "label": "imazing3",
+    "name": "iMazing",
+    "timeStamp": "2026-12-28T16:31:03Z",
     "type": "dmg"
   }
 ]

@@ -31,5 +31,16 @@
     "name": "Twingate",
     "timeStamp": "2026-12-15T02:57:44Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2026.357",
+    "blockingProcesses": [],
+    "downloadURL": "https://binaries.twingate.com/client/macos/2026.357.33217/Twingate.pkg",
+    "expectedTeamID": "6GX8KVTR9H",
+    "label": "twingate",
+    "name": "Twingate",
+    "timeStamp": "2026-12-28T16:46:40Z",
+    "type": "pkg"
   }
 ]
