@@ -125,6 +125,11 @@
       "lastSeen": "2026-12-28T17:16:41Z",
       "reason": "label does not set appNewVersion"
     },
+    "bibdesk": {
+      "firstSeen": "2026-12-28T21:17:14Z",
+      "lastSeen": "2026-12-28T21:17:14Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "blackhole64": {
       "firstSeen": "2026-11-26T22:18:38Z",
       "lastSeen": "2026-12-28T17:17:14Z",
@@ -425,6 +430,11 @@
       "lastSeen": "2026-12-28T17:29:43Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "instantview": {
+      "firstSeen": "2026-12-28T21:27:57Z",
+      "lastSeen": "2026-12-28T21:27:57Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "ipvisionconnect": {
       "firstSeen": "2026-11-26T22:32:01Z",
       "lastSeen": "2026-12-28T17:30:04Z",
@@ -474,6 +484,11 @@
       "firstSeen": "2026-11-26T22:33:58Z",
       "lastSeen": "2026-12-28T17:32:13Z",
       "reason": "label does not set appNewVersion"
+    },
+    "lcadvancedvpnclient": {
+      "firstSeen": "2026-12-28T21:30:42Z",
+      "lastSeen": "2026-12-28T21:30:42Z",
+      "reason": "missing appNewVersion"
     },
     "libreofficelanguagepackintl": {
       "firstSeen": "2026-11-26T22:34:54Z",
@@ -714,6 +729,11 @@
       "firstSeen": "2026-11-26T22:39:38Z",
       "lastSeen": "2026-12-28T17:38:21Z",
       "reason": "label does not set appNewVersion"
+    },
+    "popsql": {
+      "firstSeen": "2026-12-28T21:36:05Z",
+      "lastSeen": "2026-12-28T21:36:05Z",
+      "reason": "missing appNewVersion"
     },
     "portingkit": {
       "firstSeen": "2026-11-26T22:39:54Z",
