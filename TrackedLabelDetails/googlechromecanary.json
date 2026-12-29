@@ -1143,11 +1143,21 @@
     "appName": "",
     "appNewVersion": "162.0.8245.0",
     "blockingProcesses": [],
-    "downloadURL": "https://dl.google.com/chrome/mac/universal/canary/googlechromecanary.dmg",
     "expectedTeamID": "EQHXZ8M8AV",
     "label": "googlechromecanary",
     "name": "Google Chrome Canary",
     "timeStamp": "2026-12-28T20:26:37Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "162.0.8246.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://dl.google.com/chrome/mac/universal/canary/googlechromecanary.dmg",
+    "expectedTeamID": "EQHXZ8M8AV",
+    "label": "googlechromecanary",
+    "name": "Google Chrome Canary",
+    "timeStamp": "2026-12-29T08:32:47Z",
     "type": "dmg"
   }
 ]

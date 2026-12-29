@@ -53,5 +53,16 @@
     "name": "Checkpoint SASE",
     "timeStamp": "2026-12-14T12:31:44Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "13.5.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://static.perimeter81.com/agents/mac/CheckPoint_SASE_13.5.0.15825.pkg",
+    "expectedTeamID": "924635PD62",
+    "label": "checkpointsase",
+    "name": "Checkpoint SASE",
+    "timeStamp": "2026-12-29T08:24:29Z",
+    "type": "pkg"
   }
 ]
