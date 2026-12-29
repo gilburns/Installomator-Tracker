@@ -440,5 +440,18 @@
     "name": "Bundle",
     "timeStamp": "2026-12-28T17:18:21Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.2.277",
+    "blockingProcesses": [
+      "bundle-desktop"
+    ],
+    "downloadURL": "https://bundle.direct/releases/desktop/0.2.277/Bundle_0.2.277_universal.dmg",
+    "expectedTeamID": "43WMWCXQQ9",
+    "label": "bundle",
+    "name": "Bundle",
+    "timeStamp": "2026-12-29T00:43:17Z",
+    "type": "dmg"
   }
 ]
