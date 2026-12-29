@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-28T12:47:19Z",
-      "updatedAt": "2026-12-28T12:47:19Z",
+      "updatedAt": "2026-12-29T03:47:16Z",
       "baseBranch": "main",
       "headBranch": "opencodedesktop-disable",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-29T03:47:06Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",

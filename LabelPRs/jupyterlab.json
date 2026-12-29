@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-28T00:29:50Z",
-      "updatedAt": "2026-12-28T00:29:50Z",
+      "updatedAt": "2026-12-29T03:57:21Z",
       "baseBranch": "main",
       "headBranch": "jupyterlab-indent",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-29T03:57:10Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
