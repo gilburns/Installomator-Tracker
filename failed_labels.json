@@ -695,6 +695,11 @@
       "lastSeen": "2026-12-29T08:43:19Z",
       "reason": "label does not set appNewVersion"
     },
+    "polleverywhere": {
+      "firstSeen": "2026-12-29T09:38:47Z",
+      "lastSeen": "2026-12-29T09:38:47Z",
+      "reason": "missing appNewVersion"
+    },
     "polylens": {
       "firstSeen": "2026-12-29T03:49:57Z",
       "lastSeen": "2026-12-29T08:43:33Z",
