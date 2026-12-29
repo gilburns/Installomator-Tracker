@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-28T01:53:58Z",
-      "updatedAt": "2026-12-28T01:53:58Z",
+      "updatedAt": "2026-12-29T04:04:21Z",
       "baseBranch": "main",
       "headBranch": "rustdesk-arch",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-29T04:04:12Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",

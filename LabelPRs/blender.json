@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-28T01:41:28Z",
-      "updatedAt": "2026-12-28T01:41:28Z",
+      "updatedAt": "2026-12-29T04:35:08Z",
       "baseBranch": "main",
       "headBranch": "blender-intel-version",
       "headRepository": "turquoise-turtle/Installomator",
@@ -22,14 +22,14 @@
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "b04a00f581e8ec5c9d78c27a1b70c32c3d12c055",
-      "commitCount": 1,
+      "headCommit": "961701a7f442f769b1bcd3ff694a69c478ba03c9",
+      "commitCount": 2,
       "commentCount": 0,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
         "additions": 2,
-        "deletions": 1
+        "deletions": 2
       },
       "labelsInPR": [
         "blender"

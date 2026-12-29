@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-27T16:14:25Z",
-      "updatedAt": "2026-12-27T16:14:25Z",
+      "updatedAt": "2026-12-29T04:35:29Z",
       "baseBranch": "main",
       "headBranch": "epicgameslauncher-no-jq",
       "headRepository": "turquoise-turtle/Installomator",
@@ -22,13 +22,13 @@
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "511f74d25b3cdf62d1628fcc7150b9f61286740c",
-      "commitCount": 1,
+      "headCommit": "e8e89529f67d0399f1053e077047177f8a7102bc",
+      "commitCount": 2,
       "commentCount": 0,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
-        "additions": 7,
+        "additions": 6,
         "deletions": 7
       },
       "labelsInPR": [

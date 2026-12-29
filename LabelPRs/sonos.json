@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-28T01:00:37Z",
-      "updatedAt": "2026-12-29T03:52:26Z",
+      "updatedAt": "2026-12-29T04:44:15Z",
       "baseBranch": "main",
       "headBranch": "sonos-appnewversion",
       "headRepository": "turquoise-turtle/Installomator",
@@ -27,17 +27,19 @@
           "submittedAt": "2026-12-29T03:52:09Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "b49b6279ed64fb295786c082ba079ab2d013a2cb",
-      "commitCount": 1,
-      "commentCount": 0,
+      "headCommit": "a5b7e271c7a223c39bd3163d83b200cd7b9b7a56",
+      "commitCount": 2,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
         "additions": 3,
-        "deletions": 1
+        "deletions": 2
       },
       "labelsInPR": [
         "sonos"
