@@ -915,6 +915,26 @@
       "lastSeen": "2026-12-28T22:42:58Z",
       "reason": "missing appNewVersion"
     },
+    "synologyactivebackupforbusinessagent": {
+      "firstSeen": "2026-12-29T02:59:09Z",
+      "lastSeen": "2026-12-29T02:59:09Z",
+      "reason": "timed out after 60s"
+    },
+    "synologyactiveprotectagent": {
+      "firstSeen": "2026-12-29T03:00:09Z",
+      "lastSeen": "2026-12-29T03:00:09Z",
+      "reason": "timed out after 60s"
+    },
+    "synologyassistant": {
+      "firstSeen": "2026-12-29T03:00:40Z",
+      "lastSeen": "2026-12-29T03:00:40Z",
+      "reason": "missing appNewVersion"
+    },
+    "synologydriveclient": {
+      "firstSeen": "2026-12-29T03:01:12Z",
+      "lastSeen": "2026-12-29T03:01:12Z",
+      "reason": "missing appNewVersion"
+    },
     "taskpaper": {
       "firstSeen": "2026-11-26T22:44:40Z",
       "lastSeen": "2026-12-28T22:43:19Z",
