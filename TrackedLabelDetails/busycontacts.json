@@ -76,5 +76,18 @@
     "name": "BusyContacts",
     "timeStamp": "2026-12-04T16:22:28Z",
     "type": "dmg"
+  },
+  {
+    "appName": "BusyContacts.app",
+    "appNewVersion": "2027.1.1",
+    "blockingProcesses": [
+      "BusyContacts"
+    ],
+    "downloadURL": "https://downloads.busymac.com/bct-2027.1.1-2026-12-29-19-39-41.dmg",
+    "expectedTeamID": "N4RA379GBW",
+    "label": "busycontacts",
+    "name": "BusyContacts",
+    "timeStamp": "2026-12-29T16:21:29Z",
+    "type": "dmg"
   }
 ]
