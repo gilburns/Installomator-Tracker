@@ -94,5 +94,17 @@
     "name": "OBS",
     "timeStamp": "2026-11-22T02:39:38Z",
     "type": "dmg"
+  },
+  {
+    "appName": "OBS.app",
+    "appNewVersion": "33.1.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-macOS-Apple.dmg",
+    "downloadURLi386": "https://github.com/obsproject/obs-studio/releases/download/33.1.0/OBS-Studio-33.1.0-macOS-Intel.dmg",
+    "expectedTeamID": "2MMRE5MTB8",
+    "label": "obs",
+    "name": "OBS",
+    "timeStamp": "2026-12-29T23:34:37Z",
+    "type": "dmg"
   }
 ]
