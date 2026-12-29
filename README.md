@@ -27,7 +27,11 @@ A PR that touches several labels appears in each of those labels' files, so `Lab
 
 [`label_status.csv`](label_status.csv) has one row per label with its `label`, `name`, `appName`, its current `appNewVersion`, and the `timeStamp` when that version was first seen. The `status` column says `success` for labels that resolve, or gives the [`failed_labels.json`](failed_labels.json) reason for those that don't. A failing label still shows its last tracked version if it ever resolved; if it never did, `name`/`appName` come from the label file when they're set there as plain strings. It's a current snapshot, rewritten in place on every run, with no history kept (git history aside).
 
-[`label_status.json`](label_status.json) is the same snapshot as JSON: `{"schemaVersion": 2, "generatedAt": "<ISO 8601>", "labels": [...]}`, one object per label. `generatedAt` is when the run that wrote it finished, so a client can tell when the tracker has stopped updating. Each label object has every `label_status.csv` field, plus `downloadURL`, `expectedTeamID`, `type` and the label's other settings (`appCustomVersion`, `CLIArguments`, `blockingProcesses`, `packageID`, ...), and these:
+[`label_status.json`](label_status.json) is the same snapshot as JSON: `{"schemaVersion": 2, "generatedAt": "<ISO 8601>", "labelsSHA256": "<hex>", "labels": [...]}`, one object per label. `generatedAt` is when the run that wrote it finished, so a client can tell when the tracker has stopped updating.
+
+`labelsSHA256` fingerprints the whole label set as of that run, which is upstream Installomator `main`'s `fragments/labels`. It's the SHA-256 of one `<label>\t<SHA-256 of the label file>\n` line for every label, sorted bytewise by label name (the file name without `.sh`). A client can compute the same value from its own copy of `fragments/labels`: if they differ, labels were added, removed or changed upstream, even when `Installomator.sh` hasn't been rebuilt. Files written before this field was added don't have it.
+
+Each label object has every `label_status.csv` field, plus `downloadURL`, `expectedTeamID`, `type` and the label's other settings (`appCustomVersion`, `CLIArguments`, `blockingProcesses`, `packageID`, ...), and these:
 
 | Field | Meaning |
 |---|---|

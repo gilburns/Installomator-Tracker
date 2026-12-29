@@ -226,7 +226,12 @@ computeLabelsHash() {
 # Labels/ with its current name/appName/appNewVersion and a status holding
 # either "success" or the failed_labels.json reason.
 #
-# label_status.json is {schemaVersion, generatedAt, labels: [...]}. Each
+# label_status.json is {schemaVersion, generatedAt, labelsSHA256, labels: [...]}.
+# labelsSHA256 fingerprints the whole Labels/ set so a client can tell whether
+# its own copy of fragments/labels matches upstream as of this run: the
+# SHA-256 of one "<label>\t<sha256 of label file>\n" line per Labels/*.sh,
+# sorted bytewise by label. Unlike computeLabelsHash it holds no paths, so a
+# client can compute the same value from its own files. Each
 # record carries the label's current values: this run's output when the
 # label resolved, otherwise the record from the previous label_status.json,
 # so skipped or failing labels keep their last known values. (Never the
@@ -283,6 +288,10 @@ generateStatusFiles() {
         printf '%s\t%s\n' "${labelFile:t:r}" "$(shasum -a 256 "$labelFile" | awk '{print $1}')"
     done > "$hashFile"
 
+    # Fingerprint of the whole set, from the lines above (see the header).
+    local labelsSHA256
+    labelsSHA256=$(LC_ALL=C sort "$hashFile" | shasum -a 256 | awk '{print $1}')
+
     # Labels that check the macOS version (installedOSversion, sw_vers or
     # is-at-least) outside a comment, one per line.
     awk '
@@ -299,7 +308,7 @@ generateStatusFiles() {
     [[ -f "$STATUS_JSON_FILE" ]] && prevStatusFile="$STATUS_JSON_FILE"
 
     jq -n --rawfile meta "$metaFile" --rawfile hashes "$hashFile" --rawfile osDep "$osDepFile" \
-        --argjson failed "$failedJSON" --arg now "$(/bin/date -u +"%Y-%m-%dT%H:%M:%SZ")" \
+        --argjson failed "$failedJSON" --arg now "$(/bin/date -u +"%Y-%m-%dT%H:%M:%SZ")" --arg labelsSHA256 "$labelsSHA256" \
         --slurpfile run "$RUN_DETAILS_FILE" --slurpfile prev "$prevStatusFile" '
         def pick($tv; $fallback): if ($tv // "") != "" then $tv else $fallback end;
         # Same parameters process_label.sh treats as an expiring signature.
@@ -317,6 +326,7 @@ generateStatusFiles() {
         | {
             schemaVersion: 2,
             generatedAt: $now,
+            labelsSHA256: $labelsSHA256,
             labels: [ $meta | split("\n")[] | select(. != "") | split("\t") as [$label, $name, $appName, $type, $teamID]
                 | ($runDetails[$label]) as $r
                 | ($prevDetails[$label]) as $p
