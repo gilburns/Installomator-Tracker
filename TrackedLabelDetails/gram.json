@@ -174,5 +174,19 @@
     "name": "Gram Editor",
     "timeStamp": "2026-12-21T15:28:29Z",
     "type": "dmg"
+  },
+  {
+    "appName": "Gram.app",
+    "appNewVersion": "3.8.2",
+    "blockingProcesses": [
+      "gram",
+      "Gram"
+    ],
+    "downloadURL": "https://codeberg.org/GramEditor/gram/releases/download/3.8.2/Gram-aarch64-3.8.2.dmg",
+    "expectedTeamID": "TQ3LTB39SU",
+    "label": "gram",
+    "name": "Gram Editor",
+    "timeStamp": "2026-12-29T22:27:21Z",
+    "type": "dmg"
   }
 ]

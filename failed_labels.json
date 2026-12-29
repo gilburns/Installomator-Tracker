@@ -130,6 +130,11 @@
       "lastSeen": "2026-12-29T21:17:11Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blender": {
+      "firstSeen": "2026-12-29T22:17:52Z",
+      "lastSeen": "2026-12-29T22:17:52Z",
+      "reason": "missing appNewVersion"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2026-12-29T21:17:47Z",
@@ -374,6 +379,11 @@
       "firstSeen": "2026-11-26T22:30:50Z",
       "lastSeen": "2026-12-29T21:28:06Z",
       "reason": "missing appNewVersion"
+    },
+    "hazel": {
+      "firstSeen": "2026-12-29T22:28:05Z",
+      "lastSeen": "2026-12-29T22:28:05Z",
+      "reason": "missing appNewVersion and downloadURL"
     },
     "hmavpn": {
       "firstSeen": "2026-11-26T22:31:06Z",
