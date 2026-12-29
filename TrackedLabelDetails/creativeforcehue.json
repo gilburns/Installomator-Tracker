@@ -178,5 +178,17 @@
     "name": "Hue",
     "timeStamp": "2026-12-15T05:29:46Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "6.18.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.creativeforce.io/released-files.042024/prod/hue-uxp/mac/Hue-6.18.0-mac-arm64.pkg",
+    "downloadURLi386": "https://download.creativeforce.io/released-files.042024/prod/hue-uxp/mac/Hue-6.18.0-mac.pkg",
+    "expectedTeamID": "Y5K3N5Y6PY",
+    "label": "creativeforcehue",
+    "name": "Hue",
+    "timeStamp": "2026-12-29T07:24:42Z",
+    "type": "pkg"
   }
 ]
