@@ -12,24 +12,22 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-28T01:05:49Z",
-      "updatedAt": "2026-12-29T04:38:19Z",
+      "updatedAt": "2026-12-29T15:37:43Z",
       "baseBranch": "main",
       "headBranch": "cluefull-short-version",
       "headRepository": "turquoise-turtle/Installomator",
       "prLabels": [
         "application"
       ],
-      "reviewDecision": "CHANGES_REQUESTED",
+      "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [
         {
           "reviewer": "gilburns",
-          "state": "CHANGES_REQUESTED",
-          "submittedAt": "2026-12-29T04:01:14Z"
+          "state": "APPROVED",
+          "submittedAt": "2026-12-29T15:37:43Z"
         }
       ],
-      "requestedReviewers": [
-        "gilburns"
-      ],
+      "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "ccccfa9a89e7e551ac941a421c471f159c0fe206",
