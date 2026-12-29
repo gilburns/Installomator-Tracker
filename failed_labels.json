@@ -230,6 +230,11 @@
       "lastSeen": "2026-12-29T13:24:24Z",
       "reason": "invalid downloadURL"
     },
+    "dialog": {
+      "firstSeen": "2026-12-29T15:26:18Z",
+      "lastSeen": "2026-12-29T15:26:18Z",
+      "reason": "missing appNewVersion"
+    },
     "dstny": {
       "firstSeen": "2026-11-26T22:25:47Z",
       "lastSeen": "2026-12-29T13:25:09Z",
