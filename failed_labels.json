@@ -380,6 +380,11 @@
       "lastSeen": "2026-12-29T16:31:05Z",
       "reason": "missing appNewVersion"
     },
+    "hazel": {
+      "firstSeen": "2026-12-29T19:29:06Z",
+      "lastSeen": "2026-12-29T19:29:06Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "hmavpn": {
       "firstSeen": "2026-11-26T22:31:06Z",
       "lastSeen": "2026-12-29T16:31:25Z",
@@ -958,6 +963,11 @@
     "torbrowser": {
       "firstSeen": "2026-11-26T22:46:18Z",
       "lastSeen": "2026-12-29T16:47:47Z",
+      "reason": "missing appNewVersion"
+    },
+    "touchdesigner": {
+      "firstSeen": "2026-12-29T19:46:35Z",
+      "lastSeen": "2026-12-29T19:46:35Z",
       "reason": "missing appNewVersion"
     },
     "trapcode": {
