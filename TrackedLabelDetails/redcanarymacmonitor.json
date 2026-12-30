@@ -64,5 +64,16 @@
     "name": "Red Canary Mac Monitor",
     "timeStamp": "2026-12-30T08:43:10Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.4.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/Brandon7CC/mac-monitor/releases/download/v3.4.1/Mac-Monitor.pkg",
+    "expectedTeamID": "UA6JCQGF3F",
+    "label": "redcanarymacmonitor",
+    "name": "Red Canary Mac Monitor",
+    "timeStamp": "2026-12-30T19:37:23Z",
+    "type": "pkg"
   }
 ]
