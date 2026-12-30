@@ -12,15 +12,20 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-27T11:55:39Z",
-      "updatedAt": "2026-12-30T00:37:16Z",
+      "updatedAt": "2026-12-30T22:56:57Z",
       "baseBranch": "main",
       "headBranch": "thunderbird_intl-location-case",
       "headRepository": "turquoise-turtle/Installomator",
       "prLabels": [
         "application"
       ],
-      "reviewDecision": "REVIEW_REQUIRED",
+      "reviewDecision": "CHANGES_REQUESTED",
       "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "CHANGES_REQUESTED",
+          "submittedAt": "2026-12-30T22:54:37Z"
+        },
         {
           "reviewer": "gilburns",
           "state": "APPROVED",

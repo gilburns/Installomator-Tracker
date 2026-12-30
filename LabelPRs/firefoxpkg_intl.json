@@ -12,22 +12,29 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-27T12:25:39Z",
-      "updatedAt": "2026-12-30T00:48:25Z",
+      "updatedAt": "2026-12-30T23:01:04Z",
       "baseBranch": "main",
       "headBranch": "firefoxpkg_intl-language",
       "headRepository": "turquoise-turtle/Installomator",
       "prLabels": [
         "application"
       ],
-      "reviewDecision": "REVIEW_REQUIRED",
+      "reviewDecision": "CHANGES_REQUESTED",
       "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "CHANGES_REQUESTED",
+          "submittedAt": "2026-12-30T23:01:04Z"
+        },
         {
           "reviewer": "gilburns",
           "state": "APPROVED",
           "submittedAt": "2026-12-30T00:48:16Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "756349af102455ffd08ed4335c36517ce695c8bf",
