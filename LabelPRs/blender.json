@@ -12,24 +12,32 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-28T01:41:28Z",
-      "updatedAt": "2026-12-29T04:35:08Z",
+      "updatedAt": "2026-12-30T01:36:44Z",
       "baseBranch": "main",
       "headBranch": "blender-intel-version",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
-      "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "prLabels": [
+        "application"
+      ],
+      "reviewDecision": "CHANGES_REQUESTED",
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "CHANGES_REQUESTED",
+          "submittedAt": "2026-12-30T01:11:00Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "961701a7f442f769b1bcd3ff694a69c478ba03c9",
-      "commitCount": 2,
+      "headCommit": "ee43d205f6321d4240010e3e24376ee395431640",
+      "commitCount": 3,
       "commentCount": 0,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
-        "additions": 2,
-        "deletions": 2
+        "additions": 7,
+        "deletions": 7
       },
       "labelsInPR": [
         "blender"

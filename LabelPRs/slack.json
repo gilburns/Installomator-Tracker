@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-28T01:50:37Z",
-      "updatedAt": "2026-12-28T01:50:37Z",
+      "updatedAt": "2026-12-30T01:16:57Z",
       "baseBranch": "main",
       "headBranch": "slack-arm64-download",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
-      "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "prLabels": [
+        "application"
+      ],
+      "reviewDecision": "CHANGES_REQUESTED",
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "CHANGES_REQUESTED",
+          "submittedAt": "2026-12-30T01:16:31Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",

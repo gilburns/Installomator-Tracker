@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-28T01:47:39Z",
-      "updatedAt": "2026-12-28T01:47:39Z",
+      "updatedAt": "2026-12-30T01:18:56Z",
       "baseBranch": "main",
       "headBranch": "claudedesktop-arm64-download",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
-      "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "prLabels": [
+        "application"
+      ],
+      "reviewDecision": "CHANGES_REQUESTED",
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "CHANGES_REQUESTED",
+          "submittedAt": "2026-12-30T01:18:45Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",

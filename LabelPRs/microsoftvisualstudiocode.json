@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-28T01:29:38Z",
-      "updatedAt": "2026-12-30T00:01:01Z",
+      "updatedAt": "2026-12-30T01:15:54Z",
       "baseBranch": "main",
       "headBranch": "microsoftvisualstudiocode-arm64-download",
       "headRepository": "turquoise-turtle/Installomator",
@@ -32,7 +32,7 @@
       "checksState": "SUCCESS",
       "headCommit": "1dc1fb8fed13a07d84ca13097c56536b3b5aa7b0",
       "commitCount": 1,
-      "commentCount": 0,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
