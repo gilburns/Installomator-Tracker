@@ -640,6 +640,11 @@
       "lastSeen": "2026-12-30T17:35:32Z",
       "reason": "label does not set appNewVersion"
     },
+    "networksharemounter": {
+      "firstSeen": "2026-12-30T21:35:35Z",
+      "lastSeen": "2026-12-30T21:35:35Z",
+      "reason": "missing downloadURL"
+    },
     "nordlayer": {
       "firstSeen": "2026-11-26T22:38:03Z",
       "lastSeen": "2026-12-30T17:35:57Z",
@@ -1060,14 +1065,39 @@
       "lastSeen": "2026-12-30T17:46:59Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "yubikeymanager": {
+      "firstSeen": "2026-12-30T21:45:37Z",
+      "lastSeen": "2026-12-30T21:45:37Z",
+      "reason": "missing appNewVersion"
+    },
     "zappy": {
       "firstSeen": "2026-11-26T22:49:52Z",
       "lastSeen": "2026-12-30T17:47:11Z",
       "reason": "label does not set appNewVersion"
     },
+    "zed": {
+      "firstSeen": "2026-12-30T21:45:41Z",
+      "lastSeen": "2026-12-30T21:45:41Z",
+      "reason": "missing appNewVersion"
+    },
+    "zen": {
+      "firstSeen": "2026-12-30T21:45:41Z",
+      "lastSeen": "2026-12-30T21:45:41Z",
+      "reason": "missing appNewVersion"
+    },
     "zeplin": {
       "firstSeen": "2026-11-26T22:49:59Z",
       "lastSeen": "2026-12-30T17:47:19Z",
+      "reason": "missing appNewVersion"
+    },
+    "zerotier": {
+      "firstSeen": "2026-12-30T21:45:41Z",
+      "lastSeen": "2026-12-30T21:45:41Z",
+      "reason": "missing appNewVersion"
+    },
+    "zettlr": {
+      "firstSeen": "2026-12-30T21:45:42Z",
+      "lastSeen": "2026-12-30T21:45:42Z",
       "reason": "missing appNewVersion"
     },
     "zoapi": {
