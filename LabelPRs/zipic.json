@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-25T22:56:50Z",
-      "updatedAt": "2026-12-25T22:56:50Z",
+      "updatedAt": "2026-12-30T02:11:49Z",
       "baseBranch": "main",
       "headBranch": "feat/zipic-label",
       "headRepository": "beliven-valentino-cossar/Installomator",
-      "prLabels": [],
-      "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "prLabels": [
+        "application"
+      ],
+      "reviewDecision": "CHANGES_REQUESTED",
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "CHANGES_REQUESTED",
+          "submittedAt": "2026-12-30T02:11:39Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",

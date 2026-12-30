@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-28T14:32:59Z",
-      "updatedAt": "2026-12-28T14:32:59Z",
+      "updatedAt": "2026-12-30T02:07:05Z",
       "baseBranch": "main",
       "headBranch": "add-opendisk",
       "headRepository": "137137137/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-30T02:06:55Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",

@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-25T22:56:39Z",
-      "updatedAt": "2026-12-25T22:56:39Z",
+      "updatedAt": "2026-12-30T02:08:26Z",
       "baseBranch": "main",
       "headBranch": "feat/viz-label",
       "headRepository": "beliven-valentino-cossar/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-30T02:08:16Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
