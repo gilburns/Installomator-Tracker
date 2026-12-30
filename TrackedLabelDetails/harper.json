@@ -96,5 +96,16 @@
     "name": "Harper",
     "timeStamp": "2026-12-08T00:51:46Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.5.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/Automattic/harper/releases/download/v3.5.0/Harper_3.5.0_universal.dmg",
+    "expectedTeamID": "PZYM8XX95Q",
+    "label": "harper",
+    "name": "Harper",
+    "timeStamp": "2026-12-30T00:46:58Z",
+    "type": "dmg"
   }
 ]
