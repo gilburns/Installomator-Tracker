@@ -142,5 +142,21 @@
     "name": "FireCut for Premiere Pro",
     "timeStamp": "2026-12-09T10:33:29Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.2.44",
+    "blockingProcesses": [
+      "Adobe Premiere Pro 2024",
+      "Adobe Premiere Pro 2025",
+      "Adobe Premiere Pro 2026",
+      "Adobe Premiere Pro 2027"
+    ],
+    "downloadURL": "https://pp-dl.firecut.ai/FireCut_PP_Dist/FireCut_v1.2.44.pkg",
+    "expectedTeamID": "7ASRSVAEMS",
+    "label": "firecutforpremierepro",
+    "name": "FireCut for Premiere Pro",
+    "timeStamp": "2026-12-30T06:34:57Z",
+    "type": "pkg"
   }
 ]
