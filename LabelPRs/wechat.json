@@ -12,15 +12,20 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-27T01:43:39Z",
-      "updatedAt": "2026-12-30T00:29:41Z",
+      "updatedAt": "2026-12-30T22:46:40Z",
       "baseBranch": "main",
       "headBranch": "wechat-version-key",
       "headRepository": "turquoise-turtle/Installomator",
       "prLabels": [
         "application"
       ],
-      "reviewDecision": "REVIEW_REQUIRED",
+      "reviewDecision": "APPROVED",
       "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-30T22:49:37Z"
+        },
         {
           "reviewer": "gilburns",
           "state": "APPROVED",
