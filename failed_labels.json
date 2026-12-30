@@ -305,6 +305,11 @@
       "lastSeen": "2026-12-30T07:28:15Z",
       "reason": "label does not set appNewVersion"
     },
+    "finalcutprocontent": {
+      "firstSeen": "2026-12-30T08:30:17Z",
+      "lastSeen": "2026-12-30T08:30:17Z",
+      "reason": "missing downloadURL"
+    },
     "fontagent10": {
       "firstSeen": "2026-12-15T02:38:33Z",
       "lastSeen": "2026-12-30T07:28:46Z",
