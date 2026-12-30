@@ -317,5 +317,16 @@
     "name": "Second Display",
     "timeStamp": "2026-12-30T16:42:28Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.4.493",
+    "blockingProcesses": [],
+    "downloadURL": "https://storage.googleapis.com/seconddisplay-downloads/updates/SecondDisplay-1.4.493.dmg",
+    "expectedTeamID": "Z26LH56G3H",
+    "label": "seconddisplay",
+    "name": "Second Display",
+    "timeStamp": "2026-12-30T22:41:03Z",
+    "type": "dmg"
   }
 ]

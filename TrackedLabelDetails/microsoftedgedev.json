@@ -262,5 +262,16 @@
     "name": "Microsoft Edge Dev",
     "timeStamp": "2026-12-16T18:04:56Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "161.0.4469.28",
+    "blockingProcesses": [],
+    "downloadURL": "https://msedge.sf.dl.delivery.mp.microsoft.com/filestreamingservice/files/d1b0dc2c-e593-424c-9cd4-b11a90127441/MicrosoftEdgeDev-161.0.4469.28.pkg",
+    "expectedTeamID": "UBF8T346G9",
+    "label": "microsoftedgedev",
+    "name": "Microsoft Edge Dev",
+    "timeStamp": "2026-12-30T22:35:28Z",
+    "type": "pkg"
   }
 ]
