@@ -130,6 +130,11 @@
       "lastSeen": "2026-12-30T07:19:41Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blackmagiccameras": {
+      "firstSeen": "2026-12-30T10:17:52Z",
+      "lastSeen": "2026-12-30T10:17:52Z",
+      "reason": "missing appNewVersion"
+    },
     "blender": {
       "firstSeen": "2026-12-29T22:17:52Z",
       "lastSeen": "2026-12-30T07:20:31Z",
