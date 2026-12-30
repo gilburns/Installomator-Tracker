@@ -108,5 +108,16 @@
     "name": "MACE",
     "timeStamp": "2026-10-23T18:21:01Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "1.3.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/MACE-App/MACE/releases/download/v1.3.0/M.A.C.E.V1.3.0.dmg",
+    "expectedTeamID": "7U624389H9",
+    "label": "mace",
+    "name": "MACE",
+    "timeStamp": "2026-12-30T14:34:17Z",
+    "type": "dmg"
   }
 ]
