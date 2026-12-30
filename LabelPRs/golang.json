@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-27T00:36:33Z",
-      "updatedAt": "2026-12-27T00:36:33Z",
+      "updatedAt": "2026-12-30T00:33:50Z",
       "baseBranch": "main",
       "headBranch": "golang-intel-url",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-30T00:33:40Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",

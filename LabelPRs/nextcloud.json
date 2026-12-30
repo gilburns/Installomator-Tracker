@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-27T15:11:32Z",
-      "updatedAt": "2026-12-27T15:11:32Z",
+      "updatedAt": "2026-12-30T00:24:59Z",
       "baseBranch": "main",
       "headBranch": "nextcloud-archivename",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-30T00:24:49Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",

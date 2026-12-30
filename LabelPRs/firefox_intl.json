@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-27T12:49:54Z",
-      "updatedAt": "2026-12-27T12:49:54Z",
+      "updatedAt": "2026-12-30T00:47:27Z",
       "baseBranch": "main",
       "headBranch": "firefox_intl-language",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-30T00:47:17Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",

@@ -12,13 +12,21 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-27T13:00:43Z",
-      "updatedAt": "2026-12-27T13:00:43Z",
+      "updatedAt": "2026-12-30T00:20:34Z",
       "baseBranch": "main",
       "headBranch": "npssanta-drop-packageid",
       "headRepository": "turquoise-turtle/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
+      "reviews": [
+        {
+          "reviewer": "gilburns",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-30T00:20:24Z"
+        }
+      ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
