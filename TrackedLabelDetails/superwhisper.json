@@ -83,11 +83,22 @@
     "appName": "",
     "appNewVersion": "3.2.2",
     "blockingProcesses": [],
-    "downloadURL": "https://builds.superwhisper.com/latest/superwhisper.dmg",
     "expectedTeamID": "XDP69BYUP9",
     "label": "superwhisper",
     "name": "superwhisper",
     "timeStamp": "2026-11-09T20:40:26Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "3.9.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://builds.superwhisper.com/latest/superwhisper.dmg",
+    "downloadURLi386": "https://builds.superwhisper.com/latest/superwhisper-intel.dmg",
+    "expectedTeamID": "XDP69BYUP9",
+    "label": "superwhisper",
+    "name": "superwhisper",
+    "timeStamp": "2026-12-31T21:40:34Z",
     "type": "dmg"
   }
 ]
