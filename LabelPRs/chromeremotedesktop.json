@@ -1,0 +1,41 @@
+{
+  "label": "chromeremotedesktop",
+  "labelFile": "fragments/labels/chromeremotedesktop.sh",
+  "pullRequests": [
+    {
+      "number": 3869,
+      "title": "Update chromeremotedesktop.sh",
+      "url": "https://github.com/Installomator/Installomator/pull/3869",
+      "author": {
+        "login": "gilburns",
+        "url": "https://github.com/gilburns"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-31T21:33:59Z",
+      "updatedAt": "2026-12-31T21:34:08Z",
+      "baseBranch": "main",
+      "headBranch": "FixChromeremotedesktop",
+      "headRepository": "gilburns/Installomator",
+      "prLabels": [
+        "application"
+      ],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "UNKNOWN",
+      "checksState": "SUCCESS",
+      "headCommit": "a9f49530d2edca1853d8198dc5b0e094847f2370",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 4,
+        "deletions": 3
+      },
+      "labelsInPR": [
+        "chromeremotedesktop"
+      ]
+    }
+  ]
+}

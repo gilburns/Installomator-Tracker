@@ -12,15 +12,20 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-27T16:14:25Z",
-      "updatedAt": "2026-12-30T00:08:55Z",
+      "updatedAt": "2026-12-31T21:27:48Z",
       "baseBranch": "main",
       "headBranch": "epicgameslauncher-no-jq",
       "headRepository": "turquoise-turtle/Installomator",
       "prLabels": [
         "application"
       ],
-      "reviewDecision": "REVIEW_REQUIRED",
+      "reviewDecision": "CHANGES_REQUESTED",
       "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "CHANGES_REQUESTED",
+          "submittedAt": "2026-12-31T21:27:48Z"
+        },
         {
           "reviewer": "gilburns",
           "state": "APPROVED",

@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-27T16:41:07Z",
-      "updatedAt": "2026-12-29T03:53:34Z",
+      "updatedAt": "2026-12-31T21:42:25Z",
       "baseBranch": "main",
       "headBranch": "firefox_da-ampersand-url",
       "headRepository": "turquoise-turtle/Installomator",
@@ -27,7 +27,9 @@
           "submittedAt": "2026-12-29T03:53:23Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "c22dc39e0f89ff9f06b501c5bd2b064a23b19e6e",
