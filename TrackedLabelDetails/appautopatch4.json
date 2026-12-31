@@ -492,5 +492,18 @@
     "name": "App Auto-Patch",
     "timeStamp": "2026-12-17T06:24:50Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "166",
+    "blockingProcesses": [
+      "NONE"
+    ],
+    "downloadURL": "https://downloads.appautopatch.app/AppAutoPatch-4.1.2-166.pkg",
+    "expectedTeamID": "VRP7YQ5V7J",
+    "label": "appautopatch4",
+    "name": "App Auto-Patch",
+    "timeStamp": "2026-12-31T00:34:01Z",
+    "type": "pkg"
   }
 ]
