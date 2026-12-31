@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-27T15:55:32Z",
-      "updatedAt": "2026-12-30T00:14:37Z",
+      "updatedAt": "2026-12-31T19:25:26Z",
       "baseBranch": "main",
       "headBranch": "davinciresolvestudio-header-lines",
       "headRepository": "turquoise-turtle/Installomator",
@@ -27,7 +27,9 @@
           "submittedAt": "2026-12-30T00:14:26Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "61808e5cf27c502e12be420fcaa1cf4e742ecc21",
