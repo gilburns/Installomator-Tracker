@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-28T00:44:33Z",
-      "updatedAt": "2026-12-29T03:59:08Z",
+      "updatedAt": "2026-12-31T18:27:27Z",
       "baseBranch": "main",
       "headBranch": "splashtopbusiness-range-lookup",
       "headRepository": "turquoise-turtle/Installomator",
@@ -32,7 +32,7 @@
       "checksState": "SUCCESS",
       "headCommit": "cb2011fa061f784a10b82048cbf259f7c3612554",
       "commitCount": 1,
-      "commentCount": 0,
+      "commentCount": 2,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",

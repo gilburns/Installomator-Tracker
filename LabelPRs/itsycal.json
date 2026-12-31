@@ -12,15 +12,20 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-27T14:57:38Z",
-      "updatedAt": "2026-12-30T00:23:59Z",
+      "updatedAt": "2026-12-31T18:46:21Z",
       "baseBranch": "main",
       "headBranch": "itsycal-macos-version",
       "headRepository": "turquoise-turtle/Installomator",
       "prLabels": [
         "application"
       ],
-      "reviewDecision": "REVIEW_REQUIRED",
+      "reviewDecision": "CHANGES_REQUESTED",
       "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "CHANGES_REQUESTED",
+          "submittedAt": "2026-12-31T18:46:21Z"
+        },
         {
           "reviewer": "gilburns",
           "state": "APPROVED",
