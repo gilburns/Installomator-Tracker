@@ -9,5 +9,16 @@
     "name": "Label LIVE",
     "timeStamp": "2026-12-03T03:47:13Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.15.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://s3.amazonaws.com/labellive.semireg.com/Label-LIVE-4.15.0.dmg",
+    "expectedTeamID": "7NB4X9P2DR",
+    "label": "labellive",
+    "name": "Label LIVE",
+    "timeStamp": "2026-12-31T04:36:15Z",
+    "type": "dmg"
   }
 ]
