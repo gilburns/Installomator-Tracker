@@ -130,6 +130,11 @@
       "lastSeen": "2026-12-31T05:19:15Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blackmagicvideohub": {
+      "firstSeen": "2026-12-31T08:22:25Z",
+      "lastSeen": "2026-12-31T08:22:25Z",
+      "reason": "missing appNewVersion"
+    },
     "blender": {
       "firstSeen": "2026-12-31T06:27:45Z",
       "lastSeen": "2026-12-31T06:27:45Z",
@@ -494,6 +499,11 @@
       "firstSeen": "2026-11-26T22:35:50Z",
       "lastSeen": "2026-12-31T05:35:49Z",
       "reason": "label does not set appNewVersion"
+    },
+    "mdmwatchdog": {
+      "firstSeen": "2026-12-31T08:37:18Z",
+      "lastSeen": "2026-12-31T08:37:18Z",
+      "reason": "missing appNewVersion"
     },
     "meistertask": {
       "firstSeen": "2026-11-26T22:36:21Z",
