@@ -1,0 +1,41 @@
+{
+  "label": "figma",
+  "labelFile": "fragments/labels/figma.sh",
+  "pullRequests": [
+    {
+      "number": 3870,
+      "title": "Update figma.sh",
+      "url": "https://github.com/Installomator/Installomator/pull/3870",
+      "author": {
+        "login": "gilburns",
+        "url": "https://github.com/gilburns"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-31T22:36:46Z",
+      "updatedAt": "2026-12-31T22:36:56Z",
+      "baseBranch": "main",
+      "headBranch": "UpdateFigma",
+      "headRepository": "gilburns/Installomator",
+      "prLabels": [
+        "application"
+      ],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "UNKNOWN",
+      "checksState": "SUCCESS",
+      "headCommit": "fad77e45911e1ca212fa708b519561888812d6cb",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 4,
+        "deletions": 3
+      },
+      "labelsInPR": [
+        "figma"
+      ]
+    }
+  ]
+}

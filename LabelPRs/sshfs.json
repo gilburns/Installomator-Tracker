@@ -12,14 +12,19 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-28T18:34:55Z",
-      "updatedAt": "2026-12-28T18:34:56Z",
+      "updatedAt": "2026-12-31T22:47:10Z",
       "baseBranch": "main",
       "headBranch": "sshfs-team-id",
       "headRepository": "abhinavagarwal07/Installomator",
-      "prLabels": [],
+      "prLabels": [
+        "application"
+      ],
       "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "gilburns",
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "dd45fc072718c718ea5f9fa84c710bb55723cd4b",
