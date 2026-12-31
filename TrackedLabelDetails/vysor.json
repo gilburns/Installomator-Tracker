@@ -31,5 +31,16 @@
     "name": "Vysor",
     "timeStamp": "2026-11-25T08:50:38Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "6.0.24",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/koush/vysor.io/releases/download/v6.0.24/Vysor-darwin-arm64-6.0.24.zip",
+    "expectedTeamID": "XT4C9EJNUG",
+    "label": "vysor",
+    "name": "Vysor",
+    "timeStamp": "2026-12-31T23:44:08Z",
+    "type": "zip"
   }
 ]

@@ -70,6 +70,7 @@
     "appNewVersion": "1.5.5",
     "blockingProcesses": [],
     "downloadURL": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-aarch64.dmg",
+    "downloadURLi386": "https://github.com/rustdesk/rustdesk/releases/download/1.5.5/rustdesk-1.5.5-x86_64.dmg",
     "expectedTeamID": "HZF9JMC8YN",
     "label": "rustdesk",
     "name": "RustDesk",
