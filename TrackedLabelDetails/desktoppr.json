@@ -5,11 +5,23 @@
     "blockingProcesses": [
       "NONE"
     ],
-    "downloadURL": "https://github.com/scriptingosx/desktoppr/releases/download/v0.5/desktoppr-0.5-218.pkg",
     "expectedTeamID": "JME5BW3F3R",
     "label": "desktoppr",
     "name": "desktoppr",
     "timeStamp": "2026-07-03T15:44:04Z",
+    "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.5-218",
+    "blockingProcesses": [
+      "NONE"
+    ],
+    "downloadURL": "https://github.com/scriptingosx/desktoppr/releases/download/v0.5/desktoppr-0.5-218.pkg",
+    "expectedTeamID": "JME5BW3F3R",
+    "label": "desktoppr",
+    "name": "desktoppr",
+    "timeStamp": "2026-12-31T22:22:46Z",
     "type": "pkg"
   }
 ]

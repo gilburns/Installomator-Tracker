@@ -27,12 +27,22 @@
     "appName": "",
     "appNewVersion": "4.6.31",
     "blockingProcesses": [],
+    "expectedTeamID": "2YJ64GUAVW",
+    "label": "jupyterlab",
+    "name": "JupyterLab",
+    "timeStamp": "2026-08-26T18:52:32Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.6.3-1",
+    "blockingProcesses": [],
     "downloadURL": "https://github.com/jupyterlab/jupyterlab-desktop/releases/download/v4.6.3-1/JupyterLab-Setup-macOS-arm64.dmg",
     "downloadURLi386": "https://github.com/jupyterlab/jupyterlab-desktop/releases/download/v4.6.3-1/JupyterLab-Setup-macOS-x64.dmg",
     "expectedTeamID": "2YJ64GUAVW",
     "label": "jupyterlab",
     "name": "JupyterLab",
-    "timeStamp": "2026-08-26T18:52:32Z",
+    "timeStamp": "2026-12-31T22:30:47Z",
     "type": "dmg"
   }
 ]
