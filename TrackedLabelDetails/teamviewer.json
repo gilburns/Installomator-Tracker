@@ -19,5 +19,16 @@
     "name": "TeamViewer",
     "timeStamp": "2026-10-28T06:41:35Z",
     "type": "pkgInDmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "15.85.6",
+    "blockingProcesses": [],
+    "downloadURL": "https://dl.teamviewer.com/download/version_15x/update/15.85.6/TeamViewer.pkg",
+    "expectedTeamID": "H7UGFBUGV6",
+    "label": "teamviewer",
+    "name": "TeamViewer",
+    "timeStamp": "2026-12-31T18:46:57Z",
+    "type": "pkg"
   }
 ]
