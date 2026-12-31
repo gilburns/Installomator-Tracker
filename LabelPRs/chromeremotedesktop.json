@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-31T21:33:59Z",
-      "updatedAt": "2026-12-31T21:34:08Z",
+      "updatedAt": "2026-12-31T23:01:18Z",
       "baseBranch": "main",
       "headBranch": "FixChromeremotedesktop",
       "headRepository": "gilburns/Installomator",
@@ -20,9 +20,17 @@
         "application"
       ],
       "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [],
-      "mergeable": "UNKNOWN",
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "APPROVED",
+          "submittedAt": "2026-12-31T23:01:18Z"
+        }
+      ],
+      "requestedReviewers": [
+        "acodega"
+      ],
+      "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "a9f49530d2edca1853d8198dc5b0e094847f2370",
       "commitCount": 1,

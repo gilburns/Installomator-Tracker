@@ -12,19 +12,29 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-30T04:46:47Z",
-      "updatedAt": "2026-12-30T04:46:47Z",
+      "updatedAt": "2026-12-31T23:10:44Z",
       "baseBranch": "main",
       "headBranch": "add-tailrove",
       "headRepository": "mriverodorta/Installomator",
-      "prLabels": [],
-      "reviewDecision": "REVIEW_REQUIRED",
-      "reviews": [],
-      "requestedReviewers": [],
+      "prLabels": [
+        "application"
+      ],
+      "reviewDecision": "CHANGES_REQUESTED",
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "CHANGES_REQUESTED",
+          "submittedAt": "2026-12-31T22:58:57Z"
+        }
+      ],
+      "requestedReviewers": [
+        "gilburns"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "aa8b83fa0d8f621be6780eddf794302e946ca093",
-      "commitCount": 1,
-      "commentCount": 0,
+      "headCommit": "006d28f6b27627d63800b0833a96ae39302ce1f1",
+      "commitCount": 2,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "ADDED",
