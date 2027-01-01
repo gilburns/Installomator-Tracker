@@ -650,6 +650,11 @@
       "lastSeen": "2027-01-01T04:38:37Z",
       "reason": "label does not set appNewVersion"
     },
+    "omnissahorizonclient": {
+      "firstSeen": "2027-01-01T05:37:50Z",
+      "lastSeen": "2027-01-01T05:37:50Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "onionshare": {
       "firstSeen": "2026-11-26T22:38:36Z",
       "lastSeen": "2027-01-01T04:38:50Z",
@@ -888,6 +893,11 @@
     "teamviewerqscustom": {
       "firstSeen": "2026-11-26T22:44:44Z",
       "lastSeen": "2027-01-01T04:45:10Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
+    "tesseraremote": {
+      "firstSeen": "2027-01-01T05:44:02Z",
+      "lastSeen": "2027-01-01T05:44:02Z",
       "reason": "missing appNewVersion and downloadURL"
     },
     "thunderbird_intl": {
