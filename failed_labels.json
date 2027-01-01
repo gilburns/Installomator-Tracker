@@ -375,6 +375,11 @@
       "lastSeen": "2027-01-01T18:31:45Z",
       "reason": "missing appNewVersion"
     },
+    "huddly": {
+      "firstSeen": "2027-01-01T19:27:28Z",
+      "lastSeen": "2027-01-01T19:27:28Z",
+      "reason": "missing appNewVersion"
+    },
     "i1Profiler": {
       "firstSeen": "2026-11-26T22:31:23Z",
       "lastSeen": "2027-01-01T18:31:57Z",
@@ -405,9 +410,24 @@
       "lastSeen": "2027-01-01T18:32:47Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "jamfblueshift": {
+      "firstSeen": "2027-01-01T19:28:20Z",
+      "lastSeen": "2027-01-01T19:28:20Z",
+      "reason": "missing appNewVersion"
+    },
     "jamfcli": {
       "firstSeen": "2026-12-31T18:33:55Z",
       "lastSeen": "2027-01-01T18:32:53Z",
+      "reason": "missing appNewVersion"
+    },
+    "jamfpssoutility": {
+      "firstSeen": "2027-01-01T19:28:29Z",
+      "lastSeen": "2027-01-01T19:28:29Z",
+      "reason": "missing appNewVersion"
+    },
+    "jamfsetupchecklist": {
+      "firstSeen": "2027-01-01T19:28:32Z",
+      "lastSeen": "2027-01-01T19:28:32Z",
       "reason": "missing appNewVersion"
     },
     "jdk20": {
