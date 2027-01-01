@@ -4,7 +4,7 @@
   "pullRequests": [
     {
       "number": 3821,
-      "title": "thunderbird_intl: fix the version lookup and language detection",
+      "title": "thunderbirdintl: fix the version lookup and language detection",
       "url": "https://github.com/Installomator/Installomator/pull/3821",
       "author": {
         "login": "turquoise-turtle",
@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-27T11:55:39Z",
-      "updatedAt": "2026-12-30T22:56:57Z",
+      "updatedAt": "2027-01-01T23:30:39Z",
       "baseBranch": "main",
       "headBranch": "thunderbird_intl-location-case",
       "headRepository": "turquoise-turtle/Installomator",
@@ -25,27 +25,23 @@
           "reviewer": "uurazzle",
           "state": "CHANGES_REQUESTED",
           "submittedAt": "2026-12-30T22:54:37Z"
-        },
-        {
-          "reviewer": "gilburns",
-          "state": "APPROVED",
-          "submittedAt": "2026-12-30T00:37:05Z"
         }
       ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "1c4ff4cf7ea82d2f4957333483e387dec5cf5258",
-      "commitCount": 3,
-      "commentCount": 0,
-      "changedFileCount": 1,
+      "headCommit": "ceac6cfa8bc0f6095dddf63309c2095c73624c70",
+      "commitCount": 4,
+      "commentCount": 1,
+      "changedFileCount": 2,
       "labelChange": {
-        "changeType": "MODIFIED",
-        "additions": 22,
-        "deletions": 12
+        "changeType": "DELETED",
+        "additions": 0,
+        "deletions": 25
       },
       "labelsInPR": [
-        "thunderbird_intl"
+        "thunderbird_intl",
+        "thunderbirdintl"
       ]
     }
   ]

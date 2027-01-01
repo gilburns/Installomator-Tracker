@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-27T16:41:07Z",
-      "updatedAt": "2026-12-31T21:50:48Z",
+      "updatedAt": "2027-01-01T23:37:51Z",
       "baseBranch": "main",
       "headBranch": "firefox_da-ampersand-url",
       "headRepository": "turquoise-turtle/Installomator",
@@ -25,27 +25,23 @@
           "reviewer": "uurazzle",
           "state": "CHANGES_REQUESTED",
           "submittedAt": "2026-12-31T21:50:48Z"
-        },
-        {
-          "reviewer": "gilburns",
-          "state": "APPROVED",
-          "submittedAt": "2026-12-29T03:53:23Z"
         }
       ],
       "requestedReviewers": [],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "c22dc39e0f89ff9f06b501c5bd2b064a23b19e6e",
-      "commitCount": 1,
-      "commentCount": 0,
-      "changedFileCount": 1,
+      "headCommit": "cdd270ae88a2f37c042cbb141007be8353878ef1",
+      "commitCount": 2,
+      "commentCount": 1,
+      "changedFileCount": 2,
       "labelChange": {
-        "changeType": "MODIFIED",
-        "additions": 1,
-        "deletions": 1
+        "changeType": "DELETED",
+        "additions": 0,
+        "deletions": 10
       },
       "labelsInPR": [
-        "firefox_da"
+        "firefox_da",
+        "firefoxda"
       ]
     }
   ]

@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-27T12:25:39Z",
-      "updatedAt": "2026-12-30T23:01:04Z",
+      "updatedAt": "2027-01-01T23:34:56Z",
       "baseBranch": "main",
       "headBranch": "firefoxpkg_intl-language",
       "headRepository": "turquoise-turtle/Installomator",
@@ -25,11 +25,6 @@
           "reviewer": "uurazzle",
           "state": "CHANGES_REQUESTED",
           "submittedAt": "2026-12-30T23:01:04Z"
-        },
-        {
-          "reviewer": "gilburns",
-          "state": "APPROVED",
-          "submittedAt": "2026-12-30T00:48:16Z"
         }
       ],
       "requestedReviewers": [
@@ -37,17 +32,18 @@
       ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "756349af102455ffd08ed4335c36517ce695c8bf",
-      "commitCount": 1,
-      "commentCount": 0,
-      "changedFileCount": 1,
+      "headCommit": "3d1024aedf6d5eb996fb3f8b94a7366761700aff",
+      "commitCount": 2,
+      "commentCount": 1,
+      "changedFileCount": 2,
       "labelChange": {
-        "changeType": "MODIFIED",
-        "additions": 24,
-        "deletions": 13
+        "changeType": "DELETED",
+        "additions": 0,
+        "deletions": 28
       },
       "labelsInPR": [
-        "firefoxpkg_intl"
+        "firefoxpkg_intl",
+        "firefoxpkgintl"
       ]
     }
   ]

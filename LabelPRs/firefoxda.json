@@ -1,0 +1,48 @@
+{
+  "label": "firefoxda",
+  "labelFile": "fragments/labels/firefoxda.sh",
+  "pullRequests": [
+    {
+      "number": 3840,
+      "title": "firefox_da: use plain ampersands in downloadURL",
+      "url": "https://github.com/Installomator/Installomator/pull/3840",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2026-12-27T16:41:07Z",
+      "updatedAt": "2027-01-01T23:37:51Z",
+      "baseBranch": "main",
+      "headBranch": "firefox_da-ampersand-url",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [
+        "application"
+      ],
+      "reviewDecision": "CHANGES_REQUESTED",
+      "reviews": [
+        {
+          "reviewer": "uurazzle",
+          "state": "CHANGES_REQUESTED",
+          "submittedAt": "2026-12-31T21:50:48Z"
+        }
+      ],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "cdd270ae88a2f37c042cbb141007be8353878ef1",
+      "commitCount": 2,
+      "commentCount": 1,
+      "changedFileCount": 2,
+      "labelChange": {
+        "changeType": "ADDED",
+        "additions": 11,
+        "deletions": 0
+      },
+      "labelsInPR": [
+        "firefox_da",
+        "firefoxda"
+      ]
+    }
+  ]
+}
