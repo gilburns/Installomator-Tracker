@@ -1,0 +1,14 @@
+[
+  {
+    "appName": "",
+    "appNewVersion": "3.0.534",
+    "blockingProcesses": [],
+    "downloadURL": "https://releases.tldv.io/tldv-3.0.534-arm64.dmg",
+    "downloadURLi386": "https://releases.tldv.io/tldv-3.0.534.dmg",
+    "expectedTeamID": "WDASY37SGG",
+    "label": "tldv",
+    "name": "tldv",
+    "timeStamp": "2027-01-01T22:43:13Z",
+    "type": "dmg"
+  }
+]
