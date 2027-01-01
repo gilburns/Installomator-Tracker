@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-30T04:46:47Z",
-      "updatedAt": "2026-12-31T23:10:44Z",
+      "updatedAt": "2027-01-01T18:14:15Z",
       "baseBranch": "main",
       "headBranch": "add-tailrove",
       "headRepository": "mriverodorta/Installomator",
@@ -34,7 +34,7 @@
       "checksState": "SUCCESS",
       "headCommit": "006d28f6b27627d63800b0833a96ae39302ce1f1",
       "commitCount": 2,
-      "commentCount": 1,
+      "commentCount": 2,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "ADDED",

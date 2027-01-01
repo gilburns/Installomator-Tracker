@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-25T22:57:02Z",
-      "updatedAt": "2026-12-30T22:24:42Z",
+      "updatedAt": "2027-01-01T18:37:53Z",
       "baseBranch": "main",
       "headBranch": "feat/tldv-label",
       "headRepository": "beliven-valentino-cossar/Installomator",
@@ -32,13 +32,13 @@
       ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
-      "headCommit": "a42c78247da30d49d5eef26110dc2a4959a76a26",
-      "commitCount": 1,
-      "commentCount": 0,
+      "headCommit": "45941fea1a46c5d0b24191c3e5413eb7fedf232a",
+      "commitCount": 2,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "ADDED",
-        "additions": 11,
+        "additions": 12,
         "deletions": 0
       },
       "labelsInPR": [
