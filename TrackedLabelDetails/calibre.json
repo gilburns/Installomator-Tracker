@@ -114,5 +114,16 @@
     "name": "calibre",
     "timeStamp": "2026-12-18T05:18:38Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "9.22.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://download.calibre-ebook.com/9.22.0/calibre-9.22.0.dmg",
+    "expectedTeamID": "NTY7FVCEKP",
+    "label": "calibre",
+    "name": "calibre",
+    "timeStamp": "2027-01-01T08:22:46Z",
+    "type": "dmg"
   }
 ]
