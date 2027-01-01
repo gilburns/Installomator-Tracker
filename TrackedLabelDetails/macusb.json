@@ -20,5 +20,16 @@
     "name": "macUSB",
     "timeStamp": "2026-10-26T06:32:12Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.7",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/Kruszoneq/macUSB/releases/download/v2.7/macUSB.2.7.dmg",
+    "expectedTeamID": "27NC66L8P2",
+    "label": "macusb",
+    "name": "macUSB",
+    "timeStamp": "2027-01-01T10:32:49Z",
+    "type": "dmg"
   }
 ]

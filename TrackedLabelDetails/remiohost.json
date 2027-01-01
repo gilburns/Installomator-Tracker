@@ -42,5 +42,16 @@
     "name": "Remio Host",
     "timeStamp": "2026-12-29T10:40:31Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.3.3",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/remioapp/releases/releases/download/v4.3.3/Remio-Host-4.3.3-mac.pkg",
+    "expectedTeamID": "7LK5U3KGAC",
+    "label": "remiohost",
+    "name": "Remio Host",
+    "timeStamp": "2027-01-01T10:37:58Z",
+    "type": "pkg"
   }
 ]
