@@ -1015,6 +1015,11 @@
       "lastSeen": "2026-12-31T23:44:19Z",
       "reason": "label does not set appNewVersion"
     },
+    "wechat": {
+      "firstSeen": "2027-01-01T02:49:37Z",
+      "lastSeen": "2027-01-01T02:49:37Z",
+      "reason": "missing appNewVersion"
+    },
     "weprint": {
       "firstSeen": "2026-11-26T22:48:49Z",
       "lastSeen": "2026-12-31T23:44:28Z",
