@@ -305,6 +305,11 @@
       "lastSeen": "2026-12-31T23:25:41Z",
       "reason": "invalid appNewVersion"
     },
+    "gentilhomme": {
+      "firstSeen": "2027-01-01T00:48:53Z",
+      "lastSeen": "2027-01-01T00:48:53Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "googlejapaneseinput": {
       "firstSeen": "2026-11-26T22:30:28Z",
       "lastSeen": "2026-12-31T23:26:25Z",

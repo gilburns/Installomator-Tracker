@@ -185,5 +185,16 @@
     "name": "AltTab",
     "timeStamp": "2026-12-15T09:22:51Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "11.13.0",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/lwouis/alt-tab-macos/releases/download/v11.13.0/AltTab-11.13.0.zip",
+    "expectedTeamID": "QXD7GW8FHY",
+    "label": "alttab",
+    "name": "AltTab",
+    "timeStamp": "2027-01-01T00:37:57Z",
+    "type": "zip"
   }
 ]
