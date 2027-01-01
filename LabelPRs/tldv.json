@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-25T22:57:02Z",
-      "updatedAt": "2027-01-01T18:37:53Z",
+      "updatedAt": "2027-01-01T19:00:34Z",
       "baseBranch": "main",
       "headBranch": "feat/tldv-label",
       "headRepository": "beliven-valentino-cossar/Installomator",
@@ -22,13 +22,18 @@
       "reviewDecision": "CHANGES_REQUESTED",
       "reviews": [
         {
+          "reviewer": "uurazzle",
+          "state": "APPROVED",
+          "submittedAt": "2027-01-01T19:00:34Z"
+        },
+        {
           "reviewer": "gilburns",
           "state": "CHANGES_REQUESTED",
           "submittedAt": "2026-12-30T02:14:58Z"
         }
       ],
       "requestedReviewers": [
-        "uurazzle"
+        "gilburns"
       ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
