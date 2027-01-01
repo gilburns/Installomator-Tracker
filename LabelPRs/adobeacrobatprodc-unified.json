@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-23T23:10:39Z",
-      "updatedAt": "2026-12-26T18:12:55Z",
+      "updatedAt": "2027-01-01T21:57:34Z",
       "baseBranch": "main",
       "headBranch": "adobeacrobatprodc-unified",
       "headRepository": "klou/Installomator",
@@ -21,7 +21,10 @@
       ],
       "reviewDecision": "REVIEW_REQUIRED",
       "reviews": [],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "gilburns",
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "00f23a2762c82c63d9c8da752893ceef602260c8",
