@@ -42,5 +42,16 @@
     "name": "Box",
     "timeStamp": "2026-11-20T23:17:51Z",
     "type": "pkg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "2.56.271",
+    "blockingProcesses": [],
+    "downloadURL": "https://e3.boxcdn.net/desktop/releases/mac/BoxDrive-2.56.271.pkg",
+    "expectedTeamID": "M683GB7CPW",
+    "label": "boxdrive",
+    "name": "Box",
+    "timeStamp": "2027-01-01T21:17:24Z",
+    "type": "pkg"
   }
 ]
