@@ -64,5 +64,16 @@
     "name": "coconutBattery",
     "timeStamp": "2026-12-12T13:23:23Z",
     "type": "zip"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "4.5.1",
+    "blockingProcesses": [],
+    "downloadURL": "https://www.coconut-flavour.com/downloads/coconutBattery_451_531.zip",
+    "expectedTeamID": "R5SC3K86L5",
+    "label": "coconutbattery",
+    "name": "coconutBattery",
+    "timeStamp": "2027-01-01T13:20:51Z",
+    "type": "zip"
   }
 ]
