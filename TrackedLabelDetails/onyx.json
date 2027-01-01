@@ -56,11 +56,21 @@
     "appName": "",
     "appNewVersion": "5.1.4",
     "blockingProcesses": [],
-    "downloadURL": "https://www.titanium-software.fr/download/27/OnyX.dmg",
     "expectedTeamID": "T49MRBL8UL",
     "label": "onyx",
     "name": "OnyX",
     "timeStamp": "2026-12-16T13:53:10Z",
+    "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "5.1.5",
+    "blockingProcesses": [],
+    "downloadURL": "https://www.titanium-software.fr/download/27/OnyX.dmg",
+    "expectedTeamID": "T49MRBL8UL",
+    "label": "onyx",
+    "name": "OnyX",
+    "timeStamp": "2027-01-01T04:38:53Z",
     "type": "dmg"
   }
 ]
