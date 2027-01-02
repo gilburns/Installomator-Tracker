@@ -125,6 +125,11 @@
       "lastSeen": "2027-01-01T22:16:43Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blender": {
+      "firstSeen": "2027-01-02T01:18:13Z",
+      "lastSeen": "2027-01-02T01:18:13Z",
+      "reason": "missing appNewVersion"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2027-01-01T22:17:42Z",
@@ -198,6 +203,11 @@
     "determinate": {
       "firstSeen": "2026-11-26T22:24:04Z",
       "lastSeen": "2027-01-01T22:22:28Z",
+      "reason": "invalid downloadURL"
+    },
+    "displaylinkmanager": {
+      "firstSeen": "2027-01-02T01:23:26Z",
+      "lastSeen": "2027-01-02T01:23:26Z",
       "reason": "invalid downloadURL"
     },
     "doctolib": {
