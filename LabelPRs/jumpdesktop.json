@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-14T01:40:13Z",
-      "updatedAt": "2026-11-16T15:22:55Z",
+      "updatedAt": "2027-01-02T06:28:35Z",
       "baseBranch": "main",
       "headBranch": "FixJumpdesktop",
       "headRepository": "gilburns/Installomator",
@@ -34,7 +34,7 @@
       "checksState": "SUCCESS",
       "headCommit": "a3ce50fbeea82db8d0c1d15d53efbae1af2c300b",
       "commitCount": 1,
-      "commentCount": 0,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",

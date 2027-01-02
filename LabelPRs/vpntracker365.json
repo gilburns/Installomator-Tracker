@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-11-15T23:14:17Z",
-      "updatedAt": "2026-11-16T19:42:16Z",
+      "updatedAt": "2027-01-02T06:14:38Z",
       "baseBranch": "main",
       "headBranch": "UpdateVpntracker365",
       "headRepository": "gilburns/Installomator",
@@ -34,7 +34,7 @@
       "checksState": "SUCCESS",
       "headCommit": "cab4d12fa7abef98729095afa410517c2bd24c8c",
       "commitCount": 1,
-      "commentCount": 0,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
