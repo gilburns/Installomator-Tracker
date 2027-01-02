@@ -395,6 +395,11 @@
       "lastSeen": "2027-01-02T13:27:31Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "instantview": {
+      "firstSeen": "2027-01-02T14:27:55Z",
+      "lastSeen": "2027-01-02T14:27:55Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "ipvisionconnect": {
       "firstSeen": "2026-11-26T22:32:01Z",
       "lastSeen": "2027-01-02T13:27:51Z",
