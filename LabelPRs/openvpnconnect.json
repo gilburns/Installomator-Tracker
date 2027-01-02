@@ -1,0 +1,41 @@
+{
+  "label": "openvpnconnect",
+  "labelFile": "fragments/labels/openvpnconnect.sh",
+  "pullRequests": [
+    {
+      "number": 3875,
+      "title": "Disable openvpnconnect.sh",
+      "url": "https://github.com/Installomator/Installomator/pull/3875",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2027-01-02T11:20:43Z",
+      "updatedAt": "2027-01-02T11:20:43Z",
+      "baseBranch": "main",
+      "headBranch": "openvpnconnect-disable",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "7c2007278944b48bb01be7631ad9c984dd10451b",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "DISABLED",
+        "additions": 0,
+        "deletions": 0,
+        "path": "fragments/disabled/openvpnconnect.sh",
+        "previousPath": "fragments/labels/openvpnconnect.sh"
+      },
+      "labelsInPR": [
+        "openvpnconnect"
+      ]
+    }
+  ]
+}
