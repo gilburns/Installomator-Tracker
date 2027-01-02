@@ -1,0 +1,39 @@
+{
+  "label": "nordvpn",
+  "labelFile": "fragments/labels/nordvpn.sh",
+  "pullRequests": [
+    {
+      "number": 3876,
+      "title": "nordvpn: remove packageID and the default versionKey line",
+      "url": "https://github.com/Installomator/Installomator/pull/3876",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2027-01-02T12:46:03Z",
+      "updatedAt": "2027-01-02T12:46:03Z",
+      "baseBranch": "main",
+      "headBranch": "nordvpn-default-versionkey",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "f7415c485e2ee96b809d8485f36d2d09d4dc3809",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 1,
+        "deletions": 3
+      },
+      "labelsInPR": [
+        "nordvpn"
+      ]
+    }
+  ]
+}
