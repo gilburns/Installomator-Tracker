@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-11T23:08:06Z",
-      "updatedAt": "2026-12-18T02:54:51Z",
+      "updatedAt": "2027-01-02T02:37:22Z",
       "baseBranch": "main",
       "headBranch": "pymol-label-update",
       "headRepository": "uurazzle/Installomator",
@@ -34,7 +34,7 @@
       "checksState": "SUCCESS",
       "headCommit": "79bd773bc8d54911a657058ebb377c4e01dc850e",
       "commitCount": 2,
-      "commentCount": 0,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
