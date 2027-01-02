@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-10T03:14:38Z",
-      "updatedAt": "2026-12-10T21:52:55Z",
+      "updatedAt": "2027-01-02T05:42:16Z",
       "baseBranch": "main",
       "headBranch": "CreateAtlassianRovo",
       "headRepository": "gilburns/Installomator",
@@ -34,7 +34,7 @@
       "checksState": "SUCCESS",
       "headCommit": "834392edbd6a49ff8cd97af8119549d4bd2e00cd",
       "commitCount": 1,
-      "commentCount": 0,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "ADDED",
