@@ -10,5 +10,17 @@
     "name": "TablePro",
     "timeStamp": "2026-12-30T23:42:29Z",
     "type": "dmg"
+  },
+  {
+    "appName": "",
+    "appNewVersion": "0.93.2",
+    "blockingProcesses": [],
+    "downloadURL": "https://github.com/TableProApp/TablePro/releases/download/v0.93.2/TablePro-0.93.2-arm64.dmg",
+    "downloadURLi386": "https://github.com/TableProApp/TablePro/releases/download/v0.93.2/TablePro-0.93.2-x86_64.dmg",
+    "expectedTeamID": "D7HJ5TFYCU",
+    "label": "tablepro",
+    "name": "TablePro",
+    "timeStamp": "2027-01-02T13:40:01Z",
+    "type": "dmg"
   }
 ]
