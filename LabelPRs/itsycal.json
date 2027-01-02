@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-12-27T14:57:38Z",
-      "updatedAt": "2026-12-31T19:09:31Z",
+      "updatedAt": "2027-01-02T00:02:28Z",
       "baseBranch": "main",
       "headBranch": "itsycal-macos-version",
       "headRepository": "turquoise-turtle/Installomator",
@@ -32,12 +32,14 @@
           "submittedAt": "2026-12-30T00:23:49Z"
         }
       ],
-      "requestedReviewers": [],
+      "requestedReviewers": [
+        "uurazzle"
+      ],
       "mergeable": "MERGEABLE",
       "checksState": "SUCCESS",
       "headCommit": "a5abef2b04884e3186244d64978071ef33751f85",
       "commitCount": 1,
-      "commentCount": 0,
+      "commentCount": 1,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",

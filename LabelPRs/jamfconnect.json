@@ -1,0 +1,41 @@
+{
+  "label": "jamfconnect",
+  "labelFile": "fragments/labels/jamfconnect.sh",
+  "pullRequests": [
+    {
+      "number": 3872,
+      "title": "disable jamfconnect: the dmg no longer contains the menu bar app",
+      "url": "https://github.com/Installomator/Installomator/pull/3872",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2027-01-02T00:15:16Z",
+      "updatedAt": "2027-01-02T00:15:16Z",
+      "baseBranch": "main",
+      "headBranch": "jamfconnect-disable",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "a6d16d8dfe32a8df78ee94a39d0a4ba1f3a84082",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "DISABLED",
+        "additions": 0,
+        "deletions": 0,
+        "path": "fragments/disabled/jamfconnect.sh",
+        "previousPath": "fragments/labels/jamfconnect.sh"
+      },
+      "labelsInPR": [
+        "jamfconnect"
+      ]
+    }
+  ]
+}
