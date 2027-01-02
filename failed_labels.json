@@ -1000,6 +1000,11 @@
       "lastSeen": "2027-01-02T03:46:31Z",
       "reason": "label does not set appNewVersion"
     },
+    "virtualbox": {
+      "firstSeen": "2027-01-02T07:41:14Z",
+      "lastSeen": "2027-01-02T07:41:14Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "vpntracker365": {
       "firstSeen": "2026-11-26T22:48:28Z",
       "lastSeen": "2027-01-02T03:48:00Z",
@@ -1019,6 +1024,11 @@
       "firstSeen": "2026-11-26T22:48:42Z",
       "lastSeen": "2027-01-02T03:48:19Z",
       "reason": "label does not set appNewVersion"
+    },
+    "wechat": {
+      "firstSeen": "2027-01-02T07:42:07Z",
+      "lastSeen": "2027-01-02T07:42:07Z",
+      "reason": "missing appNewVersion"
     },
     "weprint": {
       "firstSeen": "2026-11-26T22:48:49Z",
