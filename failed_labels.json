@@ -810,6 +810,16 @@
       "lastSeen": "2027-01-02T08:40:58Z",
       "reason": "label does not set appNewVersion"
     },
+    "sdnotary": {
+      "firstSeen": "2027-01-02T10:38:56Z",
+      "lastSeen": "2027-01-02T10:38:56Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
+    "sdnotary2": {
+      "firstSeen": "2027-01-02T10:39:06Z",
+      "lastSeen": "2027-01-02T10:39:06Z",
+      "reason": "missing appNewVersion and downloadURL"
+    },
     "sirimote": {
       "firstSeen": "2026-11-26T22:42:11Z",
       "lastSeen": "2027-01-02T08:41:31Z",
