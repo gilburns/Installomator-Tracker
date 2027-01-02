@@ -125,6 +125,11 @@
       "lastSeen": "2027-01-02T03:19:29Z",
       "reason": "missing appNewVersion and downloadURL"
     },
+    "blackmagicvideohub": {
+      "firstSeen": "2027-01-02T04:19:54Z",
+      "lastSeen": "2027-01-02T04:19:54Z",
+      "reason": "missing appNewVersion"
+    },
     "boxsync": {
       "firstSeen": "2026-11-26T22:19:06Z",
       "lastSeen": "2027-01-02T03:20:22Z",
