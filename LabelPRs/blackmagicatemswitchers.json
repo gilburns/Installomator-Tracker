@@ -12,7 +12,7 @@
       },
       "isDraft": false,
       "createdAt": "2026-10-18T19:37:34Z",
-      "updatedAt": "2026-11-12T15:50:51Z",
+      "updatedAt": "2027-01-02T07:10:26Z",
       "baseBranch": "main",
       "headBranch": "FixBlackmagicatemswitchers",
       "headRepository": "gilburns/Installomator",
@@ -35,7 +35,7 @@
       "checksState": "SUCCESS",
       "headCommit": "d719c8e62608714fc6ae6b1a901b7fdfdd7bc860",
       "commitCount": 2,
-      "commentCount": 2,
+      "commentCount": 3,
       "changedFileCount": 1,
       "labelChange": {
         "changeType": "MODIFIED",
