@@ -200,6 +200,11 @@
       "lastSeen": "2027-01-01T22:22:28Z",
       "reason": "invalid downloadURL"
     },
+    "doctolib": {
+      "firstSeen": "2027-01-02T00:40:26Z",
+      "lastSeen": "2027-01-02T00:40:26Z",
+      "reason": "missing appNewVersion"
+    },
     "dstny": {
       "firstSeen": "2026-11-26T22:25:47Z",
       "lastSeen": "2027-01-01T22:23:15Z",
