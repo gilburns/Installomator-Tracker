@@ -1,0 +1,39 @@
+{
+  "label": "dbeaverce",
+  "labelFile": "fragments/labels/dbeaverce.sh",
+  "pullRequests": [
+    {
+      "number": 3873,
+      "title": "dbeaverce: fix the Intel version lookup",
+      "url": "https://github.com/Installomator/Installomator/pull/3873",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2027-01-02T09:59:41Z",
+      "updatedAt": "2027-01-02T09:59:41Z",
+      "baseBranch": "main",
+      "headBranch": "dbeaverce-intel-url",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "b25b6f5aadf87754eb7cb5b30727a76b044d51a9",
+      "commitCount": 1,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 1,
+        "deletions": 1
+      },
+      "labelsInPR": [
+        "dbeaverce"
+      ]
+    }
+  ]
+}

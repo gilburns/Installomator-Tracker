@@ -1,0 +1,39 @@
+{
+  "label": "zen",
+  "labelFile": "fragments/labels/zen.sh",
+  "pullRequests": [
+    {
+      "number": 3874,
+      "title": "zen: keep the \"b\" in appNewVersion and block on the zen process",
+      "url": "https://github.com/Installomator/Installomator/pull/3874",
+      "author": {
+        "login": "turquoise-turtle",
+        "url": "https://github.com/turquoise-turtle"
+      },
+      "isDraft": false,
+      "createdAt": "2027-01-02T10:46:19Z",
+      "updatedAt": "2027-01-02T10:46:19Z",
+      "baseBranch": "main",
+      "headBranch": "zen-beta-suffix",
+      "headRepository": "turquoise-turtle/Installomator",
+      "prLabels": [],
+      "reviewDecision": "REVIEW_REQUIRED",
+      "reviews": [],
+      "requestedReviewers": [],
+      "mergeable": "MERGEABLE",
+      "checksState": "SUCCESS",
+      "headCommit": "2d331af05d67b7b4da288d119ed2c2fcf7a60ebb",
+      "commitCount": 2,
+      "commentCount": 0,
+      "changedFileCount": 1,
+      "labelChange": {
+        "changeType": "MODIFIED",
+        "additions": 3,
+        "deletions": 4
+      },
+      "labelsInPR": [
+        "zen"
+      ]
+    }
+  ]
+}
